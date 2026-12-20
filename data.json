@@ -1,12 +1,37 @@
 {
- "updated_at": "2026-12-21T01:17:00+08:00",
+ "updated_at": "2026-12-21T05:32:32+08:00",
  "industry": [
   {
-   "title": "紫牛头条｜微短剧治理落地调查：霸总、重生逆袭、穿越题材收紧，质感比爽感更重要",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYeGx0YW5wMWVDSVhrWUswei1qTS1vLU14VFJLSWhuRW5ldUFPNHBUNGEzRExXel9fNVhnQUJGWEpmTV9uOGZGNGliTDJOYjF0UGYxOEd1VTRpY2V3cEh3b00zYXJ5SS1MMEFj?oc=5",
-   "source": "紫牛新闻",
-   "source_url": "https://www.yzwb.net",
-   "time": "2026-12-20T15:04:00+00:00",
+   "title": "微短剧治理落地调查：霸总、重生逆袭、穿越题材收紧，质感比爽感更重要；从业者：以前拼速度批量出片，现在要抠剧本、人物、画面细节",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hd2hSS1BOVEEwQlhrck41ZWdUUE5FMnRvQnUySXdFUzdDTkRtSHJUNGhGdGM4bTVUcVhuRlRnbmxJamh3Rk0yODcwZnlsUk4yd3IzMTA2cl9SNjRGdXpFbw?oc=5",
+   "source": "ThePaper.cn",
+   "source_url": "https://www.thepaper.cn",
+   "time": "2026-12-20T16:00:00+00:00",
+   "lang": "zh",
+   "section": "industry",
+   "topic": "general",
+   "ai_related": false,
+   "also": [
+    "紫牛新闻"
+   ]
+  },
+  {
+   "title": "2026年中国短剧广告受众认知与消费决策行为报告：观众负面感受中，超半认为宣传不实",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdThRb2x5VmhHMVJXdUFCNmt6VFduSy1pdHZibjM2SFk5Y28zZ2NxeVpvd3lnMlIteGt2ZGlWQW80Rm5OQU5tNXNyWkhUdTBHOXE4UXI1Zk5RUlAzREZvNjFvalJ6U2w4VlJ0cXNONFpDVUhiYm9DMHVrdjJtQjZ2SkZfdHBiQV8teHc?oc=5",
+   "source": "广州日报新花城",
+   "source_url": "https://huacheng.gz-cmc.com",
+   "time": "2026-12-20T13:14:56+00:00",
+   "lang": "zh",
+   "section": "industry",
+   "topic": "data",
+   "ai_related": false
+  },
+  {
+   "title": "2026华东地区暨全国部分省市微短剧、微视频（微电影）大赛决赛在青岛举行",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FbHlPUWRPSVBzWkpqMXhsdkZHb1BPcG51empGNUVhOTlHTlNmQXl4OU0zS2EzZ3FVZlNiQktxLTNQS0hXS2s2OW1kMHhPTGl1ZmwyM0N4NUo3d3pGZVpsMmdOMnlTbkNIQnlhbV80R1RRMDU5dG1v?oc=5",
+   "source": "青岛新闻网",
+   "source_url": "https://news.qingdaonews.com",
+   "time": "2026-12-20T12:15:00+00:00",
    "lang": "zh",
    "section": "industry",
    "topic": "general",
@@ -28,7 +53,7 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX2tvZzVyYnNJbU11b0RHa3ZGR3pSN09CRm84QzF4VUEyMlVDS3FkVzZ3OUNIYzZUTm1VZ1VhY1B2VHBmZGFqVjR6UXNBWm5QeUpHejBxQnBRa2h4eEMyWmMwSk5Sd2ZwME5HVzB6RHdJZ0o5ZXYyU1hSRTQ5UWEzUHh4MllBZVhnS1RONHlrTjFNR2REaTdvSC1YQjQ?oc=5",
    "source": "Macau Business",
    "source_url": "https://macaubusiness.com",
-   "time": "2026-12-20T11:27:15+00:00",
+   "time": "2026-12-20T11:27:17+00:00",
    "lang": "en",
    "section": "industry",
    "topic": "general",
@@ -36,6 +61,31 @@
    "also": [
     "11Alive.com"
    ]
+  },
+  {
+   "title": "上海浦东探索AIGC短剧人才培育 计划三年培育千家OPC",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RR3J4ZFpsdkhyZFVON0djeEtjU3pIc2E4cWx5Y1FUZjJqbXpNdXJNbXFrYWU2cEZXN0dvR2FYaDE1a3BDRDFjaE0zUFlzU0x3bzJ4bFlYS0d1c1NkUlhBZkRPQVVuMWJhekpZZGlJMXo?oc=5",
+   "source": "中国科技网",
+   "source_url": "https://www.stdaily.com",
+   "time": "2026-12-20T08:29:03+00:00",
+   "lang": "zh",
+   "section": "industry",
+   "topic": "general",
+   "ai_related": true,
+   "also": [
+    "华人头条"
+   ]
+  },
+  {
+   "title": "2026游戏产业年会：短剧分流用户注意力，AI加速渗透游戏研发发行全链路",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tZlJxbWRheFpfWW0tWTBCZEJjZjM4YWk1VFRwR2FVZDFJeHAxYnRYVEhJUklUSDRmS1U5QVF4ekd1dG9mMTBsQ2VUR0lzR0NyY1BlNA?oc=5",
+   "source": "虎嗅网",
+   "source_url": "https://www.huxiu.com",
+   "time": "2026-12-20T07:16:45+00:00",
+   "lang": "zh",
+   "section": "industry",
+   "topic": "data",
+   "ai_related": true
   },
   {
    "title": "司法行政题材影视化的又一“解法”——微短剧《调解员马大姐的故事》诞生记",
@@ -118,17 +168,6 @@
    "ai_related": true
   },
   {
-   "title": "上海浦东探索AIGC短剧人才培育计划三年培育千家OPC_全球_新闻",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wYjA1MGpIelQ1ZktuSmx6ekNHNDdMcGFOeUlkc2tQandvRTNRSzdVUk5XSHlZeEI5QjUwZ2ZVQTd3UHR4RWRGajNLSkFIN3JWTDlOYXdkNkdKeGExSVE?oc=5",
-   "source": "华人头条",
-   "source_url": "https://www.52hrtt.com",
-   "time": "2026-12-19T16:29:00+00:00",
-   "lang": "zh",
-   "section": "industry",
-   "topic": "general",
-   "ai_related": true
-  },
-  {
    "title": "快评｜“爽感” AI短剧盯上老年人：如何为“银发沉迷”踩刹车",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1YVB3dk9haWtvczJpNzVscG9pcmNUUE1zNGRrNzJrWGlxdjVjLVB2a1BnRThhR3lLeG5Ib0FZRHhvLVhOZFBZQmxXMm1lakpJRm1YOWZnbmE4WXlRSDlnZkw5UkhxN3Nn?oc=5",
    "source": "紫牛新闻",
@@ -148,7 +187,10 @@
    "lang": "zh",
    "section": "industry",
    "topic": "general",
-   "ai_related": true
+   "ai_related": true,
+   "also": [
+    "Sohu"
+   ]
   },
   {
    "title": "短视频、短剧和游戏抢时间？游戏行业如何打赢注意力竞争",
@@ -332,7 +374,8 @@
    "topic": "general",
    "ai_related": false,
    "also": [
-    "中国经营网"
+    "中国经营网",
+    "东方财富"
    ]
   },
   {
@@ -344,7 +387,10 @@
    "lang": "zh",
    "section": "industry",
    "topic": "general",
-   "ai_related": false
+   "ai_related": false,
+   "also": [
+    "中安在线"
+   ]
   },
   {
    "title": "AI微短剧走得更远究竟靠什么",
@@ -377,7 +423,8 @@
    "lang": "zh",
    "section": "industry",
    "topic": "platform",
-   "ai_related": true
+   "ai_related": true,
+   "also": []
   },
   {
    "title": "What the rise of microdramas tells us about the entertainment industry (Rebroadcast)",
@@ -490,7 +537,10 @@
    "lang": "zh",
    "section": "industry",
    "topic": "general",
-   "ai_related": false
+   "ai_related": false,
+   "also": [
+    "https://www.caiwennews.com/"
+   ]
   },
   {
    "title": "蓝屏晚钟丨22万部AI短剧涌进来，行业开始拼“慢”了",
@@ -652,7 +702,7 @@
   {
    "title": "红果瞄准大屏短剧！投屏功能升级了",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjaEtYZE0xRlh2YTdMTWktNVIyUmdkZGhTREZPNDY1OExkbE5lRVo5RG1IcmVqc2s1V0xNbnhRbWtsVUZDU3ctbHh0Z1lPLXFaZkpqNk9xZUo?oc=5",
-   "source": "流媒体网",
+   "source": "今日流媒体",
    "source_url": "https://lmtw.com",
    "time": "2026-12-18T04:27:00+00:00",
    "lang": "zh",
@@ -876,7 +926,8 @@
    "lang": "zh",
    "section": "industry",
    "topic": "general",
-   "ai_related": false
+   "ai_related": false,
+   "also": []
   },
   {
    "title": "PinaysFlix entertains with short dramas, mini series",
@@ -1003,7 +1054,10 @@
    "lang": "zh",
    "section": "industry",
    "topic": "platform",
-   "ai_related": false
+   "ai_related": false,
+   "also": [
+    "Sohu"
+   ]
   },
   {
    "title": "India's microdrama opportunity may be hiding in regional markets",
@@ -1188,7 +1242,10 @@
    "lang": "zh",
    "section": "industry",
    "topic": "general",
-   "ai_related": false
+   "ai_related": false,
+   "also": [
+    "21财经"
+   ]
   },
   {
    "title": "YouTube clocks 2 billion monthly Shorts hours on TVs; microdrama views surge 90%",
@@ -1358,7 +1415,8 @@
    "lang": "zh",
    "section": "industry",
    "topic": "data",
-   "ai_related": false
+   "ai_related": false,
+   "also": []
   },
   {
    "title": "\"Clark Gable AI-Zombie microdrama\" makes late but bold play for Year's Worst Phrase",
@@ -1391,7 +1449,10 @@
    "lang": "zh",
    "section": "industry",
    "topic": "general",
-   "ai_related": true
+   "ai_related": true,
+   "also": [
+    "今日流媒体"
+   ]
   },
   {
    "title": "Clark Gable’s likeness to be recreated with AI for a 20-episode microdrama — Variety",
@@ -1424,7 +1485,10 @@
    "lang": "zh",
    "section": "industry",
    "topic": "general",
-   "ai_related": false
+   "ai_related": false,
+   "also": [
+    "风闻"
+   ]
   },
   {
    "title": "新规之后，谁能拿走AI短剧的利润？",
@@ -1473,7 +1537,8 @@
    "topic": "data",
    "ai_related": false,
    "also": [
-    "证券之星"
+    "证券之星",
+    "CAIJING.COM.CN"
    ]
   },
   {
@@ -1555,8 +1620,7 @@
    "lang": "zh",
    "section": "industry",
    "topic": "platform",
-   "ai_related": false,
-   "also": []
+   "ai_related": false
   },
   {
    "title": "10部精品短剧签约落地越南，成都数字文创企业如何抓住海内外观众的心？",
@@ -1567,7 +1631,10 @@
    "lang": "zh",
    "section": "industry",
    "topic": "general",
-   "ai_related": false
+   "ai_related": false,
+   "also": [
+    "Sohu"
+   ]
   },
   {
    "title": "Toonflow：开源桌面端AI短剧生成工具",
@@ -1810,8 +1877,7 @@
    "lang": "zh",
    "section": "industry",
    "topic": "general",
-   "ai_related": true,
-   "also": []
+   "ai_related": true
   },
   {
    "title": "Lingopie expands microdrama business with DramaRizz app, Buenos Aires AI studio",
@@ -2032,6 +2098,17 @@
    "ai_related": false
   },
   {
+   "title": "红果短剧试水“1.9元免广告1天”被吐槽，算下来一个月近60元，比长剧平台还贵；抖音副总裁李亮曾称不会强制收费，不改变免费追剧核心模式",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YRmJqZmsxWFVHT2RGRVBKRW5GYmNGSmRoWmhKMjRkQWNxMGNzbFBiTDg1RmtQMVp1WWZVc1ZOS3VLcDAycHJBRnBXOEw?oc=5",
+   "source": "凤凰网",
+   "source_url": "https://feng.ifeng.com",
+   "time": "2026-12-16T04:18:48+00:00",
+   "lang": "zh",
+   "section": "industry",
+   "topic": "platform",
+   "ai_related": false
+  },
+  {
    "title": "周继红披露2026年超30万部微短剧出海- 视频",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fWVJXT3B4XzR6TEFCQXllX04zQXo2QjlPSUF6UW53aGozNlhGMld0WWlETmh6UlB1TmpwWGNRTnF6dkZNVDFqTGpFeTlPUlJwSTVNT3hWT1VIUmloVHJ1NA?oc=5",
    "source": "www.sdenews.cn",
@@ -2161,7 +2238,10 @@
    "lang": "zh",
    "section": "industry",
    "topic": "general",
-   "ai_related": true
+   "ai_related": true,
+   "also": [
+    "凤凰网"
+   ]
   },
   {
    "title": "“学AI短剧月入过万” 直播间里的“致富课”是机会还是骗局？",
@@ -2386,8 +2466,7 @@
    "lang": "zh",
    "section": "industry",
    "topic": "platform",
-   "ai_related": false,
-   "also": []
+   "ai_related": false
   },
   {
    "title": "今晚的AI 漫剧更新，眼神里的张力比剧情更先抓住你|AI 漫剧|白侍卫🍓总想以下犯上|夜巡者NOCTIS|小🍓娘_新浪新闻",
@@ -2709,58 +2788,36 @@
    "section": "industry",
    "topic": "general",
    "ai_related": true
-  },
-  {
-   "title": "短剧平台删除穿越类目 微短剧掀起改名潮",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UaFpnTmUyZnJkREJ3Z00yMGZJR092Rjlnb1lFNmxMT2xoM0lhZ252Smg4YlVVYktjZFA5Smc4czZpc2U4VV8yMUxHTUp1Y21DeTF1VGRn?oc=5",
-   "source": "Sohu",
-   "source_url": "https://www.sohu.com",
-   "time": "2026-12-15T06:31:00+00:00",
-   "lang": "zh",
-   "section": "industry",
-   "topic": "platform",
-   "ai_related": false
-  },
-  {
-   "title": "广电总局部署微短剧全链条治理 多部短剧改名平台撤下穿越类目",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pSHJHNkg0Zl83LTBYLTdCUDVLLVlndW1LdmRBRzJCbDhrZmpTTjNwYUY2WTlRR0wzdUpBRmx2Q2lCcEVETVZSZEZQRGQ?oc=5",
-   "source": "凤凰网",
-   "source_url": "https://feng.ifeng.com",
-   "time": "2026-12-15T06:26:47+00:00",
-   "lang": "zh",
-   "section": "industry",
-   "topic": "policy",
-   "ai_related": false
-  },
-  {
-   "title": "Forget ad break: Why brands are betting on India’s microdrama boom",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUlJzUS1jTVhySnFpWDRsaFM4YS1BdVIwaVBkV2R2MktSbVFWQTJPWF9oRF9QTlVJZ1dwVnExQmYxdndlUjRDTDNjSUlPckF1NDBiVGVBSHVmbUtWQXUxZGhhZVJOZ3pnNlliaDI0VEl5SHNZUnM5RHd3YzNKeW5DaUtUTHlOZ1dNMnRLc3FsSm9kZw?oc=5",
-   "source": "SME Futures",
-   "source_url": "https://smefutures.com",
-   "time": "2026-12-15T06:17:55+00:00",
-   "lang": "en",
-   "section": "industry",
-   "topic": "general",
-   "ai_related": false
-  },
-  {
-   "title": "港股异动 | 阜博集团(03738)午后涨超5% 短剧强监管明确利好版权业务 公司市场份额领先-证券之星",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEOThOVEVIQ0dleGlZSTBnU1doTGJpM0FNV2F2TWNNeDN0dzMtX0p2VE5OeUZJY3lXTThTcWZhNTdPdGlyZktROWtZcElHWVoxRWdKaUpvR09FTnplTEE?oc=5",
-   "source": "证券之星",
-   "source_url": "https://hk.stockstar.com",
-   "time": "2026-12-15T06:03:58+00:00",
-   "lang": "zh",
-   "section": "industry",
-   "topic": "policy",
-   "ai_related": false
   }
  ],
  "ai": [
   {
+   "title": "橙星梦工厂登上火山引擎FORCE大会,风行分享AI短剧出海实战经验",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aeDBYZWFGcHd2Qkk3SlpQWWhXZGZ2bUo2aWR0eGNmb2VVLWpKWXNMNGlmY080TWpCNk41TThwZ2o3enhzeUtmOUdQWmdDS01DUmR5UjFGbmZTUTdVby1aYUxnMlhuSENIc3Vj?oc=5",
+   "source": "流媒体网",
+   "source_url": "https://lmtw.com",
+   "time": "2026-12-20T12:54:00+00:00",
+   "lang": "zh",
+   "section": "ai",
+   "sentiment": "neutral",
+   "signals": []
+  },
+  {
+   "title": "AI短剧工业化操作系统：全链路闭环生产实践",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51ajNOT3l6d1B1TTJGTWVFT2UzamZnVW1FNzJnQXFtRDJpeHptbzZ2T3E0RGpSWXl1UE5aNkdRU3RDaFNpWl82MEFMaE9DWEVkYUtEVWZnUDdQZ09WQjdR?oc=5",
+   "source": "CSDN",
+   "source_url": "https://www.csdn.net",
+   "time": "2026-12-20T10:06:32+00:00",
+   "lang": "zh",
+   "section": "ai",
+   "sentiment": "neutral",
+   "signals": []
+  },
+  {
    "title": "全国首个聚焦AIGC短剧的青创载体落户浦东张江，未来3年将培育千家OPC",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FYUVXVDBuMjVMWGoyd0s2blNuZUhXVUViMUZ4QTN6S1JIWlhjR3dCWDFGN3o1Z0lHMDlkWk13bGp3UTI3ZVpKdWZYU1p5eXZ0aTJWeDUzU0JnRGFJYXc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3X242TWlfbllhT3lUZXlEdHFLUHNJNkJrWDR3MklVZlVldGZ0NkY0ekZxdDhmY0ZLTFg2U0VBd2paZzJfVWNvN0pZdnlYTld4enlhczJ3dzlZZw?oc=5",
    "source": "上观新闻",
-   "source_url": "https://www.jfdaily.com.cn",
+   "source_url": "https://www.jfdaily.com",
    "time": "2026-12-20T04:17:00+00:00",
    "lang": "zh",
    "section": "ai",
@@ -2987,6 +3044,9 @@
    "signals": [
     "机遇",
     "赋能"
+   ],
+   "also": [
+    "上观新闻"
    ]
   },
   {
@@ -3076,6 +3136,9 @@
    "signals": [
     "产能",
     "助力"
+   ],
+   "also": [
+    "新浪财经"
    ]
   },
   {
@@ -3362,7 +3425,10 @@
     "困境"
    ],
    "also": [
-    "投资界"
+    "投资界",
+    "QQ News",
+    "Sohu",
+    "36Kr"
    ]
   },
   {
@@ -3391,8 +3457,7 @@
     "失业",
     "转行",
     "降薪"
-   ],
-   "also": []
+   ]
   },
   {
    "title": "AI短剧编剧不想做鄙视链底端",
@@ -3403,7 +3468,10 @@
    "lang": "zh",
    "section": "ai",
    "sentiment": "neutral",
-   "signals": []
+   "signals": [],
+   "also": [
+    "新浪财经"
+   ]
   },
   {
    "title": "AI短剧单集算力成本达1000元以上，从业者不希望AI作品被看成免费",
@@ -3593,19 +3661,6 @@
    "signals": []
   },
   {
-   "title": "AI短剧抢饭碗 片酬倒退13年 男星崩溃：实在没法接",
-   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPN3RDVWt3TkxYWi1YbktzRVNILU1rTTB1djI1eWFHWVNhUjdQUEl3UUhFS3ZZVUxvVTMwNkxURzVrWGNlMDY1ck8ya2pDeVAyLUVMUEN6MHVTQlVOLXRMSGJfWkRXMlVwdE9nQ3l2cFV4Q2s2eHFBblJ0ai1kdXpNM2EzbVpWSFprNy1MNXM4RV9hOXV0akttOE5veVhJelV1MWtTVjdsVktQRk1IUjRRcGlUcWc2SFZVdVNXUl92cE90WEJtR2otUjNORVhBME1KTGVRQ3lWNjNOR0xCWkRYQ3BkMzVNSWpyV2pZQUNsZFI2S1AxdDRDdml2UWk5eEV0MTBJendVSGxEXzAySTJmMEdjeHJiODlQNTVGb1RfRWRBTGdWWHEwVXl2U2lHRmo2MTZibHpPc21fOVBtd1dnSjJZSnlUWGNxMHc?oc=5",
-   "source": "China Press",
-   "source_url": "https://www.chinapress.com.my",
-   "time": "2026-12-10T08:00:00+00:00",
-   "lang": "zh",
-   "section": "ai",
-   "sentiment": "negative",
-   "signals": [
-    "饭碗"
-   ]
-  },
-  {
    "title": "短剧出海规模超预期，AI降本带来供给猛增与竞争升级",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBa3FOZzdzaVA2Q3NoSHRNQmxkcWp3OTZob255MUk3aGlvQjlYTURHeHhNQm5QZXppXzU4U2ViQjVfVWM3TzZONlhnWC1KZUVRUjdlY2hVUE8wV2lscVY3WA?oc=5",
    "source": "ThePaper.cn",
@@ -3628,6 +3683,19 @@
    "section": "ai",
    "sentiment": "neutral",
    "signals": []
+  },
+  {
+   "title": "AI短剧抢饭碗 片酬倒退13年 男星崩溃：实在没法接",
+   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPN3RDVWt3TkxYWi1YbktzRVNILU1rTTB1djI1eWFHWVNhUjdQUEl3UUhFS3ZZVUxvVTMwNkxURzVrWGNlMDY1ck8ya2pDeVAyLUVMUEN6MHVTQlVOLXRMSGJfWkRXMlVwdE9nQ3l2cFV4Q2s2eHFBblJ0ai1kdXpNM2EzbVpWSFprNy1MNXM4RV9hOXV0akttOE5veVhJelV1MWtTVjdsVktQRk1IUjRRcGlUcWc2SFZVdVNXUl92cE90WEJtR2otUjNORVhBME1KTGVRQ3lWNjNOR0xCWkRYQ3BkMzVNSWpyV2pZQUNsZFI2S1AxdDRDdml2UWk5eEV0MTBJendVSGxEXzAySTJmMEdjeHJiODlQNTVGb1RfRWRBTGdWWHEwVXl2U2lHRmo2MTZibHpPc21fOVBtd1dnSjJZSnlUWGNxMHc?oc=5",
+   "source": "China Press",
+   "source_url": "https://www.chinapress.com.my",
+   "time": "2026-12-10T08:00:00+00:00",
+   "lang": "zh",
+   "section": "ai",
+   "sentiment": "negative",
+   "signals": [
+    "饭碗"
+   ]
   },
   {
    "title": "兑吧盘中涨超10%，AI短剧出海放量",
@@ -3680,6 +3748,17 @@
    ]
   },
   {
+   "title": "AI辅助，短剧“出海”规模扩大，竞争加剧",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZG9SVjJwN0lTM0Zwd2t1NmFBS3lOakZ2cU5nSEo3NElnN0RNaldkMmJtTDYtX0FTenJKUV85QlhaUGl3c2JBTm1pREZfQWRHWlM3aUx4SVdrZ3RXQXJWUWY2NjFNTzQxZmNsYTQtZk1tQjg3OXZsckZOem55aUg3SnlaVDFLQlNOS1E?oc=5",
+   "source": "广州日报新花城",
+   "source_url": "https://huacheng.gz-cmc.com",
+   "time": "2026-12-09T08:00:00+00:00",
+   "lang": "zh",
+   "section": "ai",
+   "sentiment": "neutral",
+   "signals": []
+  },
+  {
    "title": "肖战遭多部短剧AI盗脸，部分剧方拒下架，律师称可识别即侵权",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FdXBndGxBSWlpNllMVFpjcThlN1V0ZWkycFhkN2Rtc0xIZ1lVcFowQmhzTUx0dVRZb0NnSVF2OFFUZ3BiM1BSNk16Mko1cUxFSThCdTlB?oc=5",
    "source": "QQ News",
@@ -3707,17 +3786,6 @@
     "冲击",
     "饭碗"
    ]
-  },
-  {
-   "title": "AI辅助，短剧“出海”规模扩大，竞争加剧",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZG9SVjJwN0lTM0Zwd2t1NmFBS3lOakZ2cU5nSEo3NElnN0RNaldkMmJtTDYtX0FTenJKUV85QlhaUGl3c2JBTm1pREZfQWRHWlM3aUx4SVdrZ3RXQXJWUWY2NjFNTzQxZmNsYTQtZk1tQjg3OXZsckZOem55aUg3SnlaVDFLQlNOS1E?oc=5",
-   "source": "广州日报新花城",
-   "source_url": "https://huacheng.gz-cmc.com",
-   "time": "2026-12-09T08:00:00+00:00",
-   "lang": "zh",
-   "section": "ai",
-   "sentiment": "neutral",
-   "signals": []
   },
   {
    "title": "讨论真人短剧行业现状：AI短剧冲击后仍有工作机会？",
@@ -4290,19 +4358,6 @@
    ]
   },
   {
-   "title": "中戏演员说600一天没法接 短剧与AI剧冲击下的尴尬处境",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SWmpYRjFnSUs0ZUhOdzhxd2QySUFMNzlRc3BaYVNsNmZlalo5dW4wbFYyTXlQSTdVWWw0Tmw1R2d5YTR3cUhEMWVRbFA1UEtJWWlSbE9DRkJNbVhtSldLS3BDOGZXd19JSnVSSQ?oc=5",
-   "source": "中华网",
-   "source_url": "https://3g.china.com",
-   "time": "2026-12-04T08:00:00+00:00",
-   "lang": "zh",
-   "section": "ai",
-   "sentiment": "negative",
-   "signals": [
-    "冲击"
-   ]
-  },
-  {
    "title": "演员寇振海入局微短剧，表示自己暂不会授权形象给AI",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBibVBkVlNTX3czWXcxZi1VUEI0RmxtRnYtS1Vlb3FIUHNkbHdJcFI4ZncyY08zQ2ZMX2xTZGx5ZjhJdmFYOHEyUUdnaThKd3d6MjhDdlBSdGdmMWdsQ0tv?oc=5",
    "source": "新湖南",
@@ -4324,6 +4379,19 @@
    "sentiment": "positive",
    "signals": [
     "产能"
+   ]
+  },
+  {
+   "title": "中戏演员说600一天没法接 短剧与AI剧冲击下的尴尬处境",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SWmpYRjFnSUs0ZUhOdzhxd2QySUFMNzlRc3BaYVNsNmZlalo5dW4wbFYyTXlQSTdVWWw0Tmw1R2d5YTR3cUhEMWVRbFA1UEtJWWlSbE9DRkJNbVhtSldLS3BDOGZXd19JSnVSSQ?oc=5",
+   "source": "中华网",
+   "source_url": "https://3g.china.com",
+   "time": "2026-12-04T08:00:00+00:00",
+   "lang": "zh",
+   "section": "ai",
+   "sentiment": "negative",
+   "signals": [
+    "冲击"
    ]
   },
   {
@@ -4493,19 +4561,6 @@
    "signals": []
   },
   {
-   "title": "AI短剧一人制作浪潮兴起，低成本创作与低爆款率并存",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfc1h1OUdUQXB5WXBqclhSd3hYUWJXZ1lyUXJQdDFBR1EwM1ZBUlZWVGJnRGI1akR5QzBuLVNoaTE1QjduUWt6OWRkeE4teU0yblNIVA?oc=5",
-   "source": "虎嗅网",
-   "source_url": "https://www.huxiu.com",
-   "time": "2026-12-03T08:00:00+00:00",
-   "lang": "zh",
-   "section": "ai",
-   "sentiment": "positive",
-   "signals": [
-    "爆款"
-   ]
-  },
-  {
    "title": "2024AI短剧监管收紧风暴全解析 深度透视产业链全链路压力测试挑战与机遇",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iWUtrNDhYTEdodjE1eTN2NlFkM0hQY2JtamZDamhfQ2psQ2RsdE13S3p3SHg3OHp1N1ZmNTV5WF9yaW5rdnRFNmhlMUhYRkYyU08w?oc=5",
    "source": "36Kr",
@@ -4542,6 +4597,19 @@
    "sentiment": "positive",
    "signals": [
     "扶持"
+   ]
+  },
+  {
+   "title": "AI短剧一人制作浪潮兴起，低成本创作与低爆款率并存",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfc1h1OUdUQXB5WXBqclhSd3hYUWJXZ1lyUXJQdDFBR1EwM1ZBUlZWVGJnRGI1akR5QzBuLVNoaTE1QjduUWt6OWRkeE4teU0yblNIVA?oc=5",
+   "source": "虎嗅网",
+   "source_url": "https://www.huxiu.com",
+   "time": "2026-12-03T08:00:00+00:00",
+   "lang": "zh",
+   "section": "ai",
+   "sentiment": "positive",
+   "signals": [
+    "爆款"
    ]
   },
   {
@@ -4696,6 +4764,17 @@
    ]
   },
   {
+   "title": "真人演员竟然不如AI！AI短剧和真人长剧谁会赢？",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5sWnBqcTEwQkEzcGhFREg0ano1Vnh1SEk2SnR5Uk1GZkY0R0F3VWtnaDlyc25qQU9zMVlSdHJ2N25lTVF6WnVJR3liQUE?oc=5",
+   "source": "凤凰网",
+   "source_url": "https://feng.ifeng.com",
+   "time": "2026-12-02T08:00:00+00:00",
+   "lang": "zh",
+   "section": "ai",
+   "sentiment": "neutral",
+   "signals": []
+  },
+  {
    "title": "小说作家作品疑遭AI短剧抄袭 角色名字一样 平台：无法认定侵权",
    "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxON1BtWWRicm0ybURjTnk3eWhRcFpMcmcxZzlPWG95MGZKRW13TzAtdGx4TF9xODFzbXJDQ1JnWlhuWHFPeW1jM2tEN1ZhSGxDNDlob0lEU1hDbUNnaDNWWWdlaWJxMno3LU9vS3dBay01S1dIbmtDMHhOcWUwMDcwR3ZTS01ONFZZOEMxSXpSeFFWaDM2bEVTaVYtVG44ZjhSdlN5TXlSZXk2Rlo1dmFHRFlPbDdvMzNFWDV1eFFXSk5MQWdwZGExMXF6VDdKOC1tYWlkbXNjOHNBMm9Gc2hzUDZGUTE4TEc4Q2UtZ1hZSXlxUnVZdVIweE9CeXFtT1RoVDdRQjZOM2pwd1BRSXE2M0ZybFh6OG9lV3FrQUxWOFZzcFhxYWJrdlNFZ1NoRlQ1cE5vRG1pTVREVXhPRVZNRlZyU0dUcmx4b0NMbFlpQXR0NExSQjJMZXltTGlkeFJtTjdpTXNPWDVFR3E0dGVJeTIySVdKeFpJZ2lpS0VHWWlsb3BsVmhHOVphMjgyZkNyVkNrSUNXQ1owWDB5TVVqRHhqT3BVdlh0b2FfUHVCbFRhX1JwOHNYRA?oc=5",
    "source": "香港01",
@@ -4707,17 +4786,6 @@
    "signals": [
     "侵权"
    ]
-  },
-  {
-   "title": "真人演员竟然不如AI！AI短剧和真人长剧谁会赢？",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5sWnBqcTEwQkEzcGhFREg0ano1Vnh1SEk2SnR5Uk1GZkY0R0F3VWtnaDlyc25qQU9zMVlSdHJ2N25lTVF6WnVJR3liQUE?oc=5",
-   "source": "凤凰网",
-   "source_url": "https://feng.ifeng.com",
-   "time": "2026-12-02T08:00:00+00:00",
-   "lang": "zh",
-   "section": "ai",
-   "sentiment": "neutral",
-   "signals": []
   },
   {
    "title": "《乡村爱情》首部授权AI漫剧《乡村爱情修仙传》发布预告，凡达影业制作",
@@ -4869,7 +4937,10 @@
    "lang": "zh",
    "section": "ai",
    "sentiment": "neutral",
-   "signals": []
+   "signals": [],
+   "also": [
+    "Sohu"
+   ]
   },
   {
    "title": "#曝红果每天只能上500部剧# 曝红果每天只能上500部剧了，很多AI剧都被下架了….这能让观众重回长剧吗[泪奔] ​",
@@ -5175,17 +5246,6 @@
    ]
   },
   {
-   "title": "AI短剧洗牌将至，买量天花板或将年内触达",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xVHV5OXdldHBEcWFOVE5sVUpjOEQ2VlRmT05VRTJqQWtVM184WkpBaGhseVAxb0xoWndDZGpkQmVyZV9fcnZyRS0yWkVjdEVCTy13MGJ4dkt3YzgzWUZucQ?oc=5",
-   "source": "ThePaper.cn",
-   "source_url": "https://www.thepaper.cn",
-   "time": "2026-11-30T08:00:00+00:00",
-   "lang": "zh",
-   "section": "ai",
-   "sentiment": "neutral",
-   "signals": []
-  },
-  {
    "title": "热门AI漫剧IP首登大银幕 加速影院转型步伐",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSW80NWF1RGQ5bnZsZElqY1preDB6RGZ1dHhjQURhM2o5bG0tWDhkZ2FNdGE2RkZTV1dNc05nQWIxNFdMWUxmaEVLZ19Jc0d0THA4UVhfSnVTN0tJSWp2NEFOd3NNZE1QV0xUcjlIc1hUWEVPMmsxc3l6VC1uNTdPaE4tR2dndw?oc=5",
    "source": "新华网",
@@ -5197,17 +5257,6 @@
    "signals": [
     "加速"
    ]
-  },
-  {
-   "title": "77部AI短剧仅1部回本：AI互动影游出海，还能不能赚钱？",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JYU9BWnFKakFtZ1FlUDNROGM2T1EzTDRfR0Z6THE2V1lDWGEwbHlXWHZEQ016X1hZOTVvNjlSQ2xGc1NncF9lQ3QxMlgydXp0VFo4c19ZRlVnQQ?oc=5",
-   "source": "Enjoy出海",
-   "source_url": "https://enjoyglobal.net",
-   "time": "2026-11-30T08:00:00+00:00",
-   "lang": "zh",
-   "section": "ai",
-   "sentiment": "neutral",
-   "signals": []
   },
   {
    "title": "短剧演员回应遭欠薪5个月：受AI冲击兼职跑外卖",
@@ -5236,18 +5285,26 @@
    ]
   },
   {
-   "title": "29岁短剧演员刘渝展哭诉被欠薪五个月两千元片酬一直没拿到凌晨两点收工五点开工两天赶拍上百场戏直言2000元是横店两个月房租受AI短剧冲击没戏拍就跑外卖糊口",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9idElwc0p0bzYwZnYyR1hpeFlpd2tMXy0tWkFyNG95dFIxZ0E1XzFDejI4RTVXWTJYa2lLS2hsWGlzQ1ZJMnZmamxBUDl1b2ZPMWFPU1hn?oc=5",
-   "source": "腾讯新闻",
-   "source_url": "https://news.qq.com",
+   "title": "AI短剧洗牌将至，买量天花板或将年内触达",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xVHV5OXdldHBEcWFOVE5sVUpjOEQ2VlRmT05VRTJqQWtVM184WkpBaGhseVAxb0xoWndDZGpkQmVyZV9fcnZyRS0yWkVjdEVCTy13MGJ4dkt3YzgzWUZucQ?oc=5",
+   "source": "ThePaper.cn",
+   "source_url": "https://www.thepaper.cn",
    "time": "2026-11-30T08:00:00+00:00",
    "lang": "zh",
    "section": "ai",
-   "sentiment": "negative",
-   "signals": [
-    "冲击",
-    "没戏拍"
-   ]
+   "sentiment": "neutral",
+   "signals": []
+  },
+  {
+   "title": "77部AI短剧仅1部回本：AI互动影游出海，还能不能赚钱？",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JYU9BWnFKakFtZ1FlUDNROGM2T1EzTDRfR0Z6THE2V1lDWGEwbHlXWHZEQ016X1hZOTVvNjlSQ2xGc1NncF9lQ3QxMlgydXp0VFo4c19ZRlVnQQ?oc=5",
+   "source": "Enjoy出海",
+   "source_url": "https://enjoyglobal.net",
+   "time": "2026-11-30T08:00:00+00:00",
+   "lang": "zh",
+   "section": "ai",
+   "sentiment": "neutral",
+   "signals": []
   },
   {
    "title": "29岁短剧男演员自曝2000元片酬遭拖欠5个月演男主每天1000元2点收工5点起床2天拍百场戏受AI冲击送外卖贴补生活费",
@@ -5260,6 +5317,20 @@
    "sentiment": "negative",
    "signals": [
     "冲击"
+   ]
+  },
+  {
+   "title": "29岁短剧演员刘渝展哭诉被欠薪五个月两千元片酬一直没拿到凌晨两点收工五点开工两天赶拍上百场戏直言2000元是横店两个月房租受AI短剧冲击没戏拍就跑外卖糊口",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9idElwc0p0bzYwZnYyR1hpeFlpd2tMXy0tWkFyNG95dFIxZ0E1XzFDejI4RTVXWTJYa2lLS2hsWGlzQ1ZJMnZmamxBUDl1b2ZPMWFPU1hn?oc=5",
+   "source": "腾讯新闻",
+   "source_url": "https://news.qq.com",
+   "time": "2026-11-30T08:00:00+00:00",
+   "lang": "zh",
+   "section": "ai",
+   "sentiment": "negative",
+   "signals": [
+    "冲击",
+    "没戏拍"
    ]
   },
   {
@@ -5605,7 +5676,7 @@
   {
    "title": "订单增长50倍，广州打造AI短剧出海“好莱坞”",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wbVF0ZFUySDRsVllfcGNCc2VyeHA5b3JuWUNoaTEyd2FtNldoa3JWTXpEY2dsX0JzSnlXOTJEWVpReU5KTld6WWhWZFpUZ1dTZFQ2RHBHUTRDSlctNHZjaFNsZmZ6dw?oc=5",
-   "source": "东方财富",
+   "source": "东方财富网",
    "source_url": "https://finance.eastmoney.com",
    "time": "2026-11-27T09:11:35+00:00",
    "lang": "zh",
@@ -5772,30 +5843,6 @@
     "困境",
     "盗脸"
    ]
-  },
-  {
-   "title": "AI演员霸榜短剧圈，真人演员饭碗还稳吗？",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON2xaT28waEoyZHRXcGl2RnNaSkhNQnZINDlLWUlHQVdwQ3lsZ0puREtRRlZYRjBLcUJOTGg0NnNqQXpkajJxU3BETkhOX2M2S1ZUUnFwZlpYWnl4cG5oRTgwTUlkWEJ4RGNGc1MyM2oxRzRQX0hrd3VvWUJya3VXNVFpa0RSN0d4V3MySQ?oc=5",
-   "source": "Sohu",
-   "source_url": "https://m.sohu.com",
-   "time": "2026-11-26T10:01:58+00:00",
-   "lang": "zh",
-   "section": "ai",
-   "sentiment": "negative",
-   "signals": [
-    "饭碗"
-   ]
-  },
-  {
-   "title": "重庆小伙出海卖AI短剧，一部剧狂赚6600万",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03YzhpQnNwOTZMaUp1NEF2MTI1Y3pISDBrdGJxeHBlN0RvOW5lTnFwci00VzE2RDg3MVpjMmtSTzAtX1FnRndlby05aF85czJsemFRdy1wYk9YR3ZFbGoydw?oc=5",
-   "source": "电商派",
-   "source_url": "https://www.pai.com.cn",
-   "time": "2026-11-26T09:14:00+00:00",
-   "lang": "zh",
-   "section": "ai",
-   "sentiment": "neutral",
-   "signals": []
   }
  ],
  "douyin": {
@@ -13784,8 +13831,8 @@
     "heat": 119670000,
     "new": true,
     "score": null,
-    "fav": 1187000,
-    "like": 3346000,
+    "fav": 1202000,
+    "like": 3409000,
     "tags": [],
     "desc": "姜月初踏入万象天境，为替同僚报仇，怒斩仙官，惊动昆仑金母。随后她前往卧牛岭求道，为救秦知岁深入须弥教，争夺九色菩提。面对成仙路上的天劫，为守护大唐苍生，她决定以万妖凝聚道纹，开辟一条前所未有的成仙之路！",
     "ranks": {
@@ -13800,8 +13847,8 @@
     "heat": 112640000,
     "new": false,
     "score": null,
-    "fav": 933000,
-    "like": 2321000,
+    "fav": 944000,
+    "like": 2355000,
     "tags": [],
     "desc": "西境战事尘埃未定，新的风暴却已悄然逼近。东境虎视眈眈，边境再起波澜，林昭率领大军步步布局，一场更大的较量即将展开。与此同时，南境都城内暗流涌动，朝堂、权谋交织，各方势力又将如何抉择？当猎人与猎物的身份悄然转换，这一次，究竟是谁在布网，又是谁落入了局中？",
     "ranks": {
@@ -13816,8 +13863,8 @@
     "heat": 96490000,
     "new": false,
     "score": null,
-    "fav": 1296000,
-    "like": 4843000,
+    "fav": 1306000,
+    "like": 4888000,
     "tags": [],
     "desc": "各族强者苏醒，两大阵营于浩然之巅对峙。张道陵借上古至宝临时突破，促成休战契约，把天路角逐门槛提升至化藏境。陈极借机取回诸多秘宝，同伴云知意血脉本源躁动、性命垂危。众人深入险地寻得本源宝物稳住她的状态。陈极修行遇阻，闯入险域求取固本灵材，历经博弈得半份灵材，引来多方追剿，靠同伴驰援脱险。利益矛盾持续激化，火麟族大军压境，天路现世的危机步步逼近。",
     "ranks": {
@@ -13832,10 +13879,10 @@
     "heat": 70490000,
     "new": false,
     "score": null,
-    "fav": 2464000,
-    "like": 9751000,
+    "fav": 2534000,
+    "like": 10034000,
     "tags": [],
-    "desc": "在人人觉醒本命天赋的奇幻世界，少年尽飞尘觉醒罕见的高阶天赋，自此备受各方关注。他进入顶尖书院求学，结识一众同辈天骄，在历练竞赛与秘境探索中磨砺自我。面对潜藏的危机与多方博弈，少年坚守本心，和伙伴并肩前行，在一次次考\u0000\u0000验中收获成长与珍贵情谊。",
+    "desc": "在人人觉醒本命天赋的奇幻世界，少年尽飞尘觉醒罕见的高阶天赋，自此备受各方关注。他进入顶尖书院求学，结识一众同辈天骄，在历练竞赛与秘境探索中磨砺自我。面对潜藏的危机与多方博弈，少年坚守本心，和伙伴并肩前行，在一次次考\u0000验中收获成长与珍贵情谊。",
     "ranks": {
      "all": 4,
      "comic": 3
@@ -13848,8 +13895,8 @@
     "heat": 67820000,
     "new": false,
     "score": null,
-    "fav": 1816000,
-    "like": 5375000,
+    "fav": 1825000,
+    "like": 5407000,
     "tags": [],
     "desc": "独孤求败意外收到龙族少主的订婚请帖后，又接下保释狸猫的任务，闯入死亡率惊人的S级副本活体夜市，灵体怪的追杀，身份反转，多变规则接踵而至，就在所有人绝望之迹，s级副本的超强boss睁开眼睛，俯瞰着整个副本，一百多年了，让我看看，是谁来保释我了。",
     "ranks": {
@@ -13864,8 +13911,8 @@
     "heat": 65740000,
     "new": true,
     "score": null,
-    "fav": 1011000,
-    "like": 2142000,
+    "fav": 1013000,
+    "like": 2147000,
     "tags": [],
     "desc": "为让病中的爷爷安心，外科医生唐君瑶与季翰诚走入婚姻。性格迥异的两人起初约定三个月后各自选择，却在朝夕相处中逐渐读懂彼此。面对家庭变故与生活考验，唐君瑶始终坚守医者初心，认真工作、独立生活，勇敢维护自己的合法权益。季翰诚也逐渐放下偏见，学会尊重、理解与担当。从陌生疏离到真诚相伴，两人在磨合中共同成长，明白婚姻需要平等沟通，幸福更需要彼此珍惜。",
     "ranks": {
@@ -13880,8 +13927,8 @@
     "heat": 64200000,
     "new": false,
     "score": null,
-    "fav": 4632000,
-    "like": 11255000,
+    "fav": 4643000,
+    "like": 11292000,
     "tags": [],
     "desc": "武夫秦关奉师父之命下山入赘南家，机缘救下身中寒毒的南柔，两人互生情愫。他看似无灵力，实则实力强横，凭一身硬武闯万妖谷秘境，夺得失传剑诀，觉醒混沌体，南柔也觉醒太阴圣体。秦关接连硬撼各大宗门强敌，挫败灵剑学院、云岚宗的刁难，意外卷入魏国皇室叛乱，搅动多方势力博弈。伴随黑塔、幽冥犬两大助力登场，秦关的身世与师父留下的秘密逐步揭开，一边守护爱人与南家，一边追寻武夫剑道的更高境界，于乱世之中逆势崛起。",
     "ranks": {
@@ -13896,8 +13943,8 @@
     "heat": 63870000,
     "new": true,
     "score": null,
-    "fav": 420000,
-    "like": 1972000,
+    "fav": 418000,
+    "like": 1986000,
     "tags": [],
     "desc": "登天大会中，叶灵泷率青玄宗闯入正义塔重封混影妖虎，又在塔顶雷劫中破境出关。赛后罗浮殿借机围攻宗门，她与师兄并肩压住群雄，转而奔赴断魂山追查魔族布局。阴谋牵出九幽十八渊的传送陷阱，他们集结各派阻止入渊惨局，却不得不踏入落叶城，他们能否直面更大的劫难？",
     "ranks": {
@@ -13912,8 +13959,8 @@
     "heat": 63550000,
     "new": true,
     "score": null,
-    "fav": 428000,
-    "like": 656000,
+    "fav": 419000,
+    "like": 669000,
     "tags": [],
     "desc": "许糯与贺添叙学生时代是志趣相投的同窗，专注学业，毕业后各奔前程。多年后聚会重逢，两人都已步入职场、褪去青涩，重新认识了彼此的成长与担当。了解加深，那份建立在成熟三观上的欣赏渐转为真挚情意。他们以成年人的坦诚与分寸慢慢靠近、彼此成就，也懂得对的人不必急于一时，终会在各自发光后再次相逢。",
     "ranks": {
@@ -13928,8 +13975,8 @@
     "heat": 63200000,
     "new": false,
     "score": null,
-    "fav": 1666000,
-    "like": 3929000,
+    "fav": 1669000,
+    "like": 3938000,
     "tags": [],
     "desc": "乔韫在幼时摔坏了脑袋，后来被继妹抢了与太子的婚约，而她代嫁到了祁王府。都说祁王快要死，身边绝不久留活人。祁王也早知有人借大婚之际，往他身边安插奸细。所有人都以为，乔韫嫁给祁王的结果，不是被他折磨死，就是守寡一生。可是乔韫不仅和祁王相爱，最终成了摄政王妃。",
     "ranks": {
@@ -13944,10 +13991,10 @@
     "heat": 63180000,
     "new": false,
     "score": null,
-    "fav": 981000,
-    "like": 3641000,
+    "fav": 987000,
+    "like": 3659000,
     "tags": [],
-    "desc": "龙目城一役，少年陈昊宇以半神之躯越级阵斩七印剑主，名震夏国。他携神血欲复活亲友，却惊闻故人魂\u0000\u0000魄被神堂扣押；神狱战争机器火力四圣奉命追杀，反被他收服。为夺阴海黑印、救回同伴，陈昊宇率特殊系群雄闯入千渊海秘境，与神堂、联邦天才明牌厮杀神女暗中倒戈，远古妖奴俯首，夜修罗觉醒巫族传承、向天借刀，一刀斩碎空间法则。一群伪神以凡人之躯逆天而行，以热血笑泪守护家国荣光。",
+    "desc": "龙目城一役，少年陈昊宇以半神之躯越级阵斩七印剑主，名震夏国。他携神血欲复活亲友，却惊闻故人\u0000\u0000魂魄被神堂扣押；神狱战争机器火力四圣奉命追杀，反被他收服。为夺阴海黑印、救回同伴，陈昊宇率特殊系群雄闯入千渊海秘境，与神堂、联邦天才明牌厮杀神女暗中倒戈，远古妖奴俯首，夜修罗觉醒巫族传承、向天借刀，一刀斩碎空间法则。一群伪神以凡人之躯逆天而行，以热血笑泪守护家国荣光。",
     "ranks": {
      "all": 11,
      "comic": 7
@@ -13960,8 +14007,8 @@
     "heat": 62690000,
     "new": false,
     "score": null,
-    "fav": 804000,
-    "like": 1507000,
+    "fav": 805000,
+    "like": 1511000,
     "tags": [],
     "desc": "大靖七皇子萧景珩十岁丧母，“落水痴傻”被弃冷宫，人前啃鸡腿、学狗叫，任太子和满朝文武取笑，一装就是十年。一道赐婚圣旨，把镇北将军之女苏清鸢嫁给了这个“傻子”；洞房夜她拿刀抵住他的喉咙，他却清清醒醒地说三个月内，有人要在你爹书房放一封通敌信。两人结盟演戏，他以疯为盾，收谋士谢无咎、聚母妃旧部，戴上银面在雁门关大破北狄，一步步揭开母妃当年被毒杀的真相，直面笑里藏刀的太子和他背后的权臣。",
     "ranks": {
@@ -13976,8 +14023,8 @@
     "heat": 62300000,
     "new": false,
     "score": null,
-    "fav": 909000,
-    "like": 1818000,
+    "fav": 918000,
+    "like": 1835000,
     "tags": [],
     "desc": "林晚带着满级物资空间，来到了七十年代北大荒林场里的女知青。开局就是零下四十度，大雪封山。别人眼里的林场，狂风刮骨，啃冷硬窝头，冻得像鹌鹑，天天哭着喊着想回城。林晚眼里的林场，满山山珍，遍地野味，简直是个不用插电的天然大冰箱，赚工分，争先进，林晚摆摆手，不了不了，我只想关起门来苟着过冬。",
     "ranks": {
@@ -13992,8 +14039,8 @@
     "heat": 62000000,
     "new": false,
     "score": null,
-    "fav": 2786000,
-    "like": 12252000,
+    "fav": 2797000,
+    "like": 12295000,
     "tags": [],
     "desc": "她被亲姐姐夺去天赋！可万万没想到她没死成，还成了魔涧怪物们宠在掌心的小妖女！魔涧怪物们“谁动念念，就是和我们整个魔族宣战！”她重出五洲，剑斩仇人，碾压所有天才，收萌宠，习医制毒震天下！萌兽们“世上所有想要靠近主人的兽都是绿茶兽！虽萌必诛！”五洲天才们“求你们别喊我天才了，不知道妖女专挑天才揍吗？我不是天才我不配！",
     "ranks": {
@@ -14008,8 +14055,8 @@
     "heat": 60940000,
     "new": false,
     "score": null,
-    "fav": 1509000,
-    "like": 2607000,
+    "fav": 1516000,
+    "like": 2618000,
     "tags": [],
     "desc": "在一个架空的异能世界，进化者曾抵御界外危机，守护人类文明。然而，随着时间推移，部分人逐渐滥用力量，打破了普通人的平静生活。苏休本想与妹妹相依为命，却因一场突如其来的冲突失去至亲。为查明悲剧背后的真相，他开始探索自身隐藏的特殊能力，并被卷入接连发生的离奇事件。面对强者的压迫与各方势力的试探，他能否在悲痛中守住底线，阻止悲剧重演，为普通人争取平等与安宁？",
     "ranks": {
@@ -14024,8 +14071,8 @@
     "heat": 60480000,
     "new": false,
     "score": null,
-    "fav": 3534000,
-    "like": 9557000,
+    "fav": 3540000,
+    "like": 9578000,
     "tags": [],
     "desc": "二狗子原地修仙——还是被老骗子忽悠的那种。一个连猪食都要偷吃的苦命庄稼汉，意外捡到神葫芦，水能种地、能疗伤，还能随心变大变小。他不想争霸，不想长生，只想当地主娶媳妇。可仙道一入深似海，山贼追他，骗子坑他，人人都当他好欺负。直到有一天，整个修仙界才发现，这个只想种地的凡人，手里的葫芦比谁都硬。",
     "ranks": {
@@ -14040,8 +14087,8 @@
     "heat": 60340000,
     "new": true,
     "score": null,
-    "fav": 261000,
-    "like": 878000,
+    "fav": 264000,
+    "like": 891000,
     "tags": [],
     "desc": "1978年春，陆佳佳带着一家人进城。夏天她考了全市第一，秋天进了大学；那一年老家分了田。第二年，她夺得一场大赛的冠军，名字印上了报。同一年，薛彦南下，赶上南方起步，店开了，房也盖了。可钱一多，人就散了——二房为一笔钱冷了心，被赶出了门。第三年开春，她站在新楼前，手里攥着一串钥匙。那天他说，往后要做一个自己的牌子，叫加盐——她的佳，他的彦。",
     "ranks": {
@@ -14056,8 +14103,8 @@
     "heat": 59900000,
     "new": true,
     "score": null,
-    "fav": 246000,
-    "like": 907000,
+    "fav": 254000,
+    "like": 944000,
     "tags": [],
     "desc": "袁家的事告一段落后，林澈又接到几桩委托。有人想弄清一件旧事的来龙去脉，有人遇到难处，想请他帮忙。他顺着线索一路走访，慢慢学会了先听各方把话说完，再作判断。途中，他也结识了几位性格不同、遇事愿意搭把手的伙伴。刚忙完手头的事，又有人托他去一座陌生的城，打听一位长辈的下落。找人原本只是为了给委托人一个答复，可越往下打听，林澈越想知道，这一家人为何迟迟没能见上一面。",
     "ranks": {
@@ -14072,8 +14119,8 @@
     "heat": 59600000,
     "new": false,
     "score": null,
-    "fav": 585000,
-    "like": 1622000,
+    "fav": 587000,
+    "like": 1630000,
     "tags": [],
     "desc": "顾家有个小闺女丫蛋，人小嘴甜、心眼透亮；奶奶王春花说话办事干脆利落，是村里出了名的热心人。哥哥毛蛋爱读书、肯用功，妹妹跟着学，也成了个机灵懂事的小帮手。一家人勤勤恳恳过日子，得空就带着村里的小伙伴一起认字、算数、上山认野菜，谁家有事都愿意搭把手。日子过得简单，却被他们过得热热闹闹、有滋有味。这个冬天，丫蛋又冒出个新主意，一家人齐上阵，把平凡的小日子过成了村里人人称羡的模样。",
     "ranks": {
@@ -14088,10 +14135,10 @@
     "heat": 59260000,
     "new": true,
     "score": null,
-    "fav": 181000,
-    "like": 428000,
+    "fav": 184000,
+    "like": 434000,
     "tags": [],
-    "desc": "本剧围绕马家一家人的日常展开。公公马振山内敛稳重，小满与郑小霞夫妻和睦，一双儿女碗碗、槐槐天真鲜活。小满在街道做个体户摸底工作，帮大姨郑大霞对接电子表代销事宜，期间遭遇走私骗局，小满凭着细心、讲理，一封十六字电报厘清疑点，揪出骗子，帮大姨自证清白，还推动街道公开遴选代销点。记者二姐马砺瑾归家采访小满的事迹，稿件即将见报，同时她悄悄报名驻深市记者站，一家人的生活伴着时代新风缓缓向前。",
+    "desc": "本剧围绕马家一家人的日常展开。公公马振山内敛稳重，小满与郑小霞夫妻和睦，一双儿女碗碗、槐槐天真鲜活。小满在街道做个体户摸底工作，帮大姨郑大霞对接电子表代销事宜，期间遭遇走私\u0000骗局，小满凭着细心、讲理，一封十六字电报厘清疑点，揪出骗子，帮大姨自证清白，还推动街道公开遴选代销点。记者二姐马砺瑾归家采访小满的事迹，稿件即将见报，同时她悄悄报名驻深市记者站，一家人的生活伴着时代新风缓缓向前。",
     "ranks": {
      "all": 20,
      "ai": 5
@@ -14104,8 +14151,8 @@
     "heat": 58740000,
     "new": false,
     "score": null,
-    "fav": 500000,
-    "like": 2036000,
+    "fav": 504000,
+    "like": 2051000,
     "tags": [],
     "desc": "陆薇放下往日浮华，不再刻意逞强，凭着过人的眼界与判断力，牢牢抓住眼前机遇。重回职场，她细心甄别项目隐患，面对他人抢功从容拿出证据自证；家人遇困时，她挺身而出，帮亲人躲开危险。她与志同道合的伙伴结伴同行，携手化解流言风波，在一次次抉择里稳住步调，用心护着身边之人，踏踏实实地往前走，慢慢闯出属于自己的广阔天地。",
     "ranks": {
@@ -14120,10 +14167,10 @@
     "heat": 58560000,
     "new": false,
     "score": null,
-    "fav": 362000,
-    "like": 1079000,
+    "fav": 363000,
+    "like": 1083000,
     "tags": [],
-    "desc": "昆仑山巅，少年林野自幼随无名道长学医习武。他奉师命下山，来到江城，却是为了找沈冰清解除婚约。初入繁华都市，他以医术救人于危急，以武艺护佑身边之人，化解家族内斗\u0000\u0000，揭破暗中的诸多阴谋，直面地下势力与京城世家的层层考验。随身的血色古玉一块块拼合，尘封二十年的身世之谜也渐渐浮出水面。一诺既出，便以一身所学护她周全。",
+    "desc": "昆仑山巅，少年林野自幼随无名道长学医习武。他奉师命下山，来到江城，却是为了找沈冰清解除婚约。初入繁华都市，他以医术救人于危急，以武艺护佑身边之人，化解家族内\u0000\u0000斗，揭破暗中的诸多阴谋，直面地下势力与京城世家的层层考验。随身的血色古玉一块块拼合，尘封二十年的身世之谜也渐渐浮出水面。一诺既出，便以一身所学护她周全。",
     "ranks": {
      "all": 22,
      "ai": 7
@@ -14136,8 +14183,8 @@
     "heat": 58370000,
     "new": false,
     "score": null,
-    "fav": 292000,
-    "like": 633000,
+    "fav": 299000,
+    "like": 652000,
     "tags": [],
     "desc": "冬天尚未结束，狼群率先盯上了林晚。她揣着木屋钥匙，跟随护林队长周凛搬进深山二道梁子。门外，头狼夜夜试探，枪声撕破雪夜。门内，炉火熬汤，针线缝衣，两颗心越靠越近。一人一枪守山口，一人一灶守烟火，斗狼王，采野蜜，钓巨鱼，枪猎黑熊，满山珍馐尽入囊中。开春下山时二人满载而归，为全村带来一场久违的肉宴。深山相守期间，二人情根已深。",
     "ranks": {
@@ -14152,8 +14199,8 @@
     "heat": 58320000,
     "new": false,
     "score": null,
-    "fav": 741000,
-    "like": 2980000,
+    "fav": 745000,
+    "like": 3002000,
     "tags": [],
     "desc": "现代小伙周易，一觉睡醒发现自己在贞观七年的含章殿，然后被李世民盘问了半天，盘问中他发现自己可以回到现代。他跑回现代后，揣上手机、蹬着自行车跑回大唐，当面解释了为什么在含章殿以及自己的身世。长孙皇后听说周易是孤儿，就认他当了外甥，还把自己老爹留下的玉佩送给了他，周易便开始大唐皇外甥的生活。",
     "ranks": {
@@ -14168,8 +14215,8 @@
     "heat": 58080000,
     "new": true,
     "score": null,
-    "fav": 387000,
-    "like": 1051000,
+    "fav": 388000,
+    "like": 1053000,
     "tags": [],
     "desc": "农村女孩杨巧，为了受尽欺辱的家人不再受欺负，主动嫁给断了双腿的英雄周文辉。本以为是一场各取所需的婚姻，没想到，幸运的是从杨巧进门的第一天就被明事理的公婆当成了心尖宠，还处处替她家人撑腰。看在公婆的面子上，杨巧本想着跟无爱的丈夫相敬如宾，照顾他一辈子，可谁知那位原本冷漠的阴郁的英雄却突然性情大变，将她宠上了天。",
     "ranks": {
@@ -14184,10 +14231,10 @@
     "heat": 57510000,
     "new": false,
     "score": null,
-    "fav": 805000,
-    "like": 1539000,
+    "fav": 808000,
+    "like": 1546000,
     "tags": [],
-    "desc": "诡异游戏降临蓝星，传统怪谈被各国研究透了，设计师也已经枯竭，上亿人的产粮区危在旦夕。就在此时，林夜被随机抽中，成了大夏国最后的设计师。他放弃被用\u0000烂的老套路，反手搬出一套更狠的中式诡异，把外国玩家吓得不轻，也让濒临绝境的大夏部落一路翻盘。",
+    "desc": "诡异游戏降临蓝星，传统怪谈被各国研究透了，设计师也已经枯竭，上亿人的产粮区危在旦夕。就在此时，林夜被随机抽中，成了大夏国最后的设计师。他放弃被用烂的老套路，反手搬出一套更狠的中式诡异，把外国玩家吓得不轻，也让濒临绝境的大夏部落一路翻盘。",
     "ranks": {
      "all": 26,
      "comic": 13
@@ -14200,8 +14247,8 @@
     "heat": 56990000,
     "new": true,
     "score": null,
-    "fav": 222000,
-    "like": 243000,
+    "fav": 226000,
+    "like": 248000,
     "tags": [],
     "desc": "杂灵根弟子贺平生，凭一只聚宝盆从凡尘修到神界，凌驾天道之上，在神界站稳脚跟之后，本想为一方世界正道，却不料遭遇了前所未有的危机，无数强敌集结，越阶斩杀成了奢望，王敦系统失灵、骆冰瑶、辛宝宝接连失手，众人生死存亡只在一线之间，看贺平生等人如何破局！",
     "ranks": {
@@ -14216,8 +14263,8 @@
     "heat": 56940000,
     "new": false,
     "score": null,
-    "fav": 3961000,
-    "like": 5520000,
+    "fav": 3969000,
+    "like": 5533000,
     "tags": [],
     "desc": "在一个架空的异能世界，进化者曾抵御界外危机，守护人类文明。然而，随着时间推移，部分人逐渐滥用力量，打破了普通人的平静生活。苏休本想与妹妹相依为命，却因一场突如其来的冲突失去至亲。为查明悲剧背后的真相，他开始探索自身隐藏的特殊能力，并被卷入接连发生的离奇事件。面对强者的压迫与各方势力的试探，他能否在悲痛中守住底线，阻止悲剧重演，为普通人争取平等与安宁？",
     "ranks": {
@@ -14232,8 +14279,8 @@
     "heat": 56630000,
     "new": true,
     "score": null,
-    "fav": 266000,
-    "like": 638000,
+    "fav": 272000,
+    "like": 655000,
     "tags": [],
     "desc": "江华市异能基地步步紧逼，纪川遭算计被远距离转移至新泽市。从收服幸运女神，到化身“信仰之神”掌控新基地，尸之王威名远播。为营救挚友宋淮，纪川强势重返江华市，却意外掀开末世爆发的真正底牌。异动之门轰然开启，平行时空与异世界通道交汇，两界历史因他的介入而发生剧变。",
     "ranks": {
@@ -14248,8 +14295,8 @@
     "heat": 56410000,
     "new": false,
     "score": null,
-    "fav": 588000,
-    "like": 1807000,
+    "fav": 589000,
+    "like": 1810000,
     "tags": [],
     "desc": "七十年代末的家属大院，人人喊沈知意一声小媳妇。她追了陆峥十年，送汤、补衣、替他挡闲话，只当那门娃娃亲迟早要成。直到一个早春上午，她端着热汤站在陆家门外，听见门里那人说我不认这门亲。汤还烫手，她把手收了回来。大院还是那个大院，她只是不再往那扇门里走了。",
     "ranks": {
@@ -14264,8 +14311,8 @@
     "heat": 56310000,
     "new": false,
     "score": null,
-    "fav": 913000,
-    "like": 2102000,
+    "fav": 914000,
+    "like": 2104000,
     "tags": [],
     "desc": "结婚五年，沈南乔倾尽娘家资源助丈夫公司上市，撞破丈夫已有一个四岁的儿子。她果断离婚，转身嫁给港城陆寒舟，本以为只是场各取所需的婚姻，不料冷面董事长对她日渐生情，两个萌娃更是将她视若亲母。当霍家费尽心思攀附陆寒舟时，才发现曾被他们嫌弃的女人，竟成了高攀不起的陆太太，而沈南乔意外怀上双胎，也揭开了前夫引以为傲的血脉谎言。",
     "ranks": {
@@ -14280,8 +14327,8 @@
     "heat": 56120000,
     "new": false,
     "score": null,
-    "fav": 3965000,
-    "like": 3395000,
+    "fav": 3968000,
+    "like": 3399000,
     "tags": [],
     "desc": "宣和七年，清北历史系高材生傅卿尘坠井魂附成了受尽白眼的魏国公府废物纨绔赘婿。辽国覆灭，金军压境，汴京却依旧醉生梦死。唯有他知道——一年后，靖康之耻将至，北宋将亡。从受尽白眼的赘婿起步，他凭千年历史记忆，算人心、破迷局、聚势力，在朝堂权谋的刀锋上游走，于暗处铸就抗金根基。身后是将士，身旁是从“不相宜”到生死相托的妻子相宜。",
     "ranks": {
@@ -14297,9 +14344,9 @@
     "new": false,
     "score": null,
     "fav": 320000,
-    "like": 852000,
+    "like": 853000,
     "tags": [],
-    "desc": "徐晓莉自掏二十万修整自家空地做停车场，每月仅收五十元维护费，解决小区车位紧张的难题。新\u0000住户小林求来车位后，反倒举报她无证经营，致使徐晓莉被罚六千元。徐晓莉依规整改，焊死围栏封停场地。失去车位的邻居叫苦不迭，王彪又锯开围栏，伙同小林私自收费敛财，到处惹出事端。之后徐晓莉将场地合法租给专业停车公司。王彪、小林因寻衅犯法得到惩处，居民们也为当初的短视，吞下了苦果。",
+    "desc": "徐晓莉自掏二十万修整自家空地做停车场，每月仅收五十元维护费，解决小区车位紧张的难题\u0000。新住户小林求来车位后，反倒举报她无证经营，致使徐晓莉被罚六千元。徐晓莉依规整改，焊死围栏封停场地。失去车位的邻居叫苦不迭，王彪又锯开围栏，伙同小林私自收费敛财，到处惹出事端。之后徐晓莉将场地合法租给专业停车公司。王彪、小林因寻衅犯法得到惩处，居民们也为当初的短视，吞下了苦果。",
     "ranks": {
      "all": 33,
      "ai": 12
@@ -14312,8 +14359,8 @@
     "heat": 55810000,
     "new": false,
     "score": null,
-    "fav": 1952000,
-    "like": 3709000,
+    "fav": 1956000,
+    "like": 3717000,
     "tags": [],
     "desc": "自幼跟着长辈修习古法的南栀，意外得知自己与一户人家有着血缘渊源。本想安稳度日，却察觉宅院之中气息有异。旁人起初难以理解她的见解，直到她引导妹妹感知到特殊异动。南栀得知堂嫂身体抱恙、妹妹满心愧疚，便随同兄妹赶往医院，一路理顺状况。她出手相助帮堂嫂渡过难关，众人方才知晓她身怀本事，她也由此察觉两家之间的福运纠葛暗藏隐情。",
     "ranks": {
@@ -14328,8 +14375,8 @@
     "heat": 55760000,
     "new": false,
     "score": null,
-    "fav": 718000,
-    "like": 3380000,
+    "fav": 720000,
+    "like": 3391000,
     "tags": [],
     "desc": "下界奇才叶秋于白鹿书院诗会俘获搅局的华光圣殿长老，更悟出至高儒道，集儒佛魔三力。恰逢琅琊洞天天门开启、不死神木现世，天下天骄齐聚试炼。他凭八荒斩龙阵与红莲业火鏖战不死不灭的魔吼族群，又遭华惊羽偷袭，死战后卷入无尽魔域。仙域中明月挺身抗衡华光圣主布下的截杀之局；魔域里叶秋收服魔灵、炼制神魔丹，于上古遗迹中走向魔神巅峰。",
     "ranks": {
@@ -14344,8 +14391,8 @@
     "heat": 55700000,
     "new": true,
     "score": null,
-    "fav": 496000,
-    "like": 865000,
+    "fav": 497000,
+    "like": 872000,
     "tags": [],
     "desc": "前台温荞素面朝天，却因保守被男友当众指责。失恋当晚她改头换面来到酒吧，却意外邂逅神秘男人傅衍衡。再度重逢，他竟是合作方上司，温荞一心装傻装不熟，拼命躲他。而傅衍衡步步紧逼，拆穿她的伪装，护她远离同事、原生家庭的打压。从死缠烂打追求到全家呵护，傅衍衡一点点治愈她的自卑。她终于明白，不用完美，也值得被偏爱。",
     "ranks": {
@@ -14360,10 +14407,10 @@
     "heat": 55570000,
     "new": false,
     "score": null,
-    "fav": 461000,
-    "like": 2567000,
+    "fav": 468000,
+    "like": 2603000,
     "tags": [],
-    "desc": "林澈只是顺手给旧庙里的塑像洗了把\u0000\u0000脸，没想到，这一洗竟洗出两位新朋友，一位穿黑，一位穿白。打那以后，他的解厄轩就热闹起来，乡亲刚开口讲事，旁边听热闹的倒先抢着发问。这天，杨家接连丢了十几只鸡，院子前后都有监控，偏偏谁也没拍着。林澈陪杨叔从头看起，别人盯着鸡圈的门，他却发现，每回院里一有动静，隔壁那只低头吃草的公羊，就会悄悄抬起头。",
+    "desc": "林澈只是顺手给旧庙里的塑像洗了\u0000\u0000把脸，没想到，这一洗竟洗出两位新朋友，一位穿黑，一位穿白。打那以后，他的解厄轩就热闹起来，乡亲刚开口讲事，旁边听热闹的倒先抢着发问。这天，杨家接连丢了十几只鸡，院子前后都有监控，偏偏谁也没拍着。林澈陪杨叔从头看起，别人盯着鸡圈的门，他却发现，每回院里一有动静，隔壁那只低头吃草的公羊，就会悄悄抬起头。",
     "ranks": {
      "all": 37,
      "comic": 19
@@ -14376,8 +14423,8 @@
     "heat": 55460000,
     "new": true,
     "score": null,
-    "fav": 299000,
-    "like": 804000,
+    "fav": 300000,
+    "like": 809000,
     "tags": [],
     "desc": "方余五岁时父母分开，此后跟着父亲生活。后妈张秀梅心疼这孩子，把他当亲生的养，吃穿起居都照顾得上心。方余念书也刻苦，成绩一直不错；长大后自己创业，把日子一点点过了起来，也让张秀梅过上了安稳舒坦的生活。母亲林芳听说他有了出息，便找上门来，提起从前的事。方余听她把话说完，平静地应了几句，也把往后的界限讲清楚了。",
     "ranks": {
@@ -14392,8 +14439,8 @@
     "heat": 55270000,
     "new": true,
     "score": null,
-    "fav": 202000,
-    "like": 529000,
+    "fav": 203000,
+    "like": 531000,
     "tags": [],
     "desc": "痛失爱子的崔秀兰辗转寻到亡子留下的一双儿女——林天阳与林安安。她不敢贸然相认，只以清洁工的身份走进那间老旧出租屋，陪兄妹尝三餐清简，看他们在冷暖人间是否仍守本心。讹诈与刁难接踵而至，她不动声色地挡在暗处。可这双苍老的手，究竟还能瞒多久？",
     "ranks": {
@@ -14408,8 +14455,8 @@
     "heat": 55170000,
     "new": false,
     "score": null,
-    "fav": 1763000,
-    "like": 5400000,
+    "fav": 1769000,
+    "like": 5424000,
     "tags": [],
     "desc": "演员林岁在舞台遇害，被拉入续命游戏，觉醒唯一职业欺诈师，只要谎言被相信，就能化为现实。她在“谁是外来者”中伪装身份，于“致命问答”里智斗考官，踏入“凛冬群山”揭穿骗局，赴“天之上的狂宴”欺瞒神明，再闯“绝望列车特快号”，破解“飞跃疯人院”的记忆轮回。六场生死局中，她以演技编织谎言，周旋于各大组织与神明之间，逐渐从任人摆布的棋子，变成操纵的人。",
     "ranks": {
@@ -14424,8 +14471,8 @@
     "heat": 55070000,
     "new": false,
     "score": null,
-    "fav": 632000,
-    "like": 1419000,
+    "fav": 633000,
+    "like": 1423000,
     "tags": [],
     "desc": "杂灵根弟子贺平生，凭一只聚宝盆从凡尘修到神界，买神舟遭城主府“无现货”刁难，花双倍价购得船号，却被强占船位、当众挑衅。贺平生怒砸小船，擂台上以九阴神蝶吞尽对方神念。第七辅神随即隔离虚空索要神蝶，贺平生被迫交换混天果、九品木剑与传送符；不料老曹竟留下与神帝密谈，神蝶原样归还，神帝还亲手打通回贺家的空间通道。老曹究竟是谁？这场因果才刚开头。",
     "ranks": {
@@ -14440,8 +14487,8 @@
     "heat": 54980000,
     "new": false,
     "score": null,
-    "fav": 1375000,
-    "like": 2177000,
+    "fav": 1387000,
+    "like": 2198000,
     "tags": [],
     "desc": "老婆根本没出手，嘴硬傲娇的席星野却自己演完了一整部甜剧！结婚后\u0000，冷艳全能的沈青瓷不过淡定立规矩、走流程，就轻松把不可一世的他改造成按时回家的乖乖夫。兄弟笑他彻底怂了，他反倒越想越甜，老婆管得严，分明是爱惨了我！笑闹背后满是双向奔赴的温情，习惯独自扛事的她，有了笨拙却满眼偏爱的依靠。曾满身叛逆的他，也因她找到真正归属。最后彻底真香，没办法，爱上老婆轻而易举！",
     "ranks": {
@@ -14456,8 +14503,8 @@
     "heat": 54970000,
     "new": false,
     "score": null,
-    "fav": 845000,
-    "like": 3988000,
+    "fav": 850000,
+    "like": 4015000,
     "tags": [],
     "desc": "无cp；前导演予初因为一场阴谋身败名裂，再无执导机会。将死之际，她主动进入无限流世界，靠着看30秒广告原地复活的天赋，硬生生莽穿了整个玩家界。可这一次，她玩脱了，跟四星副本BOSS大战后，再睁眼，她成了BOSS。没有系统面板，没有队友，只有一艘破败的帆船和一部不断弹出消息的手机。租赁副本、匹配玩家、设计规则，从被轻视的新人到无人敢小觑的导演，这个由BOSS统治的世界，该换个讲故事的人了！",
     "ranks": {
@@ -14472,8 +14519,8 @@
     "heat": 54910000,
     "new": false,
     "score": null,
-    "fav": 363000,
-    "like": 814000,
+    "fav": 365000,
+    "like": 818000,
     "tags": [],
     "desc": "秦添这辈子走得最远的一趟，是在床上翻了个身。竟然翻到了古代。利用现代资源，辅佐公主夺位，秦添身份水涨船高，就在他准备享受从龙之功之时，却被贵妃拼命阻止，她认为登基为帝的公主，已经不再是那个生死与共的战友，一面是拉着他私奔的贵妃，一面是朝堂上等着他的女帝，秦添陷入两难的选择。",
     "ranks": {
@@ -14488,8 +14535,8 @@
     "heat": 54700000,
     "new": false,
     "score": null,
-    "fav": 3483000,
-    "like": 8101000,
+    "fav": 3488000,
+    "like": 8113000,
     "tags": [],
     "desc": "苏默意外来到漂浮于黑海之上的废土巨构“沧墟方舟”底层游民区，身无分文险些被驱逐。他觉醒“专注到底”天赋，靠手工复装一级弹换取生存资本，修复旧冲压机大幅提升产能。借弹药需求暴涨的行情，他做空弹壳垄断原材料、抄底配套物料赚取第一桶金，又意外考取中级机械师认证，注册第五拾荒队，收留少女阿鱼，将小作坊逐步正规化，在危机四伏的底层方舟站稳脚跟。",
     "ranks": {
@@ -14504,8 +14551,8 @@
     "heat": 54530000,
     "new": true,
     "score": null,
-    "fav": 296000,
-    "like": 583000,
+    "fav": 298000,
+    "like": 586000,
     "tags": [],
     "desc": "书香门第的沈星辞，对外是温婉娴静的才女，私下灵动率真，同时拥有不为人知的画家身份。受家庭安排，她与行事沉稳的顾修明开启共同生活，顾修明意外能够听见她的内心独白，被这份巨大反差深深吸引。身世真相揭开，沈星辞并非沈家血脉，原生家庭意图更换婚约对象。二人挣脱亲情枷锁，抛开世俗标签，看见彼此最真实的模样，双向救赎，收获平等真挚的爱情。",
     "ranks": {
@@ -14520,8 +14567,8 @@
     "heat": 54520000,
     "new": false,
     "score": null,
-    "fav": 5896000,
-    "like": 7285000,
+    "fav": 5901000,
+    "like": 7298000,
     "tags": [],
     "desc": "天才制作人周念捧红了闺蜜林瑶，却被设计夺走作品、推下站台。周念一晃化身为少女沈栀，之后她亲自登台，与三个命运各异的女孩组团杀回娱乐圈，给大家带来超绝原创完整舞台呈现。舞台上争王冠，聚光灯外追真相，同时还要应付娱乐圈的明枪暗箭。随着真相一步步揭开，她才发现要做的事情还有更多。",
     "ranks": {
@@ -14536,8 +14583,8 @@
     "heat": 54480000,
     "new": false,
     "score": null,
-    "fav": 726000,
-    "like": 2071000,
+    "fav": 727000,
+    "like": 2075000,
     "tags": [],
     "desc": "上一次，林峰因轻信合伙人，倾尽家财、一败涂地。重来一次，他从东岗村废品站起步，凭借精湛的清洗本领，让被水泡、被尘封、被遗弃的旧物重焕光彩。从旧鞋旧包到家电、汽车，他不断拓展生意，结识伙伴，打造自己的事业。面对昔日仇人的算计，林峰以诚信、实力和智慧守住成果，把平凡日子过成蒸蒸日上的新人生。",
     "ranks": {
@@ -14552,8 +14599,8 @@
     "heat": 54430000,
     "new": false,
     "score": null,
-    "fav": 1388000,
-    "like": 5401000,
+    "fav": 1392000,
+    "like": 5454000,
     "tags": [],
     "desc": "历朝历代帝王驾崩后，皆会降临神秘的皇帝城，此间一日抵外界一年，亡者可原地复生，却也藏着城外的未知凶险与营建家园的考验。从秦汉到隋唐的帝王们，从初到时的恩怨互怼、嬉笑打闹，渐渐走向并肩协作，建屋垦荒、出城探境、共御异险，在笑闹与历练中回望王朝兴衰，守着华夏一脉的家国底色。新皇接连降临，更多未知际遇正悄然展开。",
     "ranks": {
@@ -14568,10 +14615,10 @@
     "heat": 54250000,
     "new": false,
     "score": null,
-    "fav": 340000,
-    "like": 972000,
+    "fav": 341000,
+    "like": 973000,
     "tags": [],
-    "desc": "苏桐婚礼当天，警察突至，记恨多年的姐姐车祸离世，留下患白血病的五岁侄女乐乐。她本不愿收养，却心软留下孩子，当场揭穿未婚夫出轨、果断退婚。她不知道\u0000\u0000，回国寻侄的霍凛舟，身份远比想象更惊人。为筹医药费，苏桐隐藏清北天赋入职霍氏，遭情敌刁难。在乐乐的撮合下二人渐生情愫，而姐姐当年弃她的真相，才刚刚浮出水面。",
+    "desc": "苏桐婚礼当天，警察突至，记恨多年的姐姐车祸离世，留下患白血病的五岁侄女乐乐。她本不愿收养，却心软留下孩子，当场揭穿未婚夫出轨、果断退婚。她不知道，回国寻侄的霍凛舟，身份远比想象更惊人。为筹医药费，苏桐隐藏清北天赋入职霍氏，遭情敌刁难。在乐乐的撮合下二人渐生情愫，而姐姐当年弃她的真相，才刚刚浮出水面。",
     "ranks": {
      "all": 50,
      "real": 10
@@ -14584,8 +14631,8 @@
     "heat": 54100000,
     "new": false,
     "score": null,
-    "fav": 596000,
-    "like": 2025000,
+    "fav": 598000,
+    "like": 2035000,
     "tags": [],
     "desc": "江澜凭借进化能力在三个月内成长为百米蛟龙，却始终保留着完整的善良本心。在各方支持下，江澜不断蜕变成长为五爪金龙。面对接踵而至的兽潮危机，与沈观海等武者并肩作战，屡次化解险情，守护了安宁，书写了一段携手守护家园的传奇。",
     "ranks": {
@@ -14600,8 +14647,8 @@
     "heat": 54070000,
     "new": false,
     "score": null,
-    "fav": 442000,
-    "like": 985000,
+    "fav": 443000,
+    "like": 988000,
     "tags": [],
     "desc": "女主沐恬恬做完任务重回这个古代世界。以前她不得已伤害过少年印伽寒，等再见面，对方已经变成手握大权的国师，心里满是怨恨。女主不逃避过去的错误，主动认错，用真心一点点融化男主心里的伤疤。宫廷斗争、各方麻烦接踵而来，两人携手闯关，解开一堆误会，互相治愈内心伤痛，放下过往心结，克服重重阻碍，好好走到了一起。",
     "ranks": {
@@ -14616,8 +14663,8 @@
     "heat": 54060000,
     "new": false,
     "score": null,
-    "fav": 235000,
-    "like": 466000,
+    "fav": 237000,
+    "like": 470000,
     "tags": [],
     "desc": "永夜笼罩大地，陈野与车队继续迁徙。怪物皮卡升级后，他们仍接连遭遇伪装亲友的诡异、开门诡和黑暗潮汐。众人在失散、牺牲与重聚中艰难求生，徐丽娜成为奇物共生者，新伙伴也加入队伍。随后车队闯入危机四伏的乱坟海，在诡异包围中寻找生路，新的危机随之而来。",
     "ranks": {
@@ -14632,8 +14679,8 @@
     "heat": 53960000,
     "new": true,
     "score": null,
-    "fav": 54000,
-    "like": 144000,
+    "fav": 55000,
+    "like": 148000,
     "tags": [],
     "desc": "李锋达成至高武道，医术无敌，性喜自由。对师父指定的婚约非常不满，于是假扮乞丐前去履行婚约。希望宋家瞧不起他，然后悔婚。奈何，宋灵儿信守承诺，毫不嫌弃，还心疼李锋的遭遇，百般对他好。李峰心想，剧本好像不该这么演啊，天下间怎么会有这么好的老婆？",
     "ranks": {
@@ -14648,8 +14695,8 @@
     "heat": 53790000,
     "new": true,
     "score": null,
-    "fav": 131000,
-    "like": 205000,
+    "fav": 135000,
+    "like": 208000,
     "tags": [],
     "desc": "苏念的美食事业蒸蒸日上，客似云来·御品糕饼盛大开张，连推关东煮、香煎猪排乌龙面、八色寿司与香芋椰香西米露等新味，门庭若市。她以创新经营与真诚待客赢得同行敬重、贵客倾心，并扶持高小凤等村中女子凭双手自立成才。丈夫盛铭苦读夺魁、金榜题名，全村同贺。苏念心怀乡邻，谋划连锁食驿，把一门手艺做成带动全村共同致富的事业，善良坚韧，前路越走越亮堂。",
     "ranks": {
@@ -14664,8 +14711,8 @@
     "heat": 53720000,
     "new": true,
     "score": null,
-    "fav": 161000,
-    "like": 454000,
+    "fav": 166000,
+    "like": 464000,
     "tags": [],
     "desc": "为了让华夏音乐走向世界，歌手林枫带领飞鸟娱乐参加音乐盛典。面对众多实力强劲的对手，他与伙伴们凭借一首首动人的歌曲闯入决赛，赢得代表华夏出征全球音乐争霸赛的机会。世界舞台上，新的挑战接踵而至。林枫能否与伙伴们突破重围，让华夏的歌声响彻世界？",
     "ranks": {
@@ -14680,10 +14727,10 @@
     "heat": 53720000,
     "new": false,
     "score": null,
-    "fav": 2273000,
-    "like": 7137000,
+    "fav": 2277000,
+    "like": 7159000,
     "tags": [],
-    "desc": "独孤求败深知一个道理，在异世，就要断情绝爱，任何阻拦他成为强者的人，成为全域首位五级车主后，被烙下七七追杀印记，别人把他当成行走的宝库，他却把追杀者视作送货上门的散财童子。可合区的强者围杀而来，沉寂已久的龙族再次降临，这场席卷全域的生存之战，才真正开始！",
+    "desc": "独孤求败深知一个道理，在异世，就要断情绝爱，任何阻拦他成为强者的人，成为全域首位五级车主后，被烙下七七追杀印记，别人把他当成行走的宝\u0000\u0000库，他却把追杀者视作送货上门的散财童子。可合区的强者围杀而来，沉寂已久的龙族再次降临，这场席卷全域的生存之战，才真正开始！",
     "ranks": {
      "all": 57,
      "comic": 30
@@ -14696,8 +14743,8 @@
     "heat": 53670000,
     "new": false,
     "score": null,
-    "fav": 555000,
-    "like": 772000,
+    "fav": 561000,
+    "like": 783000,
     "tags": [],
     "desc": "少年江凡的江湖漂泊之路展开，有江湖诡谲、势力纷争，却始终藏着滚烫的底色。江凡虽身怀不凡，却只求烟火寻常，心怀善意，偶遇落难之人愿意伸手相助。纵使一路被多方势力追杀，深陷乱局，也坚守本心，不恃强凌弱。书中既有江湖刀光剑影，也有市井烟火温情，乱世之中普通人坚守善良与道义，于浮沉之间守住心中坦荡，读懂平凡人亦可守住风骨，在风波里守住本心，便是最好的人生修行。",
     "ranks": {
@@ -14712,8 +14759,8 @@
     "heat": 53650000,
     "new": true,
     "score": null,
-    "fav": 178000,
-    "like": 378000,
+    "fav": 181000,
+    "like": 386000,
     "tags": [],
     "desc": "少女简沅穿进星际小说，成了半年后陨落的炮灰。一次意外，她和楚曜达成合作，入驻暗域接取任务谋生。面对接踵而来的危机与情感试探，简沅始终坚持自己的选择，在守护自由与寻找归处的路上，悄然改变着身边的人。待到圣域失控，调衡者们纷纷撤离，一众顶级强者穿过慌乱人群，停在她身前“我们来接您回家了。”简沅“不是！我来暗域只是想攒钱远离纷争啊！”",
     "ranks": {
@@ -14728,8 +14775,8 @@
     "heat": 53610000,
     "new": true,
     "score": null,
-    "fav": 133000,
-    "like": 426000,
+    "fav": 137000,
+    "like": 441000,
     "tags": [],
     "desc": "危局之中，谢寻昼身世大白，故人纷纷挺身相护。温续春循着狱墙上的画回到最初，以谢寻昼的妻子之名陪他走过一个月，把往后十年的风雨提前说给他听。别后他独自走过漫漫长路，终以真名归来，只做谢寻昼。十年守候，故人皆安，那些遗憾终得圆满，他也等回了满眼春光的她。",
     "ranks": {
@@ -14745,7 +14792,7 @@
     "new": false,
     "score": null,
     "fav": 709000,
-    "like": 1658000,
+    "like": 1659000,
     "tags": [],
     "desc": "省城南锣鼓巷五进别院聚居一众上古精怪。胡小凤抓住商机开办制衣坊，瞄准外宾招待会，想靠凤凰、孔雀灵羽织就高定礼服赚取外汇。另一边境外势力开出巨额悬赏，派遣毒寡妇、黑蝎、蛇王三名潜入省城，妄图抓捕混血妖幼崽。他们放出毒虫夜袭，不料毒虫反倒沦为幼崽的夜宵。他们受挫后改换伪装，借港商捐赠医疗设备混入官方体系，计划借着体检暗中下手，各方博弈就此拉开。",
     "ranks": {
@@ -14760,8 +14807,8 @@
     "heat": 53550000,
     "new": false,
     "score": null,
-    "fav": 1705000,
-    "like": 4057000,
+    "fav": 1708000,
+    "like": 4062000,
     "tags": [],
     "desc": "解封第十天，苏默为洗白私藏的能量块借打捞器出\u0000\u0000海，本想演戏掩人耳目，竟真从海底捞到第二块，顺势高调出货完成洗白。他大量收购大鱼开“盲盒”，队员阿鱼凭欧皇体质接连开出三块能量块。打捞器维修订单爆单，海上来客事件导致打捞区封锁，预判弹药涨价，联合赵嫂子分批囤入一级弹材料，带动多支拾荒队跟风入局，价格冲高后清仓获利。他完成梅姨委托，修好气体检测仪，换取能量转换器，攻克关键技术难关，顺利试制出自制二级弹。",
     "ranks": {
@@ -14776,8 +14823,8 @@
     "heat": 53540000,
     "new": false,
     "score": null,
-    "fav": 723000,
-    "like": 6924000,
+    "fav": 727000,
+    "like": 6963000,
     "tags": [],
     "desc": "殷念为救被九尾宗带走的生母远赴无上神域，历经了血脉淬炼，还想用凤元涅槃浆，救下重伤的元辛碎。她接任学院首席、守护云村，又代表神域参加大域比试争夺续骨草。苦战中元辛碎独力扛下八成危机，两人在生死关头并肩抗敌。殷念假死隐匿，循生母气息追查九尾界域；万域时\u0000代已然开启，她能否寻回界域救回母亲？",
     "ranks": {
@@ -14792,8 +14839,8 @@
     "heat": 53530000,
     "new": false,
     "score": null,
-    "fav": 613000,
-    "like": 2511000,
+    "fav": 615000,
+    "like": 2518000,
     "tags": [],
     "desc": "林清言心疼隐忍半生的婆婆周慧兰，遇事挺身而出，整顿赵家歪风。赵明宇在女友影响下逐步摆脱原生家庭的软弱，学会拒绝不合理索取。双方家长见面风波不断，大姑儿子孟浩嫉妒赵明宇，暗中挑拨离间，经历彩礼纠纷、老家亲戚搅局等重重矛盾，周慧兰逐步觉醒，不再一味忍气吞声；赵明宇扛起小家责任，夫妻二人同心守护小家庭的幸福，坚守做人的底线。",
     "ranks": {
@@ -14808,8 +14855,8 @@
     "heat": 53530000,
     "new": true,
     "score": null,
-    "fav": 138000,
-    "like": 264000,
+    "fav": 137000,
+    "like": 270000,
     "tags": [],
     "desc": "为救身陷牢狱的谢寻昼，温续春顶着满头白发、四处奔走。师父现身，揭开她的身世与旧佩之谜，各方算计步步紧逼。她再一次通过画回到永昌十年太庙那一夜，在重重围困中与他重逢。从永昌十二年醒来后事态急转直下，谢寻昼秋后问斩变成了斩立决，留给她的时间所剩无几。",
     "ranks": {
@@ -14824,10 +14871,10 @@
     "heat": 53440000,
     "new": false,
     "score": null,
-    "fav": 206000,
-    "like": 1069000,
+    "fav": 208000,
+    "like": 1082000,
     "tags": [],
-    "desc": "家住山东的李向东从出生就饭量惊人，家里粮食不够不得不远赴北大荒双井村投奔姑姑，半路遭两狼围堵，凭蛮力\u0000\u0000反杀一头。落户后因饭量远超常人，他靠进山打猎谋生，结识猎人张解放，偶遇知青王阳，二人合力猎获黑熊售予农场，又出手平定村里狼患，赢得村民敬重。途中迷路救下女医生陈怡，机缘下得老猎人孟老爷子传授狩猎技艺。正当他日子渐有起色时，深山中一场未知的凶险正悄然袭来。",
+    "desc": "家住山东的李向东从出生就饭量惊人，家里粮食不够不得不远赴北大荒双井村投奔姑姑，半路遭两狼围堵，凭蛮力反\u0000\u0000杀一头。落户后因饭量远超常人，他靠进山打猎谋生，结识猎人张解放，偶遇知青王阳，二人合力猎获黑熊售予农场，又出手平定村里狼患，赢得村民敬重。途中迷路救下女医生陈怡，机缘下得老猎人孟老爷子传授狩猎技艺。正当他日子渐有起色时，深山中一场未知的凶险正悄然袭来。",
     "ranks": {
      "all": 66,
      "ai": 18
@@ -14840,10 +14887,10 @@
     "heat": 53380000,
     "new": false,
     "score": null,
-    "fav": 1862000,
-    "like": 5919000,
+    "fav": 1864000,
+    "like": 5928000,
     "tags": [],
-    "desc": "苏默在D区遭遇畸变污染体，一级弹完全失效，死里逃生后决心研制二级弹。方舟重启动力系统征召全体机械师，苏默临危处置高压管路泄漏事故立功，带回耐腐蚀合金板、海水过滤芯等珍稀零件。返程后工坊遭铁脊兽突袭、方舟全面断水，他自制海水过滤器渡过危机。解封后苏默修复打捞器拓展生意工坊生意火爆。陈老四送来一条大头鲵作为谢礼，苏默剖鱼时，意外在鱼腹中发现能量块，于是买下\u0000大批滞销大鱼，锁上门逐条剖鱼开盲盒！",
+    "desc": "苏默在D区遭遇畸变污染体，一级弹完全失效，死里逃生后决心研制二级弹。方舟重启动力系统征召全体机械师，苏默临危处置高压管路泄漏事故立功，带回耐腐蚀合金板、海水过滤芯等珍稀零件。返程后工坊遭铁脊兽突袭、方舟全面断水，他自制海水过滤器渡过危机。解封后苏默修复打捞器拓展生意工坊生意火爆。陈老四送来一条大头鲵作为谢礼，苏默剖鱼时，意外在鱼腹中发现能量块，于是买下大\u0000批滞销大鱼，锁上门逐条剖鱼开盲盒！",
     "ranks": {
      "all": 67,
      "comic": 38
@@ -14856,8 +14903,8 @@
     "heat": 53370000,
     "new": false,
     "score": null,
-    "fav": 3627000,
-    "like": 8289000,
+    "fav": 3629000,
+    "like": 8294000,
     "tags": [],
     "desc": "诡异游戏降临，输掉对决的部落将被怪谈吞没。林九所在的地方遭遇十连败，传统怪谈被其它部落研究透了，设计师也已经枯竭，上亿人的产粮区危在旦夕。就在此时，林夜被随机抽中，成了最后的设计师。他放弃被用烂的老套路，反手搬出一套更狠的中式诡异，把其他玩家吓得魂飞魄散，也让濒临绝境的部落一路翻盘。",
     "ranks": {
@@ -14872,8 +14919,8 @@
     "heat": 53260000,
     "new": false,
     "score": null,
-    "fav": 253000,
-    "like": 495000,
+    "fav": 255000,
+    "like": 500000,
     "tags": [],
     "desc": "延续此前的旅程，夜林与伙伴们继续向未知的区域深入。沿途不断变化的景象，让他们对这里曾经发生的事情产生了更多思考。经过一番寻找，一场期待已久的会面终于到来，一项鲜为人知的研究也逐渐进入众人的视野。随着更多信息浮出水面，他们开始重新认识记忆与认知之间的联系，并共同寻找通往未来的方向。",
     "ranks": {
@@ -14888,10 +14935,10 @@
     "heat": 53250000,
     "new": true,
     "score": null,
-    "fav": 84000,
-    "like": 135000,
+    "fav": 85000,
+    "like": 139000,
     "tags": [],
-    "desc": "山村少年苏十二突\u0000遭变故，带着家传古丹炉拜入云歌宗修行。他灵根资质平平，被安排到偏远的废丹房做杂役。机缘之下，他发现丹炉有炼化残丹、提纯药力的妙用。此后他潜心修行，历练秘境、勘破险局，小心守护自身机缘，慢慢探寻过往真相，在修行路上稳扎稳打，走出属于自己的证道长路。",
+    "desc": "山村少年苏十二突遭变\u0000故，带着家传古丹炉拜入云歌宗修行。他灵根资质平平，被安排到偏远的废丹房做杂役。机缘之下，他发现丹炉有炼化残丹、提纯药力的妙用。此后他潜心修行，历练秘境、勘破险局，小心守护自身机缘，慢慢探寻过往真相，在修行路上稳扎稳打，走出属于自己的证道长路。",
     "ranks": {
      "all": 70,
      "comic": 41
@@ -14904,8 +14951,8 @@
     "heat": 53230000,
     "new": false,
     "score": null,
-    "fav": 1852000,
-    "like": 4062000,
+    "fav": 1857000,
+    "like": 4080000,
     "tags": [],
     "desc": "陆仁一朝来到看重血脉的玄黄大陆，身负被众人轻视的废血脉，意外得到一座神秘古塔。塔中时光流速迥异，他得以静心苦修。青云门圣女收他为徒，旁人皆不看好。陆仁借古塔潜心打磨功法，在宗门比试一鸣惊人。他闯荡秘境，接连迎战各路天才，不断突破桎梏，挣脱血脉带来的宿命限制，于高手云集的武道世界稳步前行，走出一条独属于自己的成长之路。",
     "ranks": {
@@ -14920,8 +14967,8 @@
     "heat": 53160000,
     "new": false,
     "score": null,
-    "fav": 233000,
-    "like": 308000,
+    "fav": 236000,
+    "like": 313000,
     "tags": [],
     "desc": "开学之日，顾川意外激活特殊成长系统，获得全新的发展机遇，拥有了开启事业的起步条件，他把握住这份契机，不断沉淀自我，积极参与校园实践，拓展商业领域的视野，面对周遭的不解与各类挑战，他沉着从容应对，在完成一项项系统赋予的历练任务的过程中提升个人能力，结识形形色色的伙伴，一步步拓宽自身格局，在校园生活与商业探索当中，走出属于自己的成长道路。",
     "ranks": {
@@ -14937,7 +14984,7 @@
     "new": false,
     "score": null,
     "fav": 416000,
-    "like": 1183000,
+    "like": 1187000,
     "tags": [],
     "desc": "在高武世界，王怀安为给儿子王腾寻找资源，他闯荡遗迹，救下数名武者。他用丰厚战利品换取奇珍，助王腾根骨蜕变，一路突破至三品后期，自身也同步晋升八品后期。庆祝夜，万族神教企图不轨，实力暴涨的王怀安将迎战反派，守护一方。",
     "ranks": {
@@ -14952,10 +14999,10 @@
     "heat": 53080000,
     "new": false,
     "score": null,
-    "fav": 158000,
-    "like": 425000,
+    "fav": 160000,
+    "like": 431000,
     "tags": [],
-    "desc": "林砚遭遇变故，审慎考量，婉拒宋清漪；凭借过往见闻参与拍卖\u0000\u0000会，辨识古画真迹并转手，也得到前辈陆老的赏识。他助力天才博士陈宽深耕研发，接手经营困难的电池厂，妥善应对企业收购风波，从容化解身边的非议。当父亲陷入困境，他及时归来陪伴扶持，帮父亲走出难关，一同开启新的生活。",
+    "desc": "林砚遭遇变故，审慎考量，婉拒宋清漪；凭借过往见闻参与拍卖会，辨识古画真迹并转手，也得到前辈陆老的赏识。他助力天才博士陈宽深耕研发，接手经营困难的电池厂，妥善应对企业收购风波，从容化解身边的非议。当父亲陷入困境，他及时归来陪伴扶持，帮父亲走出难关，一同开启新的生活。",
     "ranks": {
      "all": 74,
      "ai": 20
@@ -14968,8 +15015,8 @@
     "heat": 53030000,
     "new": true,
     "score": null,
-    "fav": 191000,
-    "like": 216000,
+    "fav": 193000,
+    "like": 219000,
     "tags": [],
     "desc": "顾明理、顾明月兄妹两意外绑定错位系统。妹妹需要散尽金银自保，兄长肩负守护家族、获得君主信赖的使命！奈何有一个锦鲤丞相爹，银子源源不断滚滚来！兄妹二人不贪恋荣华富贵，奔走四方行善济民，广施惠泽，同时匡正朝局，惩奸除恶，还大雍一片河清海晏！",
     "ranks": {
@@ -14984,8 +15031,8 @@
     "heat": 53030000,
     "new": true,
     "score": null,
-    "fav": 149000,
-    "like": 725000,
+    "fav": 151000,
+    "like": 734000,
     "tags": [],
     "desc": "韩贝塔假扮付洛，以“福尔波洛”的身份进入治安局审讯祝融。他很快套出祝融背后另有其人，且与不夜天火乐立场敌对，随即提出合作。通讯器另一端，神秘“阁下”答应联手，双方约定暗号“海上生明月，星辰耀青天”。韩贝塔坦言要对付王爵贵族，对方并未拒绝。审讯结束后，他登上不夜天家的专车前往圣兰家，却不知道那位“阁下”正是红发火明，而那份刺杀委托背后的局势，远比他预想的更深。",
     "ranks": {
@@ -15000,8 +15047,8 @@
     "heat": 52960000,
     "new": false,
     "score": null,
-    "fav": 305000,
-    "like": 1584000,
+    "fav": 306000,
+    "like": 1590000,
     "tags": [],
     "desc": "苏瑾意外身死，魂穿书中同名女配。刚睁眼便有家中人索要她怀中灰蛋，欲转交养妹。她早知此蛋日后孵出金红凤凰，原主正因失蛋命途多舛。她护住灵蛋离开苏家，在僻静山洞寻得满洞灵石灵药与丹道传承，借芥子空间刻苦修炼、引气入体，与破壳小凤凰相伴修行，一步步走出自己的修仙长路。",
     "ranks": {
@@ -15016,10 +15063,10 @@
     "heat": 52950000,
     "new": false,
     "score": null,
-    "fav": 203000,
-    "like": 352000,
+    "fav": 204000,
+    "like": 354000,
     "tags": [],
-    "desc": "隐忍多年的萧景珩登临帝位，才深知治理江山远比夺权艰难。国库空虚、边境军饷短缺，朝堂诸事掣肘，太上皇又遭遇暗算，当年毒害他母妃的旧事\u0000\u0000再度浮现。种种线索指向隐秘的寒梅会。他南下查盐务要案，身陷险境，又奔赴北境稳固邦交。皇后苏清鸢身怀身孕，依旧共赴危难。层层追查之下，所有疑点汇聚到意想不到之人身上，一道假遗诏，将他推入困局",
+    "desc": "隐忍多年的萧景珩登临帝位，才深知治理江山远比夺权艰难。国库空虚、边境军饷短缺，朝堂诸事掣肘，太上皇又遭遇暗算，当年毒害他母妃的旧事再度浮现。\u0000\u0000种种线索指向隐秘的寒梅会。他南下查盐务要案，身陷险境，又奔赴北境稳固邦交。皇后苏清鸢身怀身孕，依旧共赴危难。层层追查之下，所有疑点汇聚到意想不到之人身上，一道假遗诏，将他推入困局",
     "ranks": {
      "all": 78,
      "ai": 21
@@ -15032,8 +15079,8 @@
     "heat": 52940000,
     "new": false,
     "score": null,
-    "fav": 188000,
-    "like": 443000,
+    "fav": 189000,
+    "like": 445000,
     "tags": [],
     "desc": "遭遇未婚夫悔婚的唐晓，为了却重病爷爷的心愿，与同样遭遇逃婚的凌琛意外闪婚。两人约定以“挂名夫妻”的方式搭伙度日，在朝夕相处中携手应对家族琐事、并肩打拼电子厂事业。凌琛默默守护、真诚付出，唐晓坚韧务实、踏实经营，二人在烟火日常中逐渐敞开心扉，最终收获双向奔赴的爱情与稳步成长的人生。",
     "ranks": {
@@ -15048,8 +15095,8 @@
     "heat": 52860000,
     "new": false,
     "score": null,
-    "fav": 143000,
-    "like": 322000,
+    "fav": 144000,
+    "like": 325000,
     "tags": [],
     "desc": "姜花衫原本只是剧本中被安排好的角色，被误解、被束缚，甚至被命运推向悲剧结局。意外觉醒后，她撕开既定剧本，重新审视亲情、友情与人生价值。在一次次挑战中，她不再依赖他人的认可，而是凭借智慧与勇气改变命运，守护重要的人。与此同时，沈家少年们也在家族风云与成长磨砺中逐渐找到自己的方向。姜花衫从被遗忘的“配角”蜕变为众人珍视的存在，收获真正的亲情、信任与成长，最终书写属于自己的精彩人生。",
     "ranks": {
@@ -15065,7 +15112,7 @@
     "new": true,
     "score": null,
     "fav": 67000,
-    "like": 149000,
+    "like": 152000,
     "tags": [],
     "desc": "八零年代，余书桃追随陷入事业困境的恋人周彦霆南下桂北。她凭借一手制衣手艺助力拿下工装订单，二人携手返乡，齐心搞事业。经历重重考验，周彦霆购置宅院求婚，两人喜结连理。夫妻同心兴办振兴成衣厂，余书桃发挥设计才华，开启属于他们的崭新美好生活。",
     "ranks": {
@@ -15080,10 +15127,10 @@
     "heat": 52780000,
     "new": false,
     "score": null,
-    "fav": 211000,
-    "like": 563000,
+    "fav": 212000,
+    "like": 570000,
     "tags": [],
-    "desc": "率领勒沃红狮登顶，扬名欧洲后，杨梅罗转战那不勒蓝军，迎来更残酷的挑战。锋线磨合，密集赛程，强敌围堵，他与卡瓦从相互较劲到并肩冲锋。欧冠重逢恩师，联赛末轮决战，三冠梦想悬于一线！当一座城市把希望寄托在他的身\u0000上，杨梅罗用一次次绝境进球回应质疑。面对顶级球队邀约，他笑着给出答案，有我在，这里就是巅峰。我还去哪里？",
+    "desc": "率领勒沃红狮登顶，扬名欧洲后，杨梅罗转战那不勒蓝军，迎来更残酷的挑战。锋线磨合，密集赛程，强敌围堵，他与卡瓦从相互较劲到并肩冲锋。欧冠重逢恩师，联赛末轮决战，三冠梦想悬于一线！当一座城市把希望寄托在他的身上，杨梅罗用一次次绝境进球回应质疑。面对顶级球队邀约，他笑着给出答案，有我在，这里就是巅峰。我还去哪里？",
     "ranks": {
      "all": 82,
      "ai": 24
@@ -15096,8 +15143,8 @@
     "heat": 52720000,
     "new": false,
     "score": null,
-    "fav": 4715000,
-    "like": 14163000,
+    "fav": 4718000,
+    "like": 14177000,
     "tags": [],
     "desc": "叶秋本是拒北王失散的长子，幼时惨遭抛弃，受尽苦难。重回王府却得不到亲情呵护，受尽冷眼与伤害。他觉醒人生选择系统，毅然断绝叶家关系，获得嗜血魔神天赋。于绝境磨砺自身，以一首首传世诗篇惊艳寒江城，结交挚友，直面世家的迫害与算计。圣魔同体的他挣脱命运枷锁，放下虚妄亲情，奔赴荒古遗址，闯出属于自己的道路。",
     "ranks": {
@@ -15112,8 +15159,8 @@
     "heat": 52720000,
     "new": false,
     "score": null,
-    "fav": 206000,
-    "like": 664000,
+    "fav": 208000,
+    "like": 669000,
     "tags": [],
     "desc": "35岁的宗雄意外身亡，一睁眼竟回到1980年，成了一个280斤的小胖墩！不仅白捡18岁的人生，还意外获得堪比棕熊的力气。面对旁人的冷眼，宗雄决定不再重蹈覆辙。他凭借自身力量踏上体育生之路，更发挥之前的见识，写小说、闯出新天地。从校园到大学，从一事无成到梦想启航，看宗雄如何在八零年代活出自己的精彩人生。",
     "ranks": {
@@ -15128,8 +15175,8 @@
     "heat": 52720000,
     "new": false,
     "score": null,
-    "fav": 584000,
-    "like": 2738000,
+    "fav": 585000,
+    "like": 2748000,
     "tags": [],
     "desc": "一九七四年冬天，一辆用她的嫁妆买的新自行车，把薛彦推到了全村议论的风口。他当着所有人的面说“这是我媳妇儿的陪嫁。”陆佳佳怀了孕，他卖掉铁饭碗回村守妻。儿子白团出生的那年，田金花死在关过儿子的黑屋里，陆母一句“明天分家”，把那一家推出了门。三年半后高考恢复，她考成全县第一，他留在村里带孩子——“两个人不能同时走”。",
     "ranks": {
@@ -15144,10 +15191,10 @@
     "heat": 52690000,
     "new": false,
     "score": null,
-    "fav": 127000,
-    "like": 288000,
+    "fav": 129000,
+    "like": 294000,
     "tags": [],
-    "desc": "朝堂发生大变，李瑜再度赴京赶考，得中进士，出任章丘知县。夫妻二人携手查清贪腐案件，整顿吏治，选拔贤才，兴修水利，切实为百姓谋福祉。朝局动荡之际，李瑜不负恩师王知秋的嘱托，将先帝遗诏交给鲁王赵翊，凭借智\u0000\u0000慧与勇气协助平定乱局。与此同时，姐姐李瑛与姐夫吴景诚冒险保护忠臣遗孤，展现出可贵的仁义与担当。历经风雨，姐弟共同为蒙冤者伸张正义。李瑜也在一次次考验中坚定初心，肩负起守护家人、造福百姓的责任。",
+    "desc": "朝堂发生大变，李瑜再度赴京赶考，得中进士，出任章丘知县。夫妻二人携手查清贪腐案件，整顿吏治，选拔贤才，兴修水利，切实为百姓谋福祉。朝局动荡之际，李瑜不负恩师王知秋的嘱托，将先帝遗诏交给鲁王赵翊，凭借智慧\u0000\u0000与勇气协助平定乱局。与此同时，姐姐李瑛与姐夫吴景诚冒险保护忠臣遗孤，展现出可贵的仁义与担当。历经风雨，姐弟共同为蒙冤者伸张正义。李瑜也在一次次考验中坚定初心，肩负起守护家人、造福百姓的责任。",
     "ranks": {
      "all": 86,
      "ai": 26
@@ -15161,7 +15208,7 @@
     "new": false,
     "score": null,
     "fav": 301000,
-    "like": 976000,
+    "like": 981000,
     "tags": [],
     "desc": "天道倾颓，凡村少年余羡踏上仙途，在郑成王传承试炼中悟得风火山林字诀，与华元都并肩破局。遭同门设局坏去完美金丹机缘后，他重创仇敌、离宗远走，又为岳平峰寻得伪丹重凝之法。尚德秘境中，他连闯八关拜入逍遥仙宗，远赴中州磨炼丹、器、阵、傀儡诸道，最终补成完美金丹。再归东洲，他救下同门、击退李春风，并助十八名伪丹弟子重凝金丹；修至金丹圆满后，他开始筹集七阶材料，为元婴本命法宝布局。",
     "ranks": {
@@ -15172,12 +15219,12 @@
    },
    "7717943276954733592": {
     "id": "7717943276954733592",
-    "name": "八\u0000零好儿郎，撑起满堂春",
+    "name": "八零\u0000好儿郎，撑起满堂春",
     "heat": 52680000,
     "new": false,
     "score": null,
-    "fav": 139000,
-    "like": 494000,
+    "fav": 140000,
+    "like": 502000,
     "tags": [],
     "desc": "八十年代，北方风雪正盛。面对亲人的偏心与生活的重担，李卫东挺身护家，从一间破屋开启新生活。意外获得系统助力后，他凭本事谋出路、凭担当护亲人，在接连而来的考验中，带着一家人把苦日子过出甜味，撑起属于他们的满堂春。",
     "ranks": {
@@ -15192,10 +15239,10 @@
     "heat": 52660000,
     "new": false,
     "score": null,
-    "fav": 219000,
-    "like": 543000,
+    "fav": 221000,
+    "like": 549000,
     "tags": [],
-    "desc": "七零年代东北小城，许言被接回\u0000许家，面对偏心的父亲、势利的母亲和鸠占鹊巢的许晴，她一边周旋一边谋出路。她白天做工、夜里读夜校，凭一股狠劲站稳脚跟；对她心生爱慕的聂乘风性格沉稳，屡屡为她撑腰。两人一路相扶，终将许家欠她的旧账算清。",
+    "desc": "七零年代东北小城，许言被接回许家，面对偏心的父亲、势利的母亲和鸠占鹊巢的许晴，她一边周旋一边谋出路。她白天做工、夜里读夜校，凭一股狠劲站稳脚跟；对她心生爱慕的聂乘风性格沉稳，屡屡为她撑腰。两人一路相扶，终将许家欠她的旧账算清。",
     "ranks": {
      "all": 89,
      "ai": 28
@@ -15208,8 +15255,8 @@
     "heat": 52630000,
     "new": false,
     "score": null,
-    "fav": 7226000,
-    "like": 8400000,
+    "fav": 7229000,
+    "like": 8404000,
     "tags": [],
     "desc": "宋末年，烽火连天。一支执行任务的现代五人小队，全员携械到了大宋。队长林昭京片子冷静果决，统帅全局。狙击手谢长风、军械师马振邦-一口东北大碴子，战力拉满。通信兵王浩川-广东仔，情报组网，眼观六路。湘妹子医官陈素--妙手回春，战地玫瑰。以现代人的视角看大宋，这将是一场现代与古代的文化冲突，将是一场科技的降维碾压。大宋注定将不再平凡。",
     "ranks": {
@@ -15225,7 +15272,7 @@
     "new": false,
     "score": null,
     "fav": 139000,
-    "like": 477000,
+    "like": 478000,
     "tags": [],
     "desc": "同事聚餐，周明轩总借喝滚烫汤水的花招躲结账，拿同事陈默的钱充当自己豪爽人设，还偷小票套取公司报销。陈默收集证据，巧妙设局戳穿他的把戏。周明轩抢同事劳动成果、试图继续骗报销最终自食恶果离职。陈默凭实力获得晋升。故事告诉我们真诚才是立身之本，耍小聪明走捷径终会翻车，踏实努力终会得到回报。",
     "ranks": {
@@ -15241,7 +15288,7 @@
     "new": true,
     "score": null,
     "fav": 123000,
-    "like": 412000,
+    "like": 413000,
     "tags": [],
     "desc": "姜予眠在丈夫傅时越递来离婚协议那天，没有哭闹，平静签字。她卖掉学区房、转出工作室股份，一步步把自己的生活重新安排妥当。傅时越以为她仍会忍让，却不知她已看清这场离婚背后的算计，准备把房子、钱和体面都握回自己手里。",
     "ranks": {
@@ -15257,9 +15304,9 @@
     "new": false,
     "score": null,
     "fav": 1768000,
-    "like": 4189000,
+    "like": 4192000,
     "tags": [],
-    "desc": "西北战局再度升级！林昭挥军渡河，连破西境防线，兵锋直逼西境都城；谢长风、马振邦随军推进，陈素坐镇后方，五人小队的分工第一次真正形成完整战局。与此同时，王浩川结束钱塘州任职，临行前再破一局，新的人脉与棋子也开始汇聚，并开始为京城布局。南境与西境的较量也从前线延伸至朝堂与使臣交锋，西境使臣急于求和，东境也在暗中布局。五人小队一边打仗，一边抢时间、争资源、布后手\u0000\u0000，即将迎来真正的决战时刻！",
+    "desc": "西北战局再度升级！林昭挥军渡河，连破西境防线，兵锋直逼西境都城；谢长风、马振邦随军推进，陈素坐镇后方，五人小队的分工第一次真正形成完整战局。与此同时，王浩川结束钱塘州任职，临行前再破一局，新的人脉与棋子也开始汇聚，并开始为京城布局。南境与西境的较量也从前线延伸至朝堂与使臣交锋，西境使臣急于求和，东境也在暗中布局。五人小队一边打仗，一边抢时间、争资源、布后手，即将迎来真正的决战时刻！",
     "ranks": {
      "all": 93,
      "ai": 31
@@ -15272,8 +15319,8 @@
     "heat": 50380000,
     "new": true,
     "score": null,
-    "fav": 66000,
-    "like": 178000,
+    "fav": 67000,
+    "like": 180000,
     "tags": [],
     "desc": "林枫蒙冤入狱，期间蜕变为镇狱冥王，平定女囚暴动后得知遭宋青霜陷害，受托保护掌握鲲鹏AI核心的许南枝。出狱后，他挫败宋家一众打手与高手，收服卧底，揭露宋青霜罪行，扳倒宋家。并得知当年救他之人正是许南枝，林枫洗清冤屈，守护家人恩人，大仇得报。",
     "ranks": {
@@ -15288,8 +15335,8 @@
     "heat": 50370000,
     "new": false,
     "score": null,
-    "fav": 367000,
-    "like": 729000,
+    "fav": 369000,
+    "like": 736000,
     "tags": [],
     "desc": "灾害发生后的第三年，夏言在受创的城市里经营一家避难旅店，提供食宿与饮水，却连续两年少有来客。直到冯贝为躲避作乱的暴徒，狼狈地来到门前，用一块稀有物资换取了旅店里的热饭。随后她的同伴也赶来，众人发现，暴徒始终徘徊在旅店门外。旅店迎来第一批客人，而夏言守护这片小小家园的秘密，也随之逐渐揭开。",
     "ranks": {
@@ -15304,8 +15351,8 @@
     "heat": 50370000,
     "new": false,
     "score": null,
-    "fav": 189000,
-    "like": 411000,
+    "fav": 194000,
+    "like": 420000,
     "tags": [],
     "desc": "蓝星唱歌，紫星送外卖，天后许知寒和外卖小哥黄谦七天一次互穿，两人都习惯了这样的生活。没想到，一档名为极限创作的综艺邀约，竟然是专门为他们定制的局。黄谦被污抄袭，许知寒的工作室即将不保，关键时刻，互穿的秘密浮出水面，竟和那首黄谦怎么都学不会的《夜空》有关。",
     "ranks": {
@@ -15321,7 +15368,7 @@
     "new": true,
     "score": null,
     "fav": 71000,
-    "like": 170000,
+    "like": 173000,
     "tags": [],
     "desc": "八位化神联手围杀，陈夏一人迎战，硬是活了下来。为摆脱体内想夺舍的魔头，他把自己埋进了瓮里。五百年后，陈夏以四岁盲童的模样，拜进了当年追杀他的云霄圣地。没人认出他，就连收他为徒的姚雪菲也不知道，眼前这个喊她师父的小孩，曾是她的同门。",
     "ranks": {
@@ -15336,10 +15383,10 @@
     "heat": 50270000,
     "new": true,
     "score": null,
-    "fav": 90000,
-    "like": 231000,
+    "fav": 89000,
+    "like": 235000,
     "tags": [],
-    "desc": "第八季来袭！等级分高下的世界里，龙族天才龙星野挟持他的结义兄弟欧阳朔，逼他交出踏空血线虫。路放一击救人，沉睡的渊兽却提前苏醒，蓝星危在旦夕。他集结全蓝星的财富迎战，战死后借复活币归来，带回十倍于此前消耗的金币，并在姜粟舍命争取的一秒里，用金元宝击杀渊兽分身。家园满目疮痍，路放夺取龙族星舰，带同胞进入人类疆域。为给幸存者找一个家，他参加水晶职业者协会的选拔。",
+    "desc": "第八季来袭！等级分高下的世界里，龙族天才龙星野挟持他的结义兄弟\u0000欧阳朔，逼他交出踏空血线虫。路放一击救人，沉睡的渊兽却提前苏醒，蓝星危在旦夕。他集结全蓝星的财富迎战，战死后借复活币归来，带回十倍于此前消耗的金币，并在姜粟舍命争取的一秒里，用金元宝击杀渊兽分身。家园满目疮痍，路放夺取龙族星舰，带同胞进入人类疆域。为给幸存者找一个家，他参加水晶职业者协会的选拔。",
     "ranks": {
      "all": 98,
      "comic": 54
@@ -15352,10 +15399,10 @@
     "heat": 50240000,
     "new": false,
     "score": null,
-    "fav": 189000,
-    "like": 467000,
+    "fav": 190000,
+    "like": 470000,
     "tags": [],
-    "desc": "林氏集团掌门人林深在街头偶遇一个七岁男孩，眉眼和他小时候一模一样。他顺着孩子找到了独自带娃的鹿晚，也想起了八年前和她的那一夜。而鹿晚表面住在破旧小区，又懒又飒，其实名下坐拥多套房产。一个怕对方觉得自己拿钱抢孩子，一个怕伤了他的面子，两个人都把真实家底藏了起来相处。只有七岁的安安早就看穿一切，悄悄当起了红娘，在这对“戏精”爸妈之间牵线搭桥。自此，一家\u0000\u0000人乌龙闹剧欢笑不断。",
+    "desc": "林氏集团掌门人林深在街头偶遇一个七岁男孩，眉眼和他小时候一模一样。他顺着孩子找到了独自带娃的鹿晚，也想起了八年前和她的那一夜。而鹿晚表面住在破旧小区，又懒又飒，其实名下坐拥多套房产。一个怕对方觉得自己拿钱抢孩子，一个怕伤了他的面子，两个人都把真实家底藏了起来相处。只有七岁的安安早就看穿一切，悄悄当起了红娘，在这对“戏精”爸妈之间牵线搭桥。自此，一家人乌龙闹剧欢笑不断。",
     "ranks": {
      "all": 99,
      "ai": 32
@@ -15368,8 +15415,8 @@
     "heat": 50220000,
     "new": false,
     "score": null,
-    "fav": 2547000,
-    "like": 6716000,
+    "fav": 2550000,
+    "like": 6723000,
     "tags": [],
     "desc": "历代帝王驾崩后皆会降临神秘“皇帝城”，此地一日抵外界一年，城外异兽横行，击杀可获龙珠，用以购买武器、粮种乃至扩建城池。秦始皇嬴政率先苏醒，随后秦二世胡亥、汉高祖刘邦及一众汉朝帝王相继降临。众人从针锋相对到结伴冒险，闯丛林、战恐龙、斗海盗、寻宝藏，凭借无限复活机制搏杀求生，一边经营围城，一边等待后世帝王登场，展开一场跨千年的帝王生存乱斗。",
     "ranks": {
@@ -15384,8 +15431,8 @@
     "heat": 50200000,
     "new": false,
     "score": null,
-    "fav": 1453000,
-    "like": 2586000,
+    "fav": 1454000,
+    "like": 2587000,
     "tags": [],
     "desc": "乖乖女温薏连婚姻都被长辈早早安排，却因一次乌龙意外，与闺蜜哥哥兼顶头上司韩沐宸产生交集。她想寻回遗落的婚约信物全身而退，他却借着同住、工作与对门邻居的身份，一次次强势闯入她的生活。她原以为这位毒舌老板只是一时兴起，可他在她受委屈时雷厉风行替她撑腰，在她受伤时放下身段细心照料。当温薏渐渐动心、却因身份差距不敢跨越雷池时，父母安排的未婚夫见面会也随之到来。",
     "ranks": {
@@ -15400,7 +15447,7 @@
     "new": true,
     "score": null,
     "fav": 343000,
-    "like": 558000,
+    "like": 559000,
     "tags": [],
     "desc": "昭华公主林昭月治病归京，意外看见只有自己能见的弹幕，得知自己将被驸马陆沉舟、亲弟太子林烨和楚音音联手背叛，江山易主。她不愿再做被命运摆布的白月光，决心与驸马和离，收回旧势力，舍弃太子。表面与她针锋相对的禁军指挥使萧庭夜暴露多年深情，甘愿为她递刀护航。林昭月步步设局，最终登上帝位，与萧庭夜并肩执掌江山。",
     "ranks": {
@@ -15415,7 +15462,7 @@
     "new": false,
     "score": null,
     "fav": 236000,
-    "like": 500000,
+    "like": 501000,
     "tags": [],
     "desc": "一场车祸，她在手术室生死一线，他护着白月光离开医院。南初终于醒悟，今夜，爱他到此为止，辞职，离婚，科研天才Aro重回科研界！傅庭深依旧不在乎，“博取我关注的小手段罢了，她还怀着我的孩子”，直到他知道孩子流产，曾经高高在上的男人低下了头，但为时已晚，南初静静看着他，他们要怎么重新开始呢？那些过去，又该怎么抹去呢？",
     "ranks": {
@@ -15429,10 +15476,10 @@
     "heat": 49910000,
     "new": false,
     "score": null,
-    "fav": 530000,
-    "like": 725000,
+    "fav": 531000,
+    "like": 727000,
     "tags": [],
-    "desc": "许君聪再演刘海柱，孔二狗导演东北江湖，王道铁、孙艺燃、全员狠人，东北喜剧里的侠义江湖。1980年代的江城，刀枪炮横行。街头有江湖排行榜，排第一的叫东霸天，排第二的叫张浩然，“我最近不打架，只打刀枪炮。”近战法师刘海柱，他没想当大哥，却把排行榜上的打了一遍，全江城唯一一个不混江湖、却专治刀枪炮的人，他不做大哥，成了大侠。",
+    "desc": "许君聪再演刘海柱，孔二狗导演东北江湖，王道铁、孙艺燃、全员狠人，东北喜剧里的侠义江湖。1980年代的江城，刀枪炮横行。街头有江湖排行榜，排第一的叫东霸天，排第二的叫张浩然，“我最近不打架，只打刀枪炮。”近战法师刘海柱，他没想当大哥，却把排行榜上的打了一遍，全江城唯一一个不混江湖、却专治刀\u0000\u0000枪炮的人，他不做大哥，成了大侠。",
     "ranks": {
      "real": 17
     },
@@ -15445,7 +15492,7 @@
     "new": true,
     "score": null,
     "fav": 127000,
-    "like": 352000,
+    "like": 353000,
     "tags": [],
     "desc": "夫君战死，林玉娘独自养育孩子，撑起一个家，当被传战死五年的丈夫裴元骏携新妇归来时，公婆明辨是非，坚定地站在她身边，甚至不惜自请出族，于是林玉娘带公婆迁居县城，靠着双手经商，一家人彼此扶持，守住良心与亲情。",
     "ranks": {
@@ -15460,9 +15507,9 @@
     "new": false,
     "score": null,
     "fav": 491000,
-    "like": 1027000,
+    "like": 1029000,
     "tags": [],
-    "desc": "流落在东北农村的唐贺，被唐家找回认亲。他隐瞒自己的真实身份回到唐家，见识到骗子的算计、亲戚的势利，还遭遇未婚妻的当众退婚，历经重重风波，他考验出\u0000\u0000血缘家人的真心，当众揭开身份，惩治作恶对手。风波落定，他化解危机，兼顾生身亲情，最终成功返回东北，陪伴养育自己长大的养父。",
+    "desc": "流落在东北农村的唐贺，被唐家找回认亲。他隐瞒自己的真实身份回到唐家，见识到骗子的算计、亲戚的势利，还遭遇未婚妻的当众退婚，历经重重风波，他考验出血缘家人的真心，当众揭开身份，惩治作恶对手。风波落定，他化解危机，兼顾生身亲情，最终成功返回东北，陪伴养育自己长大的养父。",
     "ranks": {
      "real": 19
     },
@@ -15475,7 +15522,7 @@
     "new": true,
     "score": null,
     "fav": 210000,
-    "like": 518000,
+    "like": 520000,
     "tags": [],
     "desc": "在东北乡下种地的张小满因为一场网恋嫁给了东南亚巨头，婚后得知，巨头的三个孩子在前妻扭曲的教育下各有各的问题，事业狂大女儿为了联姻不惜牺牲自己的爱情，恋爱脑二女儿被非主流男友骗财骗色，小儿子存在严重的暴力问题，身为后妈的张小满救赎几个孩子的同时，同样也得到了爱情亲情和友情。",
     "ranks": {
@@ -15489,8 +15536,8 @@
     "heat": 49540000,
     "new": true,
     "score": null,
-    "fav": 101000,
-    "like": 296000,
+    "fav": 102000,
+    "like": 298000,
     "tags": [],
     "desc": "林昭在夜色里关上了那扇门，把十八岁的马小军留在了身后。她翻过山，搭上货车，口袋里只有两百块，和一张写着“马林氏”的户口页。省城的早餐摊上，高红霞递来一碗热粥；冯姐看着她，像看着从前的自己。可山里的影子追得比想象中快——马德彪的脚步声，正在某条巷子的尽头响起。",
     "ranks": {
@@ -15504,8 +15551,8 @@
     "heat": 49430000,
     "new": true,
     "score": null,
-    "fav": 196000,
-    "like": 250000,
+    "fav": 198000,
+    "like": 255000,
     "tags": [],
     "desc": "体育新闻主播沈西柠撞破未婚夫不可告人秘密失望离开，失意之时遇梁行野，第二天仓皇逃离。不料对方竟是闺蜜多年未见的梁行野，一次意外让两人再度重逢。沈西柠想划清界限，梁行野却步步紧逼。她渐渐发现，这场相遇并非偶然。",
     "ranks": {
@@ -15520,7 +15567,7 @@
     "new": true,
     "score": null,
     "fav": 97000,
-    "like": 299000,
+    "like": 302000,
     "tags": [],
     "desc": "苏晚禾意外来到八十年代，成了山村苏家木讷的姑娘。娘家盘算着拿她换取好处，将她安排给靠收废品为生的霍野。全村人都不看好这桩婚事，等着看她们的笑话。而苏晚禾清醒果敢，从容应对。她陪着霍野打理废品，钻研修理旧物件，凭本事踏实营生，把日子过得蒸蒸日上。原本只是被动相伴的霍野，也在朝夕相处中，渐渐被聪慧坚韧的她打动，心生爱慕。",
     "ranks": {
@@ -15535,7 +15582,7 @@
     "new": true,
     "score": null,
     "fav": 95000,
-    "like": 237000,
+    "like": 239000,
     "tags": [],
     "desc": "陈玄为救妹妹在车祸中重伤，昏迷十年才苏醒。家中为治病耗尽积蓄，父母苍老、妹妹辍学打工扛起重担。康复后，他凭多年中医本领和锻炼恢复的体魄撑起家：先以医术救治百草堂秦老爷子，得到正当酬报，又帮妹妹解除不合理劳务约定、为一位姑娘查明中毒疑难病症，还清债务。他勤勉务实，用责任担当守护家人，让日子有了起色。",
     "ranks": {
@@ -15549,8 +15596,8 @@
     "heat": 48960000,
     "new": true,
     "score": null,
-    "fav": 72000,
-    "like": 167000,
+    "fav": 73000,
+    "like": 171000,
     "tags": [],
     "desc": "陆振声为试探人心，假意破产。落难后，曾被他亏欠的林淑华与长女陆知微，不惜变卖财物为他治病。看清冷暖的陆振声悔悟，收回资产，让假装对他好的人得到惩罚。陆知微进入集团。陆振声终于明白真情可贵，一家人收获安稳幸福。",
     "ranks": {
@@ -15565,7 +15612,7 @@
     "new": true,
     "score": null,
     "fav": 31000,
-    "like": 89000,
+    "like": 91000,
     "tags": [],
     "desc": "李猛和母亲相依为命，母亲辛苦务工维持生计，这份家境让他在学校时常遭受他人恶意刁难。一次对方当众肆意欺辱，他一时冲动引发冲突，因此被迫退学。走投无路的他前往莞东寻找母亲，抓住机遇踏实打拼。母子二人同心协力，一路攻坚克难，凭着自身的坚持与努力，闯出属于自己的一番事业，让曾经轻视他们的人刮目相看。",
     "ranks": {
@@ -15595,9 +15642,9 @@
     "new": false,
     "score": null,
     "fav": 534000,
-    "like": 1387000,
+    "like": 1388000,
     "tags": [],
-    "desc": "桑榆走投无路时，救了傅时律女儿，却问他要28万8的彩礼，脱离原生家庭。婚后，桑榆看到傅时律对自己的冷淡，欣然接受。她努力攒钱，想要还完钱后就离婚走人。当傅时律心动了，准备把自己所有的资产都送给桑榆时，桑榆也攒够了28万8送到傅时律面前。傅时律慌了，抓紧她的手\u0000\u0000红了眼。“我傅时律的字典里没有离异，只有丧偶！”",
+    "desc": "桑榆走投无路时，救了傅时律女儿，却问他要28万8的彩礼，脱离原生家庭。婚后，桑榆看到傅时律对自己的冷淡，欣然接受。她努力攒钱，想要还完钱后就离婚走人。当傅时律心动了，准备把自己所有的资产都送给桑榆时，桑榆也攒够了28万8送到傅时律面前。傅时律慌了，抓紧她的\u0000\u0000手红了眼。“我傅时律的字典里没有离异，只有丧偶！”",
     "ranks": {
      "real": 28
     },
@@ -15610,7 +15657,7 @@
     "new": true,
     "score": null,
     "fav": 33000,
-    "like": 81000,
+    "like": 82000,
     "tags": [],
     "desc": "一场车祸让白洛妍落下残疾，她主动提出跟联姻对象顾曜宁取消婚约，选择嫁给江翊。婚后五年，她安心居家，将白氏集团交由江翊代管。一次偶然，白洛妍在江翊随身物品中发现异样，心生疑虑。她循着线索来到书房，找到了藏在此处的秘密。她不动声色暗中查证，最终确认江翊和家中女佣李雪彤存有私情。看清真相的白洛妍冷静布局，收集证据，决心离婚自保，拿回属于自己的一切。",
     "ranks": {
@@ -15624,8 +15671,8 @@
     "heat": 47830000,
     "new": false,
     "score": null,
-    "fav": 346000,
-    "like": 782000,
+    "fav": 347000,
+    "like": 783000,
     "tags": [],
     "desc": "大炎太子王安表面看似随性洒脱，实则心怀家国、满腹才学。战功卓著的大皇子回京，心中对储位生出念想，联合朝臣步步紧逼。满朝等着看笑话，他却谈笑间化解危机，结识商户之女苏幕遮，两人患难相知。世人皆以为他要争夺储，可他只求游山玩水，不料父皇深知他才德足以担起江山，将天下托付于他！",
     "ranks": {
@@ -15655,7 +15702,7 @@
     "new": false,
     "score": null,
     "fav": 204000,
-    "like": 488000,
+    "like": 489000,
     "tags": [],
     "desc": "傅氏掌权人傅昭昭，实则是二十年前被父母丢在高架车流边的宋晚星。二十年后，宋家带小女儿宋念念上门联姻，傅昭昭当场反对——这门婚事，我不同意。宋家卖惨、制造舆论、通过各种方式妄图促进联姻，她一招一招破解反击，还挖出宋景衡藏了二十六年的秘密，她的生父另有其人。最终，宋家分崩离析。她不原谅、不回头。",
     "ranks": {
@@ -15669,8 +15716,8 @@
     "heat": 47390000,
     "new": false,
     "score": null,
-    "fav": 196000,
-    "like": 514000,
+    "fav": 197000,
+    "like": 515000,
     "tags": [],
     "desc": "善良女孩温絮雪夜救下受伤的商氏集团继承人商墨珩，两人相恋并以玉佩定情。商墨珩复明后寻妻未果，温絮历生下儿子棋棋，五年后，商墨珩回乡举办少儿围棋选拔赛，棋棋凭过人天赋参赛，酷似其父的长相与棋艺很快引起注意。冒名者试图混淆视听，却在比赛中被独特胎记揭穿真相。鉴定确认血缘，商墨珩为温絮澄清过往，父子相认，一家三口终获团圆。",
     "ranks": {
@@ -15684,8 +15731,8 @@
     "heat": 47370000,
     "new": true,
     "score": null,
-    "fav": 25000,
-    "like": 64000,
+    "fav": 26000,
+    "like": 66000,
     "tags": [],
     "desc": "1997年，股市疯涨，我用全部积蓄买了一只没人要的垃圾股，没想到股票暴跌，断送了我全部的希望，我心灰意冷没再管，三十年后，一个来自银行的电话彻底颠覆了我的生活，当年那场被嘲笑的孤注一掷，竟藏着一个改写余生的机遇。",
     "ranks": {
@@ -15699,8 +15746,8 @@
     "heat": 47350000,
     "new": false,
     "score": null,
-    "fav": 919000,
-    "like": 1771000,
+    "fav": 920000,
+    "like": 1773000,
     "tags": [],
     "desc": "许向阳被医院误诊为癌症，时日无多，于是决定好好爱自己，面对要求苛刻的老板，她果断提出离职，殊不知老板暗恋她多年，却始终不敢开口，在她离开后追去新加坡，勇敢表白，许向阳自认为时日无多，决定痛痛快快的和老板谈了一场恋爱。最后，发现了误诊的事实，豁然明白，人要有向死而生的勇气，一切的困难都能迎刃而解。",
     "ranks": {
@@ -15714,8 +15761,8 @@
     "heat": 47290000,
     "new": true,
     "score": null,
-    "fav": 105000,
-    "like": 149000,
+    "fav": 107000,
+    "like": 154000,
     "tags": [],
     "desc": "所有人都以为他们恩爱圆满，只有苏霜月知道，那段婚姻是被忙碌和疏离一点点磨没的。流产时空荡的病房、深夜无人接听的电话、最终摆上桌的离婚协议——过往种种落空的遗憾萦绕不散，她拾回十八岁的时光，只为抢先一步，遇见还未曾和她分开的林宴书。她替他备好情侣拖鞋、记全所有喜好，把上辈子缺失的温柔提前还给他。而这一次，他也终于读懂她眼底的隐痛，事业是底气，爱人才是根基。",
     "ranks": {
@@ -15729,8 +15776,8 @@
     "heat": 47290000,
     "new": true,
     "score": null,
-    "fav": 54000,
-    "like": 144000,
+    "fav": 55000,
+    "like": 147000,
     "tags": [],
     "desc": "一九七六年深秋，林小满攥着奶奶留下的婚书，独自登上开往西北的火车。副厂长顾建国守着两家旧约，也以真心待她；孙厂长提醒婚姻自主，两人在柴米油盐里渐渐靠近。周晓曼的到来，让这份感情第一次被追问。安稳未久，顾建国远赴南方失去音信——林小满在刘铁柱帮助下再次上车，可车厢里，有人正悄悄盯着她。",
     "ranks": {
@@ -15744,8 +15791,8 @@
     "heat": 47140000,
     "new": true,
     "score": null,
-    "fav": 187000,
-    "like": 302000,
+    "fav": 189000,
+    "like": 305000,
     "tags": [],
     "desc": "苏泠本是肆意张扬的人间风月，为一场嘱托敛尽锋芒，温柔伴苏栩潮成长。苏栩潮成年后，撕开乖巧伪装，汹涌偏执的爱意摊开在苏泠面前，这段关系终走向决裂。两年后重逢，洗去戾气的苏栩潮携歉意归来。于过往废墟之上，两人直面本心，寻找属于他们的新生。",
     "ranks": {
@@ -15774,8 +15821,8 @@
     "heat": 47060000,
     "new": true,
     "score": null,
-    "fav": 45000,
-    "like": 80000,
+    "fav": 46000,
+    "like": 82000,
     "tags": [],
     "desc": "老中医傅青意外成为李家的窝囊上门女婿，决心改变一切的他，婚礼当天便凭借各种手段作妖，把李家闹得鸡飞狗跳，原本高冷傲娇的妻子李雯雯也几度崩溃。此后傅青凭借自身高超的医术，接手回春堂声名鹊起；面对秦铮挑衅和大舅哥们算计见招拆招，暗中护住李雯雯，期间李雯雯也逐渐被傅青的人格魅力和能力折服，一对欢喜冤家从互相嫌弃到彼此试探，走上正途。本作品改编自番茄小说《入赘后，女神老婆绷不住了！》作者夕樓",
     "ranks": {
@@ -15790,7 +15837,7 @@
     "new": true,
     "score": null,
     "fav": 23000,
-    "like": 65000,
+    "like": 66000,
     "tags": [],
     "desc": "穆紫云五年前为护住家人担下了一桩事，与外界断了联系。回来后，她本想与丈夫顾明泽把日子重新过起来，却在众人面前被要求签下离婚协议。她平静地签了字，临走前把自己这些年帮着打理的事收回，此前铺下的路子也一一归拢。后来她看顾明泽另寻门路，丁家又盯上了她女儿，穆紫云从容布局，让有眼无珠之人自食恶果。",
     "ranks": {
@@ -15804,8 +15851,8 @@
     "heat": 47020000,
     "new": true,
     "score": null,
-    "fav": 205000,
-    "like": 438000,
+    "fav": 206000,
+    "like": 440000,
     "tags": [],
     "desc": "重回夫君死后第二天，甄玉蘅决定生个继承人。谢怀礼死了，大将军谢从谨回府了。她夜晚决定隐藏身份，白天又变成了楚楚可怜的主母。谢从谨幼年流落，从龙之功后认祖归宗，他防备谢家每个人，尤其是那个甄玉蘅，一双眼睛黏在他身上，总好像要图谋什么，可到底图什么？直到有一天，国公府传出喜事，主母有孕了",
     "ranks": {
@@ -15819,7 +15866,7 @@
     "heat": 46970000,
     "new": true,
     "score": null,
-    "fav": 8749,
+    "fav": 8757,
     "like": 24000,
     "tags": [],
     "desc": "早年周秀兰辍学供养弟弟周志远读书，弟弟毕业后决意外出打拼，周秀兰变卖首饰凑齐路费，丈夫陈建国也拿出家中积蓄，一家人全力支持他。周志远离家十六年，始终鲜有音讯。此间周家境况日渐艰难，陈建国失去工作，孩子学费筹措困难，家中也常受到邻里议论。就在一家人艰难度日之际，阔别多年的周志远回到家乡，打算用自己多年的努力所得，回报家人长久的支持与付出。",
@@ -15849,8 +15896,8 @@
     "heat": 46870000,
     "new": false,
     "score": null,
-    "fav": 663000,
-    "like": 1496000,
+    "fav": 664000,
+    "like": 1497000,
     "tags": [],
     "desc": "十八岁的陈安为还债放弃大学，只身来到近江，在会所当服务生，寄住小姨章泽楠家。陈安认定苏婉与丈夫合谋带人围堵殴打自己，愤怒找上门对质。章泽楠教他察言观色，经周斌推荐，给书记的孩子补课，使其成绩大大提高。小姨盘下电子厂，有人带工人罢工，他带人进场顶班；小姨则打算向工人道歉、落实涨薪，把人心收回来。可苏婉醉倒那晚\u0000\u0000，他才懂有些账比钱难算——这个乡下少年，还能在近江站稳吗？",
     "ranks": {
@@ -15864,8 +15911,8 @@
     "heat": 46870000,
     "new": true,
     "score": null,
-    "fav": 72000,
-    "like": 174000,
+    "fav": 73000,
+    "like": 175000,
     "tags": [],
     "desc": "九十年代沿海渔村，郑书南勤勉好学。到了适婚年纪，她与本分可靠的船老大邓听潮结为夫妻，婆婆待她如亲女，丈夫敬重她的志向，婚后主动支持她继续读书。郑书南一边帮衬家里赶海开店、把日子经营兴旺，一边坚持求学，最终从卫校毕业、回村办卫生室成为护士。她与家人彼此扶持，事业、爱情与家庭都有了温暖收获。",
     "ranks": {
@@ -15894,8 +15941,8 @@
     "heat": 46750000,
     "new": true,
     "score": null,
-    "fav": 67000,
-    "like": 145000,
+    "fav": 68000,
+    "like": 147000,
     "tags": [],
     "desc": "九十年代，农家姑娘林小麦勤快坚韧，升学受挫、读书受阻，也没向\u0000命运低头。她只身到南方城市谋生，白天做工、夜晚自学，兼两份差事也咬牙坚持，练就本领、开阔眼界。踏实奋斗中，她结识同样勤勉稳重的迟华年，两人彼此欣赏、真诚相待，从相互扶持的伙伴渐生情愫。林小麦靠双手改变处境，也收获温暖踏实的良缘与新生活。",
     "ranks": {
@@ -15909,8 +15956,8 @@
     "heat": 46660000,
     "new": true,
     "score": null,
-    "fav": 41000,
-    "like": 129000,
+    "fav": 42000,
+    "like": 133000,
     "tags": [],
     "desc": "张福生是关中平原上最后一批守祖坟的农民。村里地痞刘伟挖他家祖坟占地方，他上前阻拦时被推倒撞破额头，血落在祖传玉佩上，玉佩里传出一门老手艺——眼力。他能看清器物上的每一道纹理、每一处旧痕，真假、年代、来路，一眼分明。",
     "ranks": {
@@ -15924,7 +15971,7 @@
     "heat": 46590000,
     "new": true,
     "score": null,
-    "fav": 6469,
+    "fav": 6397,
     "like": 19000,
     "tags": [],
     "desc": "刘山重回少年时代，心中藏着过往留下的遗憾。看着年幼的妹妹日子艰难，他下定决心好好守护家人。他熟悉山林，懂得辨识山货，趁着时节进山寻找物产，补贴家用改善生活。面对邻里之间的摩擦与纷扰，他理性沟通、妥善处理。他只希望妹妹平安健康、好好长大，同时细心寻访，弄清当年父亲意外出事的实情，一家人安稳度日。",
@@ -15984,7 +16031,7 @@
     "heat": 46350000,
     "new": true,
     "score": null,
-    "fav": 11000,
+    "fav": 12000,
     "like": 29000,
     "tags": [],
     "desc": "穷村痴傻青年林远遭村长恶意算计，意外觉醒黄金瞳，收获可鉴宝估值、修复古物等奇特能力。他从荒地挖出珍品青花瓷开启转变之路，接连古玩捡漏、玩转古董界，在诸位红颜帮助下身价暴涨。途中屡次挫败贪心村长与倭国奸商的阴谋，于世界古玩大会凭顶尖眼力，破倭人计谋、追回流失国宝，凭借一身本事立足古玩界，收获良缘，成为守护国宝的传奇人物。",
@@ -16015,7 +16062,7 @@
     "new": false,
     "score": null,
     "fav": 189000,
-    "like": 654000,
+    "like": 655000,
     "tags": [],
     "desc": "返乡青年敖广顺赶海时救下跳海的小龙女，意外获赠龙珠，觉醒神龙眼与水下呼吸能力，能透视海货、带人潜入海底。他靠赶海抓花鲈、东星斑、大青蟹、小青龙、鲍鱼、老鼠斑、大黄鱼和蓝鳍金枪鱼迅速发家，结识张姐、李墨婉、楚韵等收货商，在嫂子翠翠和发小林小雨帮衬下买船买房，带家人创业致富，并向更深远的海洋进发。",
     "ranks": {
@@ -16045,7 +16092,7 @@
     "new": true,
     "score": null,
     "fav": 61000,
-    "like": 127000,
+    "like": 128000,
     "tags": [],
     "desc": "成年之际，林晚从继母手中得到一张藏着往事的银行卡，对方隐晦提醒她身世另有隐情。面对温和的父亲与态度复杂的继母，她决意查清真相。她循着卡里线索和旧号码，冷静寻访核对，渐渐拼出亲生母亲的经历与家庭尘封的秘密。几番波折，她始终相信证据、求助正当途径，让隐情浮出水面，也在真相中与出身和解，成熟面对亲情。",
     "ranks": {
@@ -16060,7 +16107,7 @@
     "new": false,
     "score": null,
     "fav": 258000,
-    "like": 586000,
+    "like": 587000,
     "tags": [],
     "desc": "林清言和赵明宇成婚，婆婆周慧兰一改往日软弱霸气护媳。赵建忠觉醒后反抗压榨，驱走偏心母亲、追讨欠款。婚宴上林清言揭穿亲戚白吃白拿、虚报酒席钱款。后孟浩却偷录赵建忠输密码过程，风波不断。孟浩诈骗获刑，赵家兄妹互相推诿赡养老人。林清言定下规矩划清边界，最后生下女儿，一家人在海城同住，她用智慧守住家庭底线，重塑了家庭秩序。",
     "ranks": {
@@ -16075,7 +16122,7 @@
     "new": true,
     "score": null,
     "fav": 175000,
-    "like": 295000,
+    "like": 296000,
     "tags": [],
     "desc": "侯府之女戚元一出生便被调包，自幼在养父母家受尽苦楚。在悲剧发生的前夜，她猛然惊醒，得以重新站在命运的岔路口。她凭对人心的洞察步步为营，让恶人自食其果，回到亲生父母身边，又沉着揭穿戚锦鸠占鹊巢的阴谋。其间她与靖王萧云庭从试探到结盟，共同对抗齐王一党，揭露贪腐、破解旧案，在风波中活出真正的自己。",
     "ranks": {
@@ -16089,8 +16136,8 @@
     "heat": 46150000,
     "new": true,
     "score": null,
-    "fav": 128000,
-    "like": 183000,
+    "fav": 130000,
+    "like": 185000,
     "tags": [],
     "desc": "现代牛马林笑意外坠入大缙，成为荒唐公主萧麟。受先皇遗命，她需百日内成婚才能登基。回京效力的将军沈南邈，正是昔日与她因理念闹掰的上司。身处波诡云谲的宫闱朝堂，她本想翻身享乐，却仅因女子身份就触动保守权贵的利益。萧麟”从只想混日子”到“这江山，我来坐”，在百日过程中借选驸马和大婚之名广纳贤才、锐意革新，却也屡遭构陷，差点命丧越州。沈南邈一直陪伴在其左右，二人解开心结，联手“驸马同盟“和凤翎卫平定叛乱。",
     "ranks": {
@@ -16120,7 +16167,7 @@
     "new": false,
     "score": null,
     "fav": 525000,
-    "like": 688000,
+    "like": 689000,
     "tags": [],
     "desc": "陆承洲因哥哥之死回归家族，空降成为林晓晓的新老板。两人一边在职场上演猫鼠游戏，一边被五年前的旧情牵扯。随着价值极高的医疗项目争夺战打响，兄弟假死、商业阴谋、父辈旧债接连浮出水面。他们在试探与守护中逐渐相爱，最终实现事业与情感的双向奔赴。",
     "ranks": {
@@ -16149,7 +16196,7 @@
     "heat": 46000000,
     "new": false,
     "score": null,
-    "fav": 103000,
+    "fav": 104000,
     "like": 267000,
     "tags": [],
     "desc": "顶级高手陈山隐姓埋名在菜市场卖肉谋生，女儿陈芸去南洋旅游失踪。陈山接到女儿求救电话，重燃特工身份，在手下鹰眼协助下，奔赴南洋。他闯帮会、捣毁黑市拍卖场，一路营救，却得知陈芸落入当地强大实力巴格手中。陈山联合苏晴独闯武装庄园，历经一番恶战，终于救下女儿。最终陈山带着劫后余生的女儿，踏上回家之路。",
@@ -16179,8 +16226,8 @@
     "heat": 45940000,
     "new": false,
     "score": null,
-    "fav": 1404000,
-    "like": 2974000,
+    "fav": 1405000,
+    "like": 2975000,
     "tags": [],
     "desc": "十八岁乡村少年陈安，为还债救母闯入近江，寄居在神秘女子章泽楠家中，成为顶级会所鼎红至尊的服务生。他执拗要强，坚持凭劳力挣钱，拒绝贵妇苏婉的巨额补偿，却因此卷入她与地产大亨张明华的婚姻死局张明华当众将他打伤，又屡次派人围堵报复，逼他走投无路。失业、遭陷害、深夜追杀，接连的打击没能压垮陈安，反倒在章泽楠的点拨下，他学会察言观色、变通处事，从莽撞少年渐渐长出锋芒。",
     "ranks": {
@@ -16194,10 +16241,10 @@
     "heat": 45830000,
     "new": true,
     "score": null,
-    "fav": 21000,
-    "like": 73000,
+    "fav": 22000,
+    "like": 74000,
     "tags": [],
-    "desc": "林素云守家四十年，赡养公婆，本以为熬到夫妻团聚，等来的却是丈夫宋明成一份写着“道歉赔偿”的协议。乡亲劝她忍，家里人怕事，她心里却放不下一个疑问这些年的付出，到底算什么。一张旧照片又揭开了一些更冷的事。她揣着一张车票\u0000\u0000走出青莲村，独自去北市，只想靠法律把是非问清楚。这不是一时痛快的了结，而是一个普通农村女性在时代变迁里找回尊严与公道的路。",
+    "desc": "林素云守家四十年，赡养公婆，本以为熬到夫妻团聚，等来的却是丈夫宋明成一份写着“道歉赔偿”的协议。乡亲劝她忍，家里人怕事，她心里却放不下一个疑问这些年的付出，到底算什么。一张旧照片又揭开了一些更冷的事。她揣着一张车票走\u0000\u0000出青莲村，独自去北市，只想靠法律把是非问清楚。这不是一时痛快的了结，而是一个普通农村女性在时代变迁里找回尊严与公道的路。",
     "ranks": {
      "real": 68
     },
@@ -16209,7 +16256,7 @@
     "heat": 45810000,
     "new": true,
     "score": null,
-    "fav": 8327,
+    "fav": 8408,
     "like": 24000,
     "tags": [],
     "desc": "绿水村青年赵八两意外落水，获得上古百草传承，掌握识药、疗愈、滋养草木的本领。曾经不被看好的乡村小伙，决心扎根乡土建设家乡。大旱来临，他购置抽水机，帮助全村抗旱保庄稼。他发掘山里的药材资源，联系正规药商，带动村民集体采药增收，按劳结算工钱，让乡亲们实实在在赚到。他心怀建设乡村的理想，把修村路、新建乡村小学作为自己的奋斗目标。路上遇到危难，他凭借草药知识挺身而出救人，赢得大家认可。",
@@ -16224,7 +16271,7 @@
     "heat": 45770000,
     "new": false,
     "score": null,
-    "fav": 924000,
+    "fav": 925000,
     "like": 1862000,
     "tags": [],
     "desc": "病娇嫡女傅云央与桀骜少年世子沈惊鸿于幼时小巷中的一场出逃埋下羁绊，十二年后一纸赐婚又将两人捆绑。傅云央看似娇弱实则运筹帷幄，沈惊鸿假意纨绔却能纵横疆场，二人扮猪吃虎，于侯府、宫廷中博弈周旋，共谱双向拉扯的宿命爱恋。",
@@ -16239,8 +16286,8 @@
     "heat": 45770000,
     "new": true,
     "score": null,
-    "fav": 129000,
-    "like": 185000,
+    "fav": 131000,
+    "like": 188000,
     "tags": [],
     "desc": "沈囡囡身处暗流涌动的世家纷争之中，为保全家族，不得不主动接近处境卑微、受尽冷眼的萧云昭。他曾遭人轻视欺压，默默隐忍，心中藏着远大抱负。二人在一次次风波里相互扶持，彼此信任。沈囡囡助他脱离困境，萧云昭护她周全，一同应对各方算计。在朝堂与世家的重重博弈下，他凭自身谋略步步崛起，两人心意渐生，携手冲破困局，相守相依。",
     "ranks": {
@@ -16254,8 +16301,8 @@
     "heat": 45760000,
     "new": false,
     "score": null,
-    "fav": 243000,
-    "like": 316000,
+    "fav": 244000,
+    "like": 317000,
     "tags": [],
     "desc": "五年前，兵王王战卧底捣毁黑龙会，首领雷震逃脱。为护女儿王小鱼，王战奉命隐姓埋名，在金沙做保洁蛰伏。五年后，雷震卷土重来，掳走王小鱼逼王战打黑拳。王战取胜欲追击，被指挥官拦下，令他按兵不动，深挖背后势力。救女心切的王战执意追查，在林婉协助下，打掉与其交易的白羊会。指挥官决定联手行动，却事前遇害。众人追查落入圈套，战友接连牺牲，王战惊悉女儿早已遇害，几近崩溃。在林婉开导下，王战走出悲痛，惩治罪犯，",
     "ranks": {
@@ -16269,8 +16316,8 @@
     "heat": 45760000,
     "new": true,
     "score": null,
-    "fav": 31000,
-    "like": 86000,
+    "fav": 32000,
+    "like": 88000,
     "tags": [],
     "desc": "宋冉凭着数学竞赛的成绩，转进了市里一所不错的学校。新的环境里，要适应的事不少，她也有过不太顺手的时候。面对陆峥的玩笑和周围人起初的不了解，她不肯认命，也不愿低头；在家人和朋友的陪伴下，她守住了自己的分寸，一步步争到了属于自己的位置。",
     "ranks": {
@@ -16284,10 +16331,10 @@
     "heat": 45750000,
     "new": false,
     "score": null,
-    "fav": 931000,
-    "like": 2289000,
+    "fav": 932000,
+    "like": 2291000,
     "tags": [],
-    "desc": "陈峰为了给身患尿毒症的女儿凑手续费，来到境外非法淘金场淘金，冒险私藏一块拳\u0000\u0000头大小的狗头金，为了将金子带出矿场，历经各种风险，层层检查，甚至被矿友老鬼举报，陈峰利用自己冷静的头脑度过危机，侥幸逃脱；老鬼为救陈峰身亡，临死前给陈峰留下大量黄金和一本名册，名册记录着矿区被害死的工人性命，老鬼托付陈峰一定要将名册和金子带出去，推翻这个罪恶的淘金场",
+    "desc": "陈峰为了给身患尿毒症的女儿凑手续费，来到境外非法淘金场淘金，冒险私藏一块拳头\u0000\u0000大小的狗头金，为了将金子带出矿场，历经各种风险，层层检查，甚至被矿友老鬼举报，陈峰利用自己冷静的头脑度过危机，侥幸逃脱；老鬼为救陈峰身亡，临死前给陈峰留下大量黄金和一本名册，名册记录着矿区被害死的工人性命，老鬼托付陈峰一定要将名册和金子带出去，推翻这个罪恶的淘金场",
     "ranks": {
      "real": 74
     },
@@ -16314,7 +16361,7 @@
     "heat": 45710000,
     "new": true,
     "score": null,
-    "fav": 6165,
+    "fav": 6178,
     "like": 22000,
     "tags": [],
     "desc": "2005年，猎户陈青山十年进山、拿命挣下三十万，父亲却把钱全给了大哥，他抱起女儿离开那个家，意外获得万兽契约的异能，凭超凡嗅觉在山林屡获珍奇，从集市小摊做到县城供货。他办起合作社，带乡亲一起挣钱，也遇见了懂他惜他的苏曼。当年偏心的大哥终因违法被查，父母低头认错。陈青山没有回头，只把孝心悄悄留下，带着女儿奔向新生活。",
@@ -16330,7 +16377,7 @@
     "new": true,
     "score": null,
     "fav": 34000,
-    "like": 70000,
+    "like": 71000,
     "tags": [],
     "desc": "沈家嫡女沈蘅芜蒙冤受难，家族罹祸，幸得救助保全幼子。三年后她化名苏晚棠参选入宫，凭借智谋获得太后信赖，掌握佟佳氏通敌、贪占屯田、私运军械的罪证，助朝堂铲除奸佞，稳固边境。冤案昭雪，奸党伏法。先帝崩逝后，苏晚棠以太后之尊辅佐幼主主持大局。",
     "ranks": {
@@ -16345,7 +16392,7 @@
     "new": false,
     "score": null,
     "fav": 113000,
-    "like": 369000,
+    "like": 370000,
     "tags": [],
     "desc": "渔村青年敖广顺因救下小龙女，获得神龙眼与龙宫空间，从此能透视海底、探寻珍宝。他带着发小林小雨一路赶海捞宝，收获极品海鲜，也引来各路商家争抢。当明代沉船的线索浮出水面，敖广顺再次扬帆出海，穿暗礁、斗鲨群，开启惊险刺激的深海寻宝之旅。曾经的穷小伙，能否凭神龙之力改变命运，带着家人过上好日子",
     "ranks": {
@@ -16359,7 +16406,7 @@
     "heat": 45570000,
     "new": false,
     "score": null,
-    "fav": 358000,
+    "fav": 359000,
     "like": 856000,
     "tags": [],
     "desc": "于潇牢记少年时与同桌陆远的约定。谁先成事，便分对方一半。陆远大婚当日，于潇换上工装赴宴，想试探兄弟本心。他拿出儿时字据，向已小有积蓄的陆远索要背面写下的二十万。新婚妻子程露以离婚相逼，陆远却仍坚守少年承诺，愿意拿出这笔钱。于潇正要兑现真正的厚礼，程露见财起意，本性尽显。可就在陆远看清妻子真面目、选择离婚之际，于潇却接到一个电话——京豪集团资金链，出现了一笔巨额缺口。",
@@ -16375,7 +16422,7 @@
     "new": true,
     "score": null,
     "fav": 214000,
-    "like": 541000,
+    "like": 543000,
     "tags": [],
     "desc": "一对性格飒爽的好闺蜜因意外成为了书中世界的妯娌。她俩本想安顿好调皮的“反派萌娃”、潇洒离婚，却发现这家人竟能听见她们的心声。于是她们天天琢磨找离婚协议，沈家兄弟却总偷偷把协议藏起来——任务随时能结束，老婆绝不能走。心声闹出一连串啼笑皆非的误会，两个女孩也渐渐读懂这个家的温暖与真心。",
     "ranks": {
@@ -16389,8 +16436,8 @@
     "heat": 45570000,
     "new": false,
     "score": null,
-    "fav": 742000,
-    "like": 1468000,
+    "fav": 743000,
+    "like": 1469000,
     "tags": [],
     "desc": "唐柠被爸爸的朋友洛青瑶接到盛家寄居，唐柠在盛家感受到了温暖，唯有盛琮冷漠。但随着了解深入，盛琮渐渐接受了她。唐柠的梦想是完成爸爸的遗愿，推广昆曲，所以她努力学习。但也在这过程中喜欢上了盛琮。在鼓足勇气告白后，却换来盛琮的远离，她搬离盛园。盛琮在唐柠离开后，骤然发现，他对她早不知何时动了情。他暗着引导明着维护，一步一步将唐柠带到身边。",
     "ranks": {
@@ -16404,10 +16451,10 @@
     "heat": 45550000,
     "new": true,
     "score": null,
-    "fav": 7444,
+    "fav": 7545,
     "like": 23000,
     "tags": [],
-    "desc": "沈清好心帮邻居接送孩子一年，当自家孩子生病无法继续帮忙时，邻居刘琳不仅不理解，还上门指责，私自开走沈清的车。沈清报警后，刘琳受到治安处罚。刘琳心存不满，持续制造噪音干扰他人生活，\u0000\u0000在网上歪曲事实诋毁沈清，还上门进行恶意骚扰。沈清多次忍让无果，收集好全部证据，依法提起诉讼。刘琳为自己持续的违法行为承担相应法律责任，也付出了沉重代价。",
+    "desc": "沈清好心帮邻居接送孩子一年，当自家孩子生病无法继续帮忙时，邻居刘琳不仅不理解，还上门指责，私自开走沈清的车。沈清报警后，刘琳受到治安处罚。刘琳心存不满，持续制造噪音干扰他人生活，在网上歪曲事实诋毁沈清，还上门进行恶意骚扰。沈清多次忍让无果，收集好全部证据，依法提起诉讼。刘琳为自己持续的违法行为承担相应法律责\u0000\u0000任，也付出了沉重代价。",
     "ranks": {
      "real": 82
     },
@@ -16419,8 +16466,8 @@
     "heat": 45520000,
     "new": true,
     "score": null,
-    "fav": 9323,
-    "like": 25000,
+    "fav": 9467,
+    "like": 26000,
     "tags": [],
     "desc": "南洋第一高手阎飞宇听闻父亲遇害返回港城，面对家族内部的权力纷争和外部多方势力的压力，他一边澄清弟弟遇害的误会、洗清自身嫌疑，一边保护被逼联姻的萧冰云，并与她闪婚！他接连化解针对家族和港城的阴谋，了结过往恩怨，整顿内部问题，最终走向巅峰。",
     "ranks": {
@@ -16435,7 +16482,7 @@
     "new": false,
     "score": null,
     "fav": 813000,
-    "like": 1961000,
+    "like": 1962000,
     "tags": [],
     "desc": "宋语棠出身书香门第，自幼跟着祖母打理家事，熟悉规矩，做事沉稳有分寸。因长辈偏心，她替妹妹嫁入江家，丈夫江慕言久病卧床。进门后她不与人争执，先凭一份讲清条件的婚约在江家站稳脚跟。她一笔一笔理清账目，按规矩收回管家权和基金会的实权，让府中诸事重新有序。与此同时，那位 “昏睡” 的丈夫其实早已醒来，只在暗中观察，见她行事有度、进退有据，渐渐由敬重生出情意。两人一明一暗，把这个家重新撑了起来。",
     "ranks": {
@@ -16452,7 +16499,7 @@
     "fav": 42000,
     "like": 125000,
     "tags": [],
-    "desc": "东北姑娘陆小满自幼习武，见义勇为丢了工作，却因一身正气被董奶奶看中，请她照顾因意外行动不便、性子孤僻的傅远洲。她用一碗酸菜汤暖了他的胃，用不服输的劲头陪他重新站起来。傅远洲卸下冷脸，追到东北雪原，在漫天大雪里认真求她嫁给自己。",
+    "desc": "东北姑娘陆小满自幼习武，见义勇为丢了工作，却因一身正气被董奶奶看中，请她照顾因意外行动不便、性子孤僻的傅远洲。她用一\u0000碗酸菜汤暖了他的胃，用不服输的劲头陪他重新站起来。傅远洲卸下冷脸，追到东北雪原，在漫天大雪里认真求她嫁给自己。",
     "ranks": {
      "real": 85
     },
@@ -16479,10 +16526,10 @@
     "heat": 45440000,
     "new": true,
     "score": null,
-    "fav": 28000,
-    "like": 80000,
+    "fav": 29000,
+    "like": 81000,
     "tags": [],
-    "desc": "宋家失散二十年的亲女赵小蛮，在长白山靠山屯长大，学得一身本领，性格豪爽正直。被接回宋家后，她直面宋婉宁的刁难与家族的虚伪算计，坚守本心，用智慧和勇气化解重重矛盾，匡正不良风气。依照旧约，她结识了身陷家族纷争、身染旧疾的周氏长孙周默。二人惺惺相惜、彼此扶持，联手拨开重重阴谋，还原陈年真相，让\u0000\u0000作恶者受到法律制裁。历经风波，他们放下纷争，坚守善良道义，双向奔赴，迎来踏实温暖的新生活。",
+    "desc": "宋家失散二十年的亲女赵小蛮，在长白山靠山屯长大，学得一身本领，性格豪爽正直。被接回宋家后，她直面宋婉宁的刁难与家族的虚伪算计，坚守本心，用智慧和勇气化解重重矛盾，匡正不良风气。依照旧约，她结识了身陷家族纷争、身染旧疾的周氏长孙周默。二人惺惺相惜、彼此扶持，联手拨开重重阴谋，还原陈年真相，让作恶者受到法律制裁。历经风波，他们放下纷争，坚守善良道义，双向奔赴，迎来踏实温暖的新生活。",
     "ranks": {
      "real": 87
     },
@@ -16497,7 +16544,7 @@
     "fav": 57000,
     "like": 125000,
     "tags": [],
-    "desc": "结婚五周年，胡欣欣醉酒发圈扬言离婚，沈书言爽快应允。他揭穿她和周远航私下多次约会，收回资源，断掉她公司项目。胡欣欣这才知晓丈夫家底雄厚，悔过后签下离婚协议。离婚后她踏实打拼，沈书言则与姜糯相识相知，多年后迎来新的缘分。",
+    "desc": "结婚五周年，胡欣欣醉酒发圈扬\u0000言离婚，沈书言爽快应允。他揭穿她和周远航私下多次约会，收回资源，断掉她公司项目。胡欣欣这才知晓丈夫家底雄厚，悔过后签下离婚协议。离婚后她踏实打拼，沈书言则与姜糯相识相知，多年后迎来新的缘分。",
     "ranks": {
      "real": 88
     },
@@ -16540,7 +16587,7 @@
     "new": false,
     "score": null,
     "fav": 1335000,
-    "like": 2369000,
+    "like": 2370000,
     "tags": [],
     "desc": "许靖央前世女扮男装化名许靖寒替父出征，战功赫赫，假死归家却被许家诬陷处死。回来后以神策将军胞妹身份回京，跪拜获长公主庇护。许家让养女许柔筝入族谱顶替她，她设圈套揭穿，宁王萧贺夜应长公主之请相助。萧贺夜疑其身份却甘愿被用，她凭智谋使许家败落。萧贺夜识破许柔筝，与实为神策将军的许靖央相认，两人因战场情谊与今生扶持生情，最终携手对抗恶势力，隐居山林。",
     "ranks": {
@@ -16555,9 +16602,9 @@
     "new": false,
     "score": null,
     "fav": 388000,
-    "like": 768000,
+    "like": 769000,
     "tags": [],
-    "desc": "苏家二小姐苏子悦，在家受尽冷落，和爷爷打赌后，为拿回亲爸的股份只能找人闪婚。她随手拉来了撞车时的男人秦慕沉结婚，没想到老公是星耀集团的幕后老板！婚后秦慕沉全程护妻，替苏子悅收拾前男友、整治心机堂姐，\u0000\u0000帮助苏子悅拿下千万合作，彻底洗清苏子悅多年冤屈，两人先婚后爱，宠爱拉满！",
+    "desc": "苏家二小姐苏子悦，在家受尽冷落，和爷爷打赌后，为拿回亲爸的股份只能找人闪婚。她随手拉来了撞车时的男人秦慕沉结婚，没想到老公是星耀集团的幕后老板！婚后秦慕沉全程护妻，替苏子悅收拾前男友、整治心机堂姐，帮助苏子悅拿下千万合作，彻底洗清苏子悅多年冤屈，两人先婚后爱，宠爱\u0000\u0000拉满！",
     "ranks": {
      "real": 92
     },
@@ -16584,8 +16631,8 @@
     "heat": 45300000,
     "new": true,
     "score": null,
-    "fav": 39000,
-    "like": 85000,
+    "fav": 40000,
+    "like": 86000,
     "tags": [],
     "desc": "沈晚怀孕三个月，出事的这一天，她先给婆婆谢明珠打了个电话。提前两个小时，把婆婆请到了家里。和婆婆联手收集证据，揭穿顾砚为偿还欠款而算计妻儿、争夺顾氏继承权的真相。沈晚在婆婆支持下离婚、平安生女，并认回失散多年的亲生母亲，进入顾氏凭能力查出回扣黑账，最终守护女儿、改写命运。",
     "ranks": {
@@ -16600,7 +16647,7 @@
     "new": true,
     "score": null,
     "fav": 13000,
-    "like": 37000,
+    "like": 38000,
     "tags": [],
     "desc": "因为一句话，沈舒然意外揭开二十年前丈夫为夺家产竟忍心将亲生女儿送走的阴谋。最终，沈舒然还是寻回了历经磨难的女儿沈如宝，当众揭穿丈夫的真面目，恶人得到法律制裁。后来沈如宝学成后接管集团，母女相依，迎来属于自己的光明未来。",
     "ranks": {
@@ -16629,10 +16676,10 @@
     "heat": 45220000,
     "new": true,
     "score": null,
-    "fav": 45000,
-    "like": 108000,
+    "fav": 46000,
+    "like": 109000,
     "tags": [],
-    "desc": "陆言深空难失踪八年，失忆间白手建起东大集团。恢复记忆后，他伪装落魄归来，暗中探访旧日家人。妻子独力支撑的知言科技正遭外部势力围猎，而她多年坚守陆家、照料老小，从未言弃。随着调查深入，层层真相远超预料。陆言深能否查明原委，又将为陆家带来怎样的新局面？",
+    "desc": "陆言深空难失踪八年\u0000\u0000，失忆间白手建起东大集团。恢复记忆后，他伪装落魄归来，暗中探访旧日家人。妻子独力支撑的知言科技正遭外部势力围猎，而她多年坚守陆家、照料老小，从未言弃。随着调查深入，层层真相远超预料。陆言深能否查明原委，又将为陆家带来怎样的新局面？",
     "ranks": {
      "real": 97
     },
@@ -16645,7 +16692,7 @@
     "new": true,
     "score": null,
     "fav": 63000,
-    "like": 118000,
+    "like": 119000,
     "tags": [],
     "desc": "陈逍在村里练剑十八年，早已举世无敌却不自知。在外人眼中，修为返璞归真的陈逍，不过是一介凡人，但他其实是三十年前，以一己之力镇压魔族，拯救青云宗的逍遥剑尊。一日，陈逍意外结识青云宗圣女，回家后却得知母亲病重，唯有青云宗的仙药能够救回母亲，他不得不踏出村子，前往青云宗求取仙药。",
     "ranks": {
@@ -16660,7 +16707,7 @@
     "new": true,
     "score": null,
     "fav": 25000,
-    "like": 57000,
+    "like": 58000,
     "tags": [],
     "desc": "许柠溪与家里在钱的事上一直有些不快，家里想把她的存款留给弟弟成家。她于是去找谈了三年的男友林立阳商量婚事，才发觉对方在这些事上并不坦诚。一时气闷，她不小心撞上了傅寒峥的车，随后两人很快成了婚。婚后两人一起应付长辈的往来，也在不知不觉间生出了真的感情。",
     "ranks": {
@@ -16677,7 +16724,7 @@
     "fav": 598000,
     "like": 1135000,
     "tags": [],
-    "desc": "江舒桐与男友许明泽相恋两年，意外撞破男友与自己亲妹妹江沐晴的私情。父母偏心江沐晴，逼迫江舒桐去相亲换彩礼。江舒桐冷笑转身，随手拉了个陌生男人闪婚领证。刚结婚时，误以为便宜老公不喜欢女人，却不料相处过程中，裴亦琛逐渐对她好感剧增，在两人感情日渐浓厚时，江舒桐意外撞破自己的便宜老公居然是传说中严厉苛刻的裴总！甚至心底还藏着一个白月光，她只是个替身！她怒火中烧悄悄准备离婚，瓜分属于她的财产，潇洒跑路！",
+    "desc": "江舒桐与男友许明泽相恋两年，意外撞破男友与自己亲妹妹江沐晴的私情。父母偏心江沐晴，逼迫江舒桐去相亲换彩礼。江舒桐冷笑转身，随手拉了个陌生男人闪婚领证。刚结婚时，误以为便宜老公不喜欢女人，却不料相处过程中，裴亦琛逐\u0000\u0000渐对她好感剧增，在两人感情日渐浓厚时，江舒桐意外撞破自己的便宜老公居然是传说中严厉苛刻的裴总！甚至心底还藏着一个白月光，她只是个替身！她怒火中烧悄悄准备离婚，瓜分属于她的财产，潇洒跑路！",
     "ranks": {
      "real": 100
     },
@@ -16689,8 +16736,8 @@
     "heat": 50210000,
     "new": false,
     "score": null,
-    "fav": 175000,
-    "like": 1125000,
+    "fav": 176000,
+    "like": 1130000,
     "tags": [],
     "desc": "1990年初冬，农家少年杨国芳揣着二十块钱和一身焊艺走出山村。面对偏心父母与懒散幼弟，他立据分家、白手起家县城做工、南下倒货、赶认购证、置产开店，带乡邻兄妹共同谋生，在商海风浪中步步做大。青梅竹马的尹玲一路相伴，从店员成长为掌账当家人。1994年春节，他借下三万本钱，携尹玲奔赴省城，开启创业新篇。",
     "ranks": {
@@ -16704,8 +16751,8 @@
     "heat": 50070000,
     "new": false,
     "score": null,
-    "fav": 307000,
-    "like": 729000,
+    "fav": 311000,
+    "like": 734000,
     "tags": [],
     "desc": "沈大魁自幼丧父，随母亲改嫁李家，改名李瑜。在继父李纲的悉心培养下，他立志读书成才，报答养育之恩。凭借过人的才智和坚韧的毅力，李瑜从乡村少年成长为朝廷重臣。为官期间，他体察民情、惩治贪腐、平反冤案、推动改革，为改善百姓生活。面对种种考验，他始终珍视亲情，培养后辈，与妻子相濡以沫。功成之后，李瑜主动辞官，陪伴家人游历山河。全剧以个人成长与家国情怀为主线，展现勤学励志、知恩图报。",
     "ranks": {
@@ -16719,8 +16766,8 @@
     "heat": 50050000,
     "new": true,
     "score": null,
-    "fav": 52000,
-    "like": 213000,
+    "fav": 53000,
+    "like": 218000,
     "tags": [],
     "desc": "六凌汽车靠老头乐起家后推出六凌冰淇淋，实测续航反向虚标，引发各大车企争相抢购拆解。面对奥锐、长峰等同行登门求合作，秦浩带领团队凭扎实技术和务实作风赢得市场认可。故事以轻松幽默的商战日常展现自主创新、诚信经营与踏实奋斗，传递靠实力说话、用产品证明自己的正能量。",
     "ranks": {
@@ -16734,8 +16781,8 @@
     "heat": 49810000,
     "new": false,
     "score": null,
-    "fav": 217000,
-    "like": 362000,
+    "fav": 218000,
+    "like": 363000,
     "tags": [],
     "desc": "苏念落籍盛家村，凭一手厨艺立足，流心奶黄月饼赢得皇家赏识，更被全村高票推为村长，带姐妹靠双手自立。她连推鱼丸、鸿运当头等新味，客似云来门庭若市；丈夫盛铭连中解元、赴国子监苦读，临别立誓相守。苏念以真诚感召同行、赢得贵客倾心，谋划点心铺与连锁食驿，把手艺做成带动全村致富的事业，善良坚韧，前路越走越亮堂。",
     "ranks": {
@@ -16749,8 +16796,8 @@
     "heat": 49620000,
     "new": false,
     "score": null,
-    "fav": 268000,
-    "like": 809000,
+    "fav": 270000,
+    "like": 815000,
     "tags": [],
     "desc": "姜羡梨与谢景城携手打拼，事业版图不断拓展，家庭生活也迎来新的变化。从海平市到京都，姜家姐妹各自经历婚姻与人生的考验，蓝茉的身世之谜逐渐浮出水面，谢家尘封多年的往事也接连揭开。随着家族兴盛、儿女成长，亲情、爱情与过往恩怨交织，一场迟来的和解，能否让所有人迎来真正的圆满？",
     "ranks": {
@@ -16764,8 +16811,8 @@
     "heat": 49610000,
     "new": false,
     "score": null,
-    "fav": 179000,
-    "like": 1348000,
+    "fav": 181000,
+    "like": 1363000,
     "tags": [],
     "desc": "1960年的帝都，顾云阳一睁眼，成了顾家那个“多余”的人——顾长安一回来，养父母就要送他下乡，换一份“贤名”。他不哭不闹，先把顾家的私房钱摸了个遍，把大学推荐表和机械厂的工作名额转手送人，再逼着养父白纸黑字写下“两家抱错”。离开顾家的那天，他口袋里只有一张下乡证明；可谁也不知道，他胸口那枚平安扣里，装着一整座基地市。",
     "ranks": {
@@ -16779,8 +16826,8 @@
     "heat": 49450000,
     "new": false,
     "score": null,
-    "fav": 172000,
-    "like": 517000,
+    "fav": 173000,
+    "like": 521000,
     "tags": [],
     "desc": "来自现代顶尖特工夜魅意外来到大曜国，成为汝宁郡主南宫妩。原主被卫国公府算计，遭人造谣私通生子，对方图谋她的嫁妆用来救助世子周绍荣。南宫妩大闹婚礼，当众揭穿阴谋，成功和离。她重整镇远王府，用心守护三胞胎儿女，结识身手过人的萧凛，收拢忠心飞羽卫。面对觊觎储位的瑞王南宫洵与明家势力，她步步为营，多方搜集证据，追查父母被害的真相，伺机为家人洗清冤屈。",
     "ranks": {
@@ -16795,7 +16842,7 @@
     "new": false,
     "score": null,
     "fav": 152000,
-    "like": 501000,
+    "like": 503000,
     "tags": [],
     "desc": "八十年代的铁路大厂，人人都诧异一枝花关兰雅选了罗弘毅。没人知道，在她最难的时刻，永远是这个男人站在身前。从大厂旧识到合法夫妻，他给她满满的偏爱与安稳的家，她用智慧陪他闯出一片天。双向奔赴的感情，抵得过所有流言蜚语。二十载相伴，他们把日子过成了大院里人人羡慕的模样。",
     "ranks": {
@@ -16810,7 +16857,7 @@
     "new": false,
     "score": null,
     "fav": 106000,
-    "like": 331000,
+    "like": 332000,
     "tags": [],
     "desc": "八十年代，赶山人林振川辛苦打猎挣来的钱尽数上交老家。妻子许巧云临盆，公婆偏心大儿子，不许她住进正屋，巧云只得在草棚生下女儿苗苗。苗苗额间带有山印，能听懂山中鸟兽心声，只有父亲林振川可以听见她的心声。心寒的林振川毅然分家，带着妻女住进山脚破屋。依靠苗苗提供的山林线索，他打猎、收购山货，一步步改善生活，盖新房、开山货铺子。林家老院见他日子红火，屡次上门索要钱财利益。",
     "ranks": {
@@ -16825,9 +16872,9 @@
     "new": false,
     "score": null,
     "fav": 127000,
-    "like": 200000,
+    "like": 201000,
     "tags": [],
-    "desc": "山村少年周元深入秘境，遭遇毒修暗算，机缘吞噬雷之本源，尘封千年的上古王城随之现世。王、萧两家屡次嫁祸构陷，周元闯过重重试炼石殿，争夺七系本源与上古秘宝。秘境崩塌，他侥幸生还，却得知道侣安若曦被萧家掳走胁迫赴约。周元机缘觉醒人族十二祖脉，得到问天学宫殿主武红鸾赏识。为救安若曦，他只身赶赴寂灭古城，立下百人对战之约，于生死台上迎战强敌，开启一场凶险的正邪博弈。",
+    "desc": "山村少年周元深入秘境，遭遇毒修暗算，机缘吞噬雷之本源，尘封千年的上古王城随之现世。王、萧两家屡次嫁祸构陷，周元闯过重重试炼石殿，争夺七系本源与上古秘宝。秘境崩塌，他侥幸生还，却得知道侣安若曦被萧家掳走胁迫赴约。周元机缘觉醒人族\u0000十二祖脉，得到问天学宫殿主武红鸾赏识。为救安若曦，他只身赶赴寂灭古城，立下百人对战之约，于生死台上迎战强敌，开启一场凶险的正邪博弈。",
     "ranks": {
      "ai": 42
     },
@@ -16840,7 +16887,7 @@
     "new": false,
     "score": null,
     "fav": 559000,
-    "like": 1458000,
+    "like": 1460000,
     "tags": [],
     "desc": "被迫入山修仙十年，林峰携一身仙术重返金陵，却发现父母离世、妹妹受尽欺凌，苦等他的初恋陈依诺，也为救女儿即将嫁人。他强势护妹，横扫各方势力，却不知那个身患奇症的女孩，正是自己的亲生女儿。十年亏欠未偿，杀机已至。面对重重阻碍，林峰执剑重入红尘，誓要守护至亲、挽回挚爱，让所有欺辱家人的人付出代价！",
     "ranks": {
@@ -16854,8 +16901,8 @@
     "heat": 49190000,
     "new": true,
     "score": null,
-    "fav": 85000,
-    "like": 164000,
+    "fav": 87000,
+    "like": 169000,
     "tags": [],
     "desc": "金殿之上，萧风与胡宗宪、徐渭里应外合，铁证如山，严党终于落幕。新政初定，萧风推广红薯、屯垦关东，为百姓谋一条活路。中原久旱，萧风登坛为民请雨，张无心以身守坛，万民同声相劝。大雨倾城之时，萧风却倒在了风雨里。",
     "ranks": {
@@ -16869,10 +16916,10 @@
     "heat": 49170000,
     "new": false,
     "score": null,
-    "fav": 566000,
-    "like": 973000,
+    "fav": 567000,
+    "like": 975000,
     "tags": [],
-    "desc": "柳若云站台，包子铺一夜成了网红店，张龙却霸占着陈云东父亲留下的老宅，手下屡屡上门滋事。陈云东暗中摸清张龙的暗线产业，借李欣之手一举端掉。他护店出手，反被扣上\u0000\u0000“防卫过当”；面对张龙的拉拢，他分文不取，只要回父亲的房子。妹妹手术成功，多年前已故旧友，竟在街头撞见一张与他极其相似的脸。小店越做越大，却有人仗着背景处处刁难，查封的通知接踵而至。陈云东的麻烦，才刚刚开始。",
+    "desc": "柳若云站台，包子铺一夜成了网红店，张龙却霸占着陈云东父亲留下的老宅，手下屡屡上门滋事。陈云东暗中摸清张龙的暗线产业，借李欣之手一举端掉。他护店出手，反被扣上\u0000“防卫过当”；面对张龙的拉拢，他分文不取，只要回父亲的房子。妹妹手术成功，多年前已故旧友，竟在街头撞见一张与他极其相似的脸。小店越做越大，却有人仗着背景处处刁难，查封的通知接踵而至。陈云东的麻烦，才刚刚开始。",
     "ranks": {
      "ai": 45
     },
@@ -16885,7 +16932,7 @@
     "new": false,
     "score": null,
     "fav": 123000,
-    "like": 448000,
+    "like": 449000,
     "tags": [],
     "desc": "带着年幼弟弟在村里受尽冷眼，落难才女林知风，偏偏挑了人人避之的冷面糙汉托付终身。大队长得知她是自己错失的高知儿媳，悔不当初，多方阻拦这门婚事。繁重农活、流言构陷接踵而至！林知风深藏本事，从容接招，巧计破局，护好弟弟，还领着乡亲一起致富。人人害怕的糙汉子，渐渐化身满心满眼向着她的宠妻狂魔。",
     "ranks": {
@@ -16900,7 +16947,7 @@
     "new": false,
     "score": null,
     "fav": 639000,
-    "like": 2055000,
+    "like": 2057000,
     "tags": [],
     "desc": "苏昊与城阳公主偷偷合开一间酒工坊，三个月便攒下十五万贯私房钱。钱一露白，皇家与世家同时盯上了他，这笔钱还守得住吗？他为军中献上马蹄铁，又背着所有人造出一种能惊天动地的“陶罐”，一声巨响震得整座长安人心惶惶。也就在这时，被罚没八十万贯的世家悄悄把一封密信送往吐蕃，一桩阴谋渐渐浮出水面。而此时的苏昊对这背后的暗箭全然不知，正随太子出征甘松岭，两万五千人对十五万，这一次，他还能全身而退吗？",
     "ranks": {
@@ -16914,8 +16961,8 @@
     "heat": 49110000,
     "new": false,
     "score": null,
-    "fav": 112000,
-    "like": 361000,
+    "fav": 114000,
+    "like": 376000,
     "tags": [],
     "desc": "外来渔民林向舟靠一副海图天赋，带着村里人把几条破船跑出了好收成，分红那晚却因外来户身份被排除在外，还被人当众羞辱。他背着铺盖带着妻女离村，南汊村让出新房把他们接了回去。从一张旧网到三条渔船，他找鱼群、辨天象、跑销路；原村船队却抢鱼位、盲签合同，最后卖船还债、查清公账。面对迟来的道歉，他只收回应得的那份，继续带着信任他的人往前走。",
     "ranks": {
@@ -16929,8 +16976,8 @@
     "heat": 49110000,
     "new": false,
     "score": null,
-    "fav": 2053000,
-    "like": 2272000,
+    "fav": 2056000,
+    "like": 2279000,
     "tags": [],
     "desc": "演艺圈的光鲜背后，藏着多少不为人知的秘密？影后许昭深陷舆论漩涡，成名前的旧事被匿名账号接连曝光。当流言四起，真相与谎言交织，信任与声誉遭受双重考验，恶意席卷而来，许昭能否守住自己的事业？而那些被刻意掩盖的往事，又将牵出怎样的秘密？这场风波背后，又是谁在暗中操盘？",
     "ranks": {
@@ -16944,8 +16991,8 @@
     "heat": 49060000,
     "new": false,
     "score": null,
-    "fav": 131000,
-    "like": 419000,
+    "fav": 132000,
+    "like": 423000,
     "tags": [],
     "desc": "1960年，张宁睁眼就撞见妹妹饿得只剩一口气。上一世他眼睁睁看她饿死，这一世，他觉醒了透视眼和随身空间一-能看穿冻土下的蛇窝，能透视冰层下的鱼群，还能一眼探到墙里藏着的老爹遗产、废品站里的紫檀椅子、虎穴里的百年老参。可大黑山里，那头丢了宝药的老虎正饿疯了往村里逼近。他给自己打了一把坦克钢开山刀，准备进山宰虎。只是一场春耕，一声虎啸，全村人都听见了。",
     "ranks": {
@@ -16960,7 +17007,7 @@
     "new": true,
     "score": null,
     "fav": 48000,
-    "like": 107000,
+    "like": 111000,
     "tags": [],
     "desc": "经历一场家庭变故后，曹为民回到北京的大杂院，和家人分开过日子，在西口煤厂找了份送煤的工作。第三季里，他领到第一份工资，把原本空荡荡的耳房一点点收拾成能过冬的家。家里又因房子的事起了争执，他守住了自己的住处，也终于向一直关心他的贾云芳说出心里话。两人确认心意，开始一起打算往后的生活。",
     "ranks": {
@@ -16974,8 +17021,8 @@
     "heat": 49000000,
     "new": false,
     "score": null,
-    "fav": 94000,
-    "like": 239000,
+    "fav": 95000,
+    "like": 242000,
     "tags": [],
     "desc": "昆仑少年林野护得沈家周全之后，为了结师父与暗网之王哈迪斯之间的旧账，与沈冰清、毒理学博士苏月如远赴北境冰原。机场夹弹、风暴踏浪、冰川之下直捣冥府，他以一身医武化解重重杀局。归国后海外骑士兵临古关，他一人当关守住一方安宁；昆仑祖地风云再起，神秘师叔祖现身，京城世家暗流涌动，更大的天地就此展开。一诺既出，便以一身所学护她周全。",
     "ranks": {
@@ -16989,8 +17036,8 @@
     "heat": 48930000,
     "new": false,
     "score": null,
-    "fav": 139000,
-    "like": 678000,
+    "fav": 140000,
+    "like": 686000,
     "tags": [],
     "desc": "沈晓君历经一段疲惫的婚姻后，意外回到一九九五年，重新拥有三个年幼的孩子。她不再围着丈夫转，而是用心照料儿女，精打细算持家，带着一家人从乡下搬进城里的小院。面对丈夫爱面子、随意许诺借钱的毛病，她耐心沟通，守住家里的钱袋子，也为孩子安排好上学读书。她凭着清醒的头脑和踏实的眼光，了解时代机遇，谨慎规划家庭收支，努力把日子过得安稳红火，守护一家人的幸福。",
     "ranks": {
@@ -17004,8 +17051,8 @@
     "heat": 48870000,
     "new": false,
     "score": null,
-    "fav": 188000,
-    "like": 297000,
+    "fav": 189000,
+    "like": 298000,
     "tags": [],
     "desc": "猎户贺擎与知青白雪娇成婚三年，受尽冷待，还被她用剪刀刺伤，心冷决意离婚。落魄知青沈知夏为摆脱纠缠上门求嫁，脸上黑斑本是伪装，洗净后容貌惊艳。贺擎进山打猎，猎获野猪、盲熊，又寻到百年野山参，赚下家底盖新房。前妻白雪娇后悔求复合，被他断然拒绝。他组队打猎冬捕，智斗盗猎分子，出钱为村里修路。沈知夏怀上孩子，贺擎拼死击退群狼护下家人。恰逢改革春风，贺擎承包千亩荒山，开启崭新事业。",
     "ranks": {
@@ -17020,7 +17067,7 @@
     "new": false,
     "score": null,
     "fav": 93000,
-    "like": 359000,
+    "like": 361000,
     "tags": [],
     "desc": "顾长山从前习惯包容退让，没能好好守护家人。面对上门打扰的人，他选择理性表明立场，守护自家安稳。他把握机会踏实增收，努力改善家里的日子；面对心生隔阂的妻子，用心相处慢慢化解矛盾。他立志守护好一家人，平安相守，不再留有遗憾。",
     "ranks": {
@@ -17034,8 +17081,8 @@
     "heat": 48800000,
     "new": false,
     "score": null,
-    "fav": 160000,
-    "like": 307000,
+    "fav": 161000,
+    "like": 309000,
     "tags": [],
     "desc": "吴北自卫却反被判重刑、含冤入狱。谁料一滴血竟意外激活了祖传十三代的玉佩——史前传承就此觉醒！医、武、巫、阵四门绝学，外加一双能透视事物、看破邪祟的“维度之眼”，一股脑全装进了他脑子里。两年后，吴北出狱，就在他一路开挂、志得意满之时，山腰上一道红衣残影悄然掠过——长剑出鞘，一片落叶应声分成两半。那个红衣女子，究竟是谁？他的传奇，才刚刚开始。",
     "ranks": {
@@ -17050,7 +17097,7 @@
     "new": false,
     "score": null,
     "fav": 98000,
-    "like": 354000,
+    "like": 355000,
     "tags": [],
     "desc": "普通青年陈凡遭遇生活低谷时，意外获得上古修仙传承，习得医术与修行法门。他凭借自身能力帮人解除病痛、解决难题，在都市中稳步提升修为，结识一众友人，逐步踏入古武与修行的广阔世界，踏上了自我成长与突破的道路。",
     "ranks": {
@@ -17064,8 +17111,8 @@
     "heat": 48770000,
     "new": false,
     "score": null,
-    "fav": 2431000,
-    "like": 6516000,
+    "fav": 2432000,
+    "like": 6520000,
     "tags": [],
     "desc": "来自后世的五人小队，在清河村带领一群普通村民打造属于自己的力量。他们凭借现代知识，整合乡勇、重建清河，让这个曾经不起眼的村庄逐渐崛起。随着名声传入秦州，正式踏入大宋舞台，一步步建立自己的根基，大宋注定将不再平凡。",
     "ranks": {
@@ -17079,8 +17126,8 @@
     "heat": 48700000,
     "new": true,
     "score": null,
-    "fav": 52000,
-    "like": 82000,
+    "fav": 53000,
+    "like": 84000,
     "tags": [],
     "desc": "冬猎队进山遇山雪，任有福为保众人连夜撤退，赵西林被收枪留粮、独守雪窝；老李头见白隼回巢知山子出事，携山狗进山，马二炮、赵二彪同行。李越山独追头豺、斗马熊后生还，救下冻僵的赵西林。回村时家人正为他办丧事，灵堂转喜宴。此后平坝村供销点纠纷、赵西林押熊皮换粮、赵家谋划富贵参军、修水渠与护猎队再猎山豺等事接连展开，山村人情、宗族规矩与生存博弈层层铺开。",
     "ranks": {
@@ -17094,8 +17141,8 @@
     "heat": 48660000,
     "new": false,
     "score": null,
-    "fav": 156000,
-    "like": 649000,
+    "fav": 158000,
+    "like": 656000,
     "tags": [],
     "desc": "少女林软软拒绝继母为其安排的婚事，不慎跌入怒江，被江上货船船长江悍意外救起。粗犷悍烈的江悍外表凶狠桀骜，内心重情护短；柔弱的林软软聪慧坚韧，在危机四伏的漂泊船上努力求生。二人从彼此戒备到互相取暖，于滚滚怒江上，演绎一段烟火与风浪交织，彼此救赎的动人爱情故事。",
     "ranks": {
@@ -17110,7 +17157,7 @@
     "new": false,
     "score": null,
     "fav": 290000,
-    "like": 1153000,
+    "like": 1155000,
     "tags": [],
     "desc": "1975年，赵春花赶集路上捡了个被狼养大的胖奶娃，全村都说老顾家疯了。谁知小福进门后，顾家好运连连——狼送野鸡野兔、供销社抽中头奖、捡到金元宝，还能指挥全村的狗抓人贩子和坏人！小丫头护哥哥、救秀莲姐姐，把全家人的心都拴住了。沈念认她作女，小福正式落户顾家，成了全家团宠。",
     "ranks": {
@@ -17124,10 +17171,10 @@
     "heat": 48560000,
     "new": false,
     "score": null,
-    "fav": 121000,
-    "like": 283000,
+    "fav": 122000,
+    "like": 285000,
     "tags": [],
-    "desc": "意外误入古传送阵，闻归舟在修真世界度过两百余年，一朝重回故土，却只过去了十年。家中变故重重，母亲重病卧床、家里背负债务，昔日同窗、邻里麻烦接连找上门。身怀修真医术与修为的他，一边守护家人，一边凭本事行医赚\u0000钱，从容应对接踵而至的风波。",
+    "desc": "意外误入古传送阵，闻归舟在修真世界度过两百余年，一朝重回故土，却只过去了十年。家中变故重重，母亲重病卧床、家里背负债务，昔日同窗、邻里麻烦接连找上门。身怀修真医术与修为的他，一边守护家人，一边凭本事行医赚钱，从容应对接踵而至的风波。",
     "ranks": {
      "ai": 62
     },
@@ -17139,8 +17186,8 @@
     "heat": 48530000,
     "new": false,
     "score": null,
-    "fav": 163000,
-    "like": 337000,
+    "fav": 165000,
+    "like": 341000,
     "tags": [],
     "desc": "陈长安是被赶出家门的弃子，却是大宁百年难遇的麒麟才子。他凭满腹才学在京城崭露头角，对联力挫燕国使臣，为大宁赢回凉州城；写《龟虽寿》唤醒老将军，又创清霜露、十二花神香露，搅动京城商战。从落魄弃子到才动京华的麒麟才子，且看他如何登武道、中金榜，从落魄弃子变成文武双绝的国之栋梁。",
     "ranks": {
@@ -17154,8 +17201,8 @@
     "heat": 48520000,
     "new": true,
     "score": null,
-    "fav": 65000,
-    "like": 116000,
+    "fav": 66000,
+    "like": 120000,
     "tags": [],
     "desc": "吴北自卫却反被判重刑、含冤入狱。谁料一滴血竟意外激活了祖传十三代的玉佩——史前传承就此觉醒！医、武、巫、阵四门绝学，外加一双能透视事物、看破邪祟的“维度之眼”，一股脑全装进了他脑子里。两年后，吴北出狱，就在他一路开挂、志得意满之时，山腰上一道红衣残影悄然掠过——长剑出鞘，一片落叶应声分成两半。那个红衣女子，究竟是谁？他的传奇，才刚刚开始。",
     "ranks": {
@@ -17170,7 +17217,7 @@
     "new": false,
     "score": null,
     "fav": 516000,
-    "like": 2411000,
+    "like": 2413000,
     "tags": [],
     "desc": "1980年，长白山脚下的李家村。前世被原生家庭压榨、窝囊而死的猎户李晨光，一睁眼重生回分家当天，同时觉醒了十立方米储物空间和“猎兽弓”金手指——猎杀野兽可积攒能量升级弓箭、强化体质，每猎十头十斤以上的野兽可换一滴能改良田地、疗伤驻颜的灵液。重生第一件事，就是硬刚偏心自私的父母哥嫂，分家时夺回属于自己的野猪和权益，带着养妹李小薇自立门户。此后他靠打猎采药一路暴富，走向幸福。",
     "ranks": {
@@ -17184,8 +17231,8 @@
     "heat": 48390000,
     "new": false,
     "score": null,
-    "fav": 247000,
-    "like": 707000,
+    "fav": 248000,
+    "like": 709000,
     "tags": [],
     "desc": "家属院里，叶青禾与江清宴从相知到定终身。两人分得小院，商量过日子，约定先不要孩子，彼此体谅。旁人挑拨，他护着她，她也替他挡回去。江家提亲，婚期定在一月后；萤火夜求婚，次日领证拍照，完婚成家。婚后回门探亲，邻里往来，院里栽树种菜，日子安稳，她遇险他总及时赶到。",
     "ranks": {
@@ -17200,7 +17247,7 @@
     "new": false,
     "score": null,
     "fav": 1528000,
-    "like": 4499000,
+    "like": 4502000,
     "tags": [],
     "desc": "秦荣之事成为导火索，林昭先斩后奏，借机向西寿保泰军司发起战事，下令清河军、镇嵬军，德顺军全面推进；马振邦负责装备保障，陈素带领医护支援前线；谢长风、岳武、冯虎臣等分路出击，接连突破西境防线。消息传入京城，皇帝并未叫停，而是给了他半个月时间。与此同时，王浩川奉调回京，西境也派使臣入南境紧急交涉。随着柔狼山城等战局不断推进，前线与朝堂相互牵动，一场改变西北格局的大战全面展开。",
     "ranks": {
@@ -17214,10 +17261,10 @@
     "heat": 48350000,
     "new": false,
     "score": null,
-    "fav": 120000,
-    "like": 332000,
+    "fav": 121000,
+    "like": 333000,
     "tags": [],
-    "desc": "李青山是杨树沟出了名的实在人，一身力气都用在正地方。天不亮就进山，靠两条腿把一家人的吃食背回来。媳妇身子单薄，他把细粮细肉都先紧着她；岳父岳母家日子紧，他绕远路送粮送柴，进门先干活，从不让老人为难。打回的野味，他挨家给乡亲分一份，谁家孩子馋了也惦记着。队里的猎犬病了他守着喂药，秋收他第一个下田，收工最后一个走。靠双手吃\u0000\u0000饭，凭良心待人，日子一年比一年有奔头。",
+    "desc": "李青山是杨树沟出了名的实在人，一身力气都用在正地方。天不亮就进山，靠两条腿把一家人的吃食背回来。媳妇身子单薄，他把细粮细肉都先紧着她；岳父岳母家日子紧，他绕远路送粮送柴，进门先干活，从不让老人为难。打回的野味，他挨家给乡亲分一份，谁家孩子馋了也惦记着。队里的猎犬病了他守着喂药，秋收他第一个下田，收工最后一个走。靠双手吃饭，凭良心待人，日子一年比一年有奔头。",
     "ranks": {
      "ai": 68
     },
@@ -17229,10 +17276,10 @@
     "heat": 48280000,
     "new": false,
     "score": null,
-    "fav": 174000,
-    "like": 450000,
+    "fav": 175000,
+    "like": 451000,
     "tags": [],
-    "desc": "赵八两得神魂传承，识百草又通医术，带乡亲养鸡翻了身。周婷替他管账，也放话：村路修通，两人才谈以后。修路要占各家的地，刘兵张口索要二十万还实名举报，工程被叫停。复工后，养鸡场又因证件不全被查封。手续补齐、工厂复工，路也快修通，他床头却盘起一条吐信的蛇，这背后又是谁在使坏？",
+    "desc": "赵八两得神魂传承，识百草又通医术，带乡亲养鸡翻了身。周婷替他管账，也放话：村路修通，两人才谈以后。修路要占各家的地，刘兵张口索要二十万还实名举报，工程被叫停。复工后，养\u0000\u0000鸡场又因证件不全被查封。手续补齐、工厂复工，路也快修通，他床头却盘起一条吐信的蛇，这背后又是谁在使坏？",
     "ranks": {
      "ai": 69
     },
@@ -17245,7 +17292,7 @@
     "new": false,
     "score": null,
     "fav": 86000,
-    "like": 400000,
+    "like": 402000,
     "tags": [],
     "desc": "萧酒意外穿进一本年代话本，成了出生时被抱错、十八年后才回到亲生父母身边的姑娘。因为看过整本故事，她对接下来的日子心里有数，也清楚家里每个人正面临什么难处。她没有纠结身份的落差，安心留在清贫的萧家，靠着提前知晓的信息和灵活的头脑，帮家人避开弯路、理清家事、谋划生计，也鼓励哥哥姐姐振作起来，各自找到正经出路。",
     "ranks": {
@@ -17259,8 +17306,8 @@
     "heat": 48220000,
     "new": false,
     "score": null,
-    "fav": 82000,
-    "like": 190000,
+    "fav": 83000,
+    "like": 191000,
     "tags": [],
     "desc": "幼年沈海目睹父母被匪首所害，危急时刻，大狗金刚拼死救他逃出。一人一狗从此踏上逃亡之路，翻山越岭，历尽艰辛。一人一狗相依为命。后历经波折，金刚帮助沈海以智谋和勇气揭穿仇人罪行，终报血仇。夕阳下，神犬大侠的传说从此流传江湖。",
     "ranks": {
@@ -17275,9 +17322,9 @@
     "new": false,
     "score": null,
     "fav": 73000,
-    "like": 248000,
+    "like": 250000,
     "tags": [],
-    "desc": "晏行野因家庭变故与商霁月签下三年婚姻协议，期满即可离开。旧识裴鹤洲回国后，家族轻视与利益算计接连而来。有人想用一套公寓结束合作，有人拿问题合同炫耀，有人劝商霁月另做选择。晏行野不卑不亢，凭专业能力识破合同陷阱，也始终用心照料商霁月。商霁月则在旧情与真心之间看\u0000清自己的选择",
+    "desc": "晏行野因家庭变故与商霁月签下三年婚姻协议，期满即可离开。旧识裴鹤洲回国后，家族轻视与利益算计接连而来。有人想用一套公寓结束合作，有人拿问题合同炫耀，有人劝商霁月另做选择。晏行野不卑不亢，凭专业能力识破合同陷阱，也始终用心照料商霁月。商霁月则在旧情与真心之间看清自己的选择",
     "ranks": {
      "ai": 72
     },
@@ -17289,8 +17336,8 @@
     "heat": 48080000,
     "new": false,
     "score": null,
-    "fav": 76000,
-    "like": 305000,
+    "fav": 78000,
+    "like": 313000,
     "tags": [],
     "desc": "七十年代的东北林区，春雪渐融，林晚与周凛迎来新的忙碌时节。凭着各自的本领与默契，他们在山林间寻得丰厚收获，也在春耕、护苗和乡邻互助中化解一个个难题。面对新知青到来与接连不断的考验，两人彼此扶持、各展所长，让平凡日子渐渐有了滋味，也让红星大队焕发出新的生机。",
     "ranks": {
@@ -17305,7 +17352,7 @@
     "new": false,
     "score": null,
     "fav": 274000,
-    "like": 789000,
+    "like": 790000,
     "tags": [],
     "desc": "督军叶乘龙遇袭，将幼子叶天托付民女许翠莲。二十年来叶天在许家受尽欺辱，隐忍苦练武功。南北精武大会上，叶天展露实力击败许俊杰，却遭许家联合图谋篡位的镇守使多方构陷，历经信物、笔迹、拔剑、滴血认亲重重磨难，数次身陷死局。危急时刻叶乘龙赶来，镇守使谋反，麾下军队倒戈，叶天出手擒下叛党。恶人得到惩处，叶天认祖归宗成为少帅，报答养母许翠莲，和青梅竹马沈梦瑶相守。",
     "ranks": {
@@ -17319,10 +17366,10 @@
     "heat": 48030000,
     "new": false,
     "score": null,
-    "fav": 350000,
-    "like": 1530000,
+    "fav": 351000,
+    "like": 1533000,
     "tags": [],
-    "desc": "大厨李伟为照顾病母辞职返乡，应表叔李勇请求，凭独家手艺把濒临倒闭的李记蒜爆鱼做成年赚六百万的名店。年末，李勇撕毁五五分红承诺，只给他一千元。李伟拒绝被亲情绑架，在父母、妹妹和女友苏婷婷支持下借款开办小伟蒜爆鱼，以新鲜食材、手艺和真诚服务赢得顾客。李勇父子屡次逼他回店，临时掌勺、挖角收购和舆论施压均失败，强哥探店还原真相。李记最终因食材处理失当砸掉企业宴席，李伟守住品质与信用，靠双手经营自己的事业",
+    "desc": "大厨李伟为照顾病母辞职返乡，应表叔李勇请求，凭独家手艺把濒临倒闭的李记蒜爆鱼做成年赚六百万的名店。年末，李勇撕毁五五分红承诺，只给他一千元。李伟拒绝被亲情绑架，在父母、妹妹和女友苏婷婷支持下借款开办小伟蒜爆鱼，以新鲜食\u0000\u0000材、手艺和真诚服务赢得顾客。李勇父子屡次逼他回店，临时掌勺、挖角收购和舆论施压均失败，强哥探店还原真相。李记最终因食材处理失当砸掉企业宴席，李伟守住品质与信用，靠双手经营自己的事业",
     "ranks": {
      "ai": 75
     },
@@ -17334,8 +17381,8 @@
     "heat": 47990000,
     "new": false,
     "score": null,
-    "fav": 716000,
-    "like": 1262000,
+    "fav": 717000,
+    "like": 1263000,
     "tags": [],
     "desc": "张雨涵终于看清发小肖凯的真面目，在失落之际，陈云东帮助她走出低落。随后，陈云东决定开一家属于自己的早餐店，在柳若云的帮助下筹备店铺。之后“包子铺”开张，生意逐渐步入正轨，柳若云、张雨涵接连到访，几人之间也产生了微妙的互动。与此同时，陈云东与李欣保持联系，协助她调查案件。事业起步、旧事渐了，陈云东的生活也迎来了新的变化。",
     "ranks": {
@@ -17350,7 +17397,7 @@
     "new": false,
     "score": null,
     "fav": 1632000,
-    "like": 5471000,
+    "like": 5474000,
     "tags": [],
     "desc": "西境大军压境，林昭率清河军驰援陇城，以清河弩、火炮和装甲车击溃强敌，却痛失妻子秦红缨。战后他整顿军务、掌管德顺军，主张以退为进保存兵力。谢长风则深入敌后，围点打援逼敌回防。与此同时，王浩川在京城献策获帝王赏识，又借瑶台双珍结交皇族。边关与朝堂双线并进，五人小队能否撬动更大的天下棋局？",
     "ranks": {
@@ -17364,8 +17411,8 @@
     "heat": 47960000,
     "new": false,
     "score": null,
-    "fav": 1201000,
-    "like": 3247000,
+    "fav": 1202000,
+    "like": 3251000,
     "tags": [],
     "desc": "土木高材生叶开不幸失业，只能靠观众寥寥无几的直播间谋生，却意外绑定“直播见证神话系统”，通过直播带领观众见证各种各样的传说、怪谈和神话，就能获得见证值，获得各种神秘道具和特殊能力。于是叶开的直播画风突变，开启了有趣搞笑又充满神秘气息的鳌太线走蛟化龙之旅。从此一发不可收拾，之后哀牢山上直播钓上古大鱼，营口坠龙、神秘幽灵船、古坟旱魃、龙王娶亲等神话，将被叶开一一直播见证。",
     "ranks": {
@@ -17380,7 +17427,7 @@
     "new": false,
     "score": null,
     "fav": 92000,
-    "like": 292000,
+    "like": 295000,
     "tags": [],
     "desc": "八十年代，姜茉独自抚养儿子熠宝，阔别五年的容时安意外成为她的新任厂长。当年姜茉在容家做工，二人互生好感，却遭人构陷，她为保全容时安的前途主动担责，被迫分开。如今姜茉凭自身能力站稳脚跟，只想和他划清界限。容时安却不断靠近，追查当年真相、悉心照料母子二人，尚不知熠宝就是他的亲生骨肉。过往误会逐一厘清，姜茉面对他的真心，纠结不已，不知该不该说出保守五年的秘密。",
     "ranks": {
@@ -17395,7 +17442,7 @@
     "new": false,
     "score": null,
     "fav": 74000,
-    "like": 325000,
+    "like": 327000,
     "tags": [],
     "desc": "昔日冠世商皇、九尊医主林砚隐于市井做清洁工，因救活霍家大小姐霍芷若卷入豪门恩怨。他遭未婚妻苏晴背叛、发小陈豪羞辱，婚礼之上亮明身份碾压负心男女，却引出更大阴谋——陈豪之父陈远竟是弑师灭门的真凶。最终林砚与霍芷若联手识破诡计，诛杀陈远，血仇得报，二人终成眷属。",
     "ranks": {
@@ -17409,8 +17456,8 @@
     "heat": 47950000,
     "new": false,
     "score": null,
-    "fav": 792000,
-    "like": 3331000,
+    "fav": 793000,
+    "like": 3334000,
     "tags": [],
     "desc": "十八岁的夏小溪父母早逝，寄养大伯家，连补读机会都没能保住。为求学她独自离乡，意外发现自己是被抱错的孩子，回到亲生父亲李宏斌身边，改名李文溪。面对姐姐李文婷的排斥和母亲秦兰的疏远，她一心向学，结识好友张书岚。凭勤奋与韧劲，她在学习竞赛中崭露头角，与张书岚古筝配剑舞惊艳全场，终以实力赢得尊重，开启崭新人生。",
     "ranks": {
@@ -17424,8 +17471,8 @@
     "heat": 47920000,
     "new": false,
     "score": null,
-    "fav": 826000,
-    "like": 2583000,
+    "fav": 827000,
+    "like": 2586000,
     "tags": [],
     "desc": "暴雨突袭江城，救护车在高架上翻覆，心脏移植手术急需的供体被困途中。外卖骑手陆鸣接过转运箱，骑着电动车穿越断桥、积水与洪流，和全城的交警、骑手、消防员及普通市民接力奔赴医院。一次送心脏的冒险，逐渐变成\u0000\u0000整座城市的救援行动。",
     "ranks": {
@@ -17439,8 +17486,8 @@
     "heat": 47910000,
     "new": false,
     "score": null,
-    "fav": 1887000,
-    "like": 4951000,
+    "fav": 1888000,
+    "like": 4953000,
     "tags": [],
     "desc": "北境局势骤变，林昭带领五人小队追查前线败讯，化解盘牙山风波，并在陇城整合厢军。与此同时，朝局因北伐失利暗流涌动，五人的影响也逐渐扩大。外敌再度压境，林昭主动出击，率队深入草原，夺取大批牛羊战马，缓解前线危局。",
     "ranks": {
@@ -17454,8 +17501,8 @@
     "heat": 47890000,
     "new": false,
     "score": null,
-    "fav": 87000,
-    "like": 197000,
+    "fav": 88000,
+    "like": 199000,
     "tags": [],
     "desc": "自诩柔弱文臣的李昊再启爆笑征程！他巧用破妄之眼平定许平城风波，阵前遇同款肌肉谋士夸仲，以拳论道竟结为兄弟，更联手神力小太子彻底安稳祁地。随后他震慑半兽人老祖，勇赴道宫直线凿穿伏羲阵，回京又被一群天生神力的萌娃整得哭笑不得。面对景国挑衅，李昊豪横出使，途中斗水怪、抢龟壳，一路以力为谋，笑料不断！",
     "ranks": {
@@ -17470,7 +17517,7 @@
     "new": false,
     "score": null,
     "fav": 147000,
-    "like": 433000,
+    "like": 434000,
     "tags": [],
     "desc": "1998年，赣南山村的女孩林小满送别外婆后，带着一只银镯和一张旧合影，独自南下广州，去找从未见过的爸爸。西关大屋的门开了，等来的却是误解和一份让她百口莫辩的鉴定报告。最难的时候，茶楼里一位忘了过去的点心师傅收留了她，哼起那首《月光光》，竟和妈妈唱的一模一样。十年前那封分手信是谁写的？九一年的冬夜发生过什\u0000\u0000么？珠江边，失散多年的一家人一步步走向重逢，学着原谅，也学着珍惜。",
     "ranks": {
@@ -17485,7 +17532,7 @@
     "new": false,
     "score": null,
     "fav": 1369000,
-    "like": 4352000,
+    "like": 4355000,
     "tags": [],
     "desc": "王浩川赴钱塘州履新，凭借才智整顿州衙、清查地方积弊，并在复杂局势中逐步站稳脚跟；林昭赴熙州提拔昔日旧友，返回秦州后继续整顿军政、谋划边地发展。陈素来到秦州建立医院、推广新医术，岳武等人也在各自岗位上成长。与此同时，北方局势不断变化，秦州旧势力暗流涌动，地方豪强之间的矛盾逐渐浮出水面。五人小队一边稳固根基，一边拓展影响，为接下来的更大风波提前布局，新的格局也由此展开。",
     "ranks": {
@@ -17499,8 +17546,8 @@
     "heat": 47870000,
     "new": false,
     "score": null,
-    "fav": 1685000,
-    "like": 4898000,
+    "fav": 1686000,
+    "like": 4900000,
     "tags": [],
     "desc": "清河势力渐稳，林昭带领五人小队继续扎根，王浩川通过解试，踏上赴京之路；林昭整顿地方事务、发展清河，逐步获得朝廷认可。西北局势再起波澜，五人小队凭借现代科技和智慧化解危机，五人小队由边地一步步走向更大的舞台。",
     "ranks": {
@@ -17514,10 +17561,10 @@
     "heat": 47860000,
     "new": false,
     "score": null,
-    "fav": 182000,
-    "like": 301000,
+    "fav": 183000,
+    "like": 302000,
     "tags": [],
-    "desc": "为查明长姐宋南音猝然离世的隐情，宋南枝重返京城。她凭着缜密的心思与扎实的才识，在错综复杂的世家纷争与朝堂暗流中抽丝剥茧，逐步逼近真相\u0000\u0000。执掌朝务的傅凛修身负奇毒仍心系社稷，二人因查案产生交集，从最初的彼此戒备到逐渐信任，最终携手查清原委、伸张公道，一同挫败了祸乱朝纲的暗势力，守护了北雁国的家国安宁。",
+    "desc": "为查明长姐宋南音猝然离世的隐情，宋南枝重返京城。她凭着缜密的心思与扎实的才识，在错综复杂的世家纷争与朝堂暗流中抽丝剥茧，逐步逼近真相。\u0000\u0000执掌朝务的傅凛修身负奇毒仍心系社稷，二人因查案产生交集，从最初的彼此戒备到逐渐信任，最终携手查清原委、伸张公道，一同挫败了祸乱朝纲的暗势力，守护了北雁国的家国安宁。",
     "ranks": {
      "ai": 88
     },
@@ -17529,8 +17576,8 @@
     "heat": 47860000,
     "new": false,
     "score": null,
-    "fav": 97000,
-    "like": 153000,
+    "fav": 98000,
+    "like": 155000,
     "tags": [],
     "desc": "一场盛会之上，陈默出手化解风波，引来多方势力接连对峙。众人被阵法困住，他冲破阻碍，将一众天资出众的少年收为弟子。应弟子董玉京所托，陈默调查董家代代相传的谜团，理清背后种种隐情。循着诗句指引抵达的地方，竟是先祖留下的机关。青铜门缓缓闭合，神秘身影现身，陈默立刻将董玉京护在身后，直面眼前的考验。",
     "ranks": {
@@ -17545,7 +17592,7 @@
     "new": false,
     "score": null,
     "fav": 64000,
-    "like": 240000,
+    "like": 242000,
     "tags": [],
     "desc": "网约车司机韩冬得了一笔巨款，仍穿着旧羽绒服回老家过年，被父亲和乡邻误会成混不下去。老同学刘凯用两份合同吞了他的烧烤店，让他背上债，还邀他开婚车。韩冬悄悄替村医白露母亲付了手术费，又在婚礼和年三十的席上，把旧事一桩桩说清，赢回父亲抬起的头。",
     "ranks": {
@@ -17559,10 +17606,10 @@
     "heat": 47840000,
     "new": false,
     "score": null,
-    "fav": 286000,
-    "like": 593000,
+    "fav": 289000,
+    "like": 602000,
     "tags": [],
-    "desc": "沈铮头一回进书坊，读不出先生摊开的《论语》，却能把赈粮的事讲得明明白白。齐衡收下这个学生，从一本《三字经》教起。离京那天，先生往他手里塞了一袋铜钱，叮嘱他到了江南收一收脾气。可到了金陵，偏有人约他比诗。揽月楼上，满座等着听风雅词句，沈铮想起的却是自己一路上见过的人。这个当初连字都认不全的少年，会写下怎样一首诗？",
+    "desc": "沈铮头一回进书坊，读不出先生摊开的《论语》，却能把赈粮的事讲得明明白白。齐衡收下这个学生，从一本《三字经》教起。离京那天，先生往他手里塞了一袋铜钱，叮嘱他到了江南收一收脾气。可到了金陵，偏有人约他比诗。揽\u0000月楼上，满座等着听风雅词句，沈铮想起的却是自己一路上见过的人。这个当初连字都认不全的少年，会写下怎样一首诗？",
     "ranks": {
      "ai": 91
     },
@@ -17574,8 +17621,8 @@
     "heat": 47820000,
     "new": false,
     "score": null,
-    "fav": 1457000,
-    "like": 4799000,
+    "fav": 1458000,
+    "like": 4802000,
     "tags": [],
     "desc": "边境局势持续紧张，林昭整合各路力量，稳住德顺军防线，并推动各方协同，逐步扭转局面。谢长风、岳武等人完成新的任务，众人也在战后重新整顿、休养生息。回到陇城后，林昭继续加强训练、完善装备，清河势力稳步发展。与此同时，王浩川在京城遭遇新的风波，凭借胆识与谋略展开调查。随着边地与京城两线并进，五人小队迎来新的挑战与机遇。",
     "ranks": {
@@ -17589,8 +17636,8 @@
     "heat": 47810000,
     "new": true,
     "score": null,
-    "fav": 37000,
-    "like": 79000,
+    "fav": 39000,
+    "like": 85000,
     "tags": [],
     "desc": "大学302宿舍查寝夜，防备习惯反常的舍友姜宁离奇消失，平日锁死的门锁尽数敞开。林晚乔察觉到诸多疑点，不顾室友不解连夜离校躲避。很快宿舍发生意外，另外两名舍友失踪。警方展开调查，依靠姜宁悄悄留下的线索，挖出一桩陈年旧案。姜宁为查清姐姐下落考入本校，默默守护室友。罪犯得到法律制裁，学校补齐安全漏洞，姜宁投身校园安全工作，呼吁重视学生的求助信号。",
     "ranks": {
@@ -17605,7 +17652,7 @@
     "new": false,
     "score": null,
     "fav": 1343000,
-    "like": 4479000,
+    "like": 4482000,
     "tags": [],
     "desc": "新岁之后，王浩川在京城遭遇生意风波，凭借头脑与人脉查清背后关系；林昭、谢长风随后进京，与王浩川重聚。林昭\u0000\u0000奉诏入宫，获得重用，并迎来新的任命。南境和东境两国围绕城池的交割也逐步推进。离京后，林昭返回陇城安排军政事务，准备赴秦州上任；王浩川则外放钱塘州，途中结识武二郎，到任后开始整顿地方事务。五人小队由边地进一步走向更广阔的舞台。",
     "ranks": {
@@ -17619,8 +17666,8 @@
     "heat": 47780000,
     "new": false,
     "score": null,
-    "fav": 613000,
-    "like": 2486000,
+    "fav": 615000,
+    "like": 2491000,
     "tags": [],
     "desc": "八十年代初，陈芸带着年幼的女儿，在娘家的冷眼与婆家的琐碎里默默撑着自己的小日子。丈夫赵乾志收敛往日脾气，从一间小铺做起，一步步办起制衣厂、开起火锅店。陈芸跟着学看货、管账、谈订单，从灶台走进车间，也学会了对亲戚的无度索取说不。夫妻彼此扶持，守住了自己的小家，也把紧巴的苦日子过成了踏实安稳的好日子。",
     "ranks": {
@@ -17634,8 +17681,8 @@
     "heat": 47760000,
     "new": false,
     "score": null,
-    "fav": 1252000,
-    "like": 5494000,
+    "fav": 1253000,
+    "like": 5497000,
     "tags": [],
     "desc": "太子妃遭暗算命悬一线，苏昊提双锤杀穿长安，逼得魏王逃入皇宫、世家割地赔款。可风波未平，长孙皇后突然病危，李世民竟抓住苏昊的手求他救命。一个养马出身、只会造细盐纸张的“憨子”，真能救大唐皇后吗？而一个“憨子”，又会把大唐推向怎样的未来？",
     "ranks": {
@@ -17649,8 +17696,8 @@
     "heat": 47750000,
     "new": false,
     "score": null,
-    "fav": 36000,
-    "like": 101000,
+    "fav": 37000,
+    "like": 102000,
     "tags": [],
     "desc": "方尘携叶青瓷、小鹤等人，为破仙王桎梏踏上万死“偷天之路”。他炼出长生道果与同伴共享，后入天外天本源空间，结识冥狱、黑凤仙王。因方尘以大帝之身拥有仙王杀力，不受天道压制，受邀共赴终焉之地“盗取天地本源”。历经万法熔炉、诛魔夺宝，方尘最终逆天弑道，独断万古。",
     "ranks": {
@@ -17664,8 +17711,8 @@
     "heat": 47750000,
     "new": false,
     "score": null,
-    "fav": 1507000,
-    "like": 4467000,
+    "fav": 1508000,
+    "like": 4469000,
     "tags": [],
     "desc": "林昭五人小队，继续经营陇城与清河，完善军务、医馆和工坊。王浩川赴京应试，高中进士，获授官职，正式踏入仕途，并为清河招揽人才。随着边地形势变化，众人再次面临考验，五人各展所长，凭借现代科技和智慧，整顿内部，抵御外敌。",
     "ranks": {
@@ -17680,7 +17727,7 @@
     "new": false,
     "score": null,
     "fav": 62000,
-    "like": 151000,
+    "like": 152000,
     "tags": [],
     "desc": "公司周年庆，老板林晚带四名女员工穿越无人区，为出片执意走野路，高薪聘请急需凑母亲五十万手术费的向导沈屹。出发前众人承诺服从安排，进入无人区后却任性妄为，落入盗猎团伙圈套，被诱入腹地，面临被拐卖的危险。见到荒野白骨和窝点，众人才醒悟，可已身陷绝境。沈屹本只想拿钱办事，还屡遭误解，却守住底线，依靠荒漠经验与胆识和歹徒周旋，闯过流沙、沙尘暴、追杀等险境，最终带领众人等到警方救援，成功脱险。",
     "ranks": {
@@ -17695,7 +17742,7 @@
     "new": false,
     "score": null,
     "fav": 389000,
-    "like": 1196000,
+    "like": 1197000,
     "tags": [],
     "desc": "三岁的小海宝长出双腿，离开大海寻找妈妈。她能听懂海中动物说话，还能用眼泪救活鱼虾。初上岸时，海宝预警巨浪，救下渔民张老四等人。无处可去的她被张老四带回家，成为张家的一员。张家起初生活困苦，却因海宝的善良渐渐改变；海宝也有了疼她的“爸爸”、爷爷奶奶和几位“大妈妈”。财主金万财趁灾荒以粮食和渔船诱骗村民签约，暗中用腐朽旧船牟利。",
     "ranks": {
@@ -17709,10 +17756,10 @@
     "heat": 50180000,
     "new": false,
     "score": null,
-    "fav": 203000,
-    "like": 279000,
+    "fav": 204000,
+    "like": 280000,
     "tags": [],
-    "desc": "纯真仙王踏入灵妖城，以温\u0000\u0000柔蛊惑令守城老兵弃甲、屠夫癫狂、全城陷入混乱。剑仙宫中，宁清心与顾苍生惊闻初始仙王现世，其力量竟能让万物归零，连仙术也无法抗衡。与此同时，孽孽传来消息，顾苍生爷爷被困北狱。顾苍生毅然启程，却把护身飞剑留给怀孕的宁清心。冥府圣女陆蒹葭又悄然上门，求宁清心相助一场牵动仙、妖、冥三界的风暴，正悄然逼近！",
+    "desc": "纯真仙王踏入灵妖城，以温柔蛊惑令守城老兵弃甲、屠夫癫狂、全城陷入混乱。剑仙宫中，宁清心与顾苍生惊闻初始仙王现世，其力量竟能让万物归零，连仙术也无法抗衡。与此同时，孽孽传来消息，顾苍生爷爷被困北狱。顾苍生毅然启程，却把护身飞剑留给怀孕的宁清心。冥府圣女陆蒹葭又悄然上门，求宁清心相助一场牵动仙、妖、冥三界的风暴，正悄然逼近！",
     "ranks": {
      "comic": 56
     },
@@ -17724,8 +17771,8 @@
     "heat": 49950000,
     "new": true,
     "score": null,
-    "fav": 102000,
-    "like": 216000,
+    "fav": 103000,
+    "like": 224000,
     "tags": [],
     "desc": "男主绑定了离谱的寄生系统。从灭世巨兽身上的一颗青春痘开始，靠寄生各种生物、搞崩宿主、完成“不可能行为”来复刻技能、赚取技能点。一路笑料不断，本与采薇相识相伴后，能够过上开心幸福的日子，可是异世界并没有想象中那么和平美好，男主不想让重要的人再次遇到危险，便开始建立自己的势力。",
     "ranks": {
@@ -17739,10 +17786,10 @@
     "heat": 49860000,
     "new": false,
     "score": null,
-    "fav": 854000,
-    "like": 2878000,
+    "fav": 857000,
+    "like": 2887000,
     "tags": [],
-    "desc": "踏入猛诡市，诡异世界的考验正式开启！苏辰现身诡市拍卖会，凭胆识与谋略在多方交锋中步步筹谋。他化解危机，结识诡王红阎，理顺各方势力，在险地站稳脚跟。现世异变降临，无数入局者困于秘境，依循规则艰难求生。苏辰另寻出路，以智谋破局，一边积攒力量，一边寻找失踪的妹妹。异象四起、险境不断，他迎难而上，逐步揭开诡市背后深藏的秘密。",
+    "desc": "踏入猛诡市，诡异世界的考验正式开启！苏辰现身诡市拍卖会，凭胆识与谋略在多方交锋中步步筹谋。他化解危机，结识诡王红阎，理顺各方势力，在险地站稳脚跟。现世异变降临，无数入局者困于秘境，依循规则艰难求生。苏辰另寻出路，\u0000以智谋破局，一边积攒力量，一边寻找失踪的妹妹。异象四起、险境不断，他迎难而上，逐步揭开诡市背后深藏的秘密。",
     "ranks": {
      "comic": 58
     },
@@ -17754,8 +17801,8 @@
     "heat": 49740000,
     "new": false,
     "score": null,
-    "fav": 146000,
-    "like": 216000,
+    "fav": 149000,
+    "like": 221000,
     "tags": [],
     "desc": "兽医顾言刚报到，就被拉去救一头不吃不喝的白虎。专家说是应激，他却听见白虎吐槽饿了三天，抢不过隔壁。一句它是饿的，全场安静。此后熊猫、海豚、狼群接连找上门，动物句句噎人，病根却藏在投喂、水管和噪音里。听懂不算本事，替它们把事办成才算。改编自番茄小说让你当兽医，没让你跟动物吵架作者渐行渐远的刀剑盟",
     "ranks": {
@@ -17769,8 +17816,8 @@
     "heat": 49700000,
     "new": true,
     "score": null,
-    "fav": 90000,
-    "like": 160000,
+    "fav": 91000,
+    "like": 163000,
     "tags": [],
     "desc": "废土末世，辐射笼罩，洁净蔬果弥足珍贵。苏琳不再只是挣扎求生的拾荒者，手握特殊力量，与植物精灵相伴。她开辟万亩种植领地，救出周阿姨，传授种植技艺，一同营建安稳家园。旧敌持续侵扰，基地内部风波暗涌，变异兽潮不时来袭，各方势力觊觎她独有的土地培育能力。土豆精灵攻守兼备，草莓精灵擅长净化，更多植物精灵陆续觉醒。当很多人还在争夺资源、互相攻伐，苏琳一心开荒拓土，改良受污染的土地，培育珍稀作物。",
     "ranks": {
@@ -17784,8 +17831,8 @@
     "heat": 49620000,
     "new": false,
     "score": null,
-    "fav": 7536000,
-    "like": 13867000,
+    "fav": 7543000,
+    "like": 13881000,
     "tags": [],
     "desc": "陈极流落玄天大陆，因目不识丁，以三枚包子换来《浩然正气诀》，看图逆修功法，正道浩然气转为魔气，遭到浩然宗追杀。逃亡时巧遇隐世的浩然老祖，得令牌与化龙功法。他持令牌入宗门被尊为圣子，图解自创掌法战胜首席剑修林琅天，揭穿洛青阴谋。二人携手参与苍山大比，与众天骄交锋，秘境合力迎战强敌，夺得通天建木树心，最终五人一同踏入青铜石门，奔赴上苍之上寻求机缘。",
     "ranks": {
@@ -17799,10 +17846,10 @@
     "heat": 49520000,
     "new": false,
     "score": null,
-    "fav": 278000,
-    "like": 782000,
+    "fav": 280000,
+    "like": 790000,
     "tags": [],
-    "desc": "25岁的姜小溪因工作变故陷入人生低谷，却意外获得一份特殊的工作，从此开启全新的生活。面对昔日同事的冷眼与外界的质疑，她始终保持善良与清醒，勇敢维护自身权益，真\u0000诚守护朋友与家人。在一次次挑战中，她逐渐找回自信，学会善待自己，也让身边的人感受到温暖与力量。",
+    "desc": "25岁的姜小溪因工作变故陷入人生低谷，却意外获得一份特殊的工作，从此开启全新的生活。面对昔日同事的冷眼与外界的质疑，她始终保持善良与清醒，勇敢维护自身权益，真诚守护朋友与家人。在一次次挑战中，她逐渐找回自信，学会\u0000\u0000善待自己，也让身边的人感受到温暖与力量。",
     "ranks": {
      "comic": 62
     },
@@ -17814,8 +17861,8 @@
     "heat": 49510000,
     "new": false,
     "score": null,
-    "fav": 520000,
-    "like": 1482000,
+    "fav": 521000,
+    "like": 1486000,
     "tags": [],
     "desc": "大旱一冬，老黄牛村水井见底，顾家小院倒天天冒热气。五岁丫蛋嘴甜腿快，领着哥哥满村跑；奶奶王春花嘴皮子利索，全村没人说得过她。小姑久病，哥哥跟着老中医进山采药把人救了回来。大人上工，孩子认字喂鸡，大队长上山寻水，丫蛋牵着大黑一路跟去，撞上一头熊。海岛当兵的父亲伤没好又出任务。缺水少粮的冬天，一家人照样把日子过得有滋有味",
     "ranks": {
@@ -17829,8 +17876,8 @@
     "heat": 49490000,
     "new": false,
     "score": null,
-    "fav": 240000,
-    "like": 546000,
+    "fav": 248000,
+    "like": 568000,
     "tags": [],
     "desc": "诡异降临，全球开启避难所抽取，所有人都盼着坚固安全的居所。陈旭运气不佳，只抽到一间简陋保安亭，旁人纷纷嘲笑，身边人也选择离开，认定他很难撑过第一晚。可没人知道，这间不起眼的保安亭暗藏升级能力。他小心摸索规则，收集资源，稳步加固亭子，冷静应对周遭的异常。别人还在慌乱躲避危机，陈旭依靠细心与谋略，不断完善避难所，在这片诡秘的世界安稳立足，慢慢让这座小小的保安亭，变成人人羡慕的安全港湾。",
     "ranks": {
@@ -17844,10 +17891,10 @@
     "heat": 49360000,
     "new": false,
     "score": null,
-    "fav": 514000,
-    "like": 1685000,
+    "fav": 516000,
+    "like": 1695000,
     "tags": [],
-    "desc": "农家村民二狗子靠一只随身神葫芦开启修仙，他潜入万妖国卧底，身份暴露后遭金丹期强者追杀，凭葫芦符箓挪移百里才脱离险境。此后他用葫芦催熟灵药、囤粮治郡，把三阳郡经营得丰衣足食，又从敌人老巢夺下珍稀灵草实力再进一步。随着人妖战事不断，他埋头钻研元婴阵法，面对妖族他能否保护三阳郡一方百姓平安？",
+    "desc": "农家村民二狗子靠一只随\u0000\u0000身神葫芦开启修仙，他潜入万妖国卧底，身份暴露后遭金丹期强者追杀，凭葫芦符箓挪移百里才脱离险境。此后他用葫芦催熟灵药、囤粮治郡，把三阳郡经营得丰衣足食，又从敌人老巢夺下珍稀灵草实力再进一步。随着人妖战事不断，他埋头钻研元婴阵法，面对妖族他能否保护三阳郡一方百姓平安？",
     "ranks": {
      "comic": 65
     },
@@ -17859,8 +17906,8 @@
     "heat": 49170000,
     "new": false,
     "score": null,
-    "fav": 192000,
-    "like": 401000,
+    "fav": 193000,
+    "like": 404000,
     "tags": [],
     "desc": "玩家林御进入狱山界副本，接下护送任务，随镖队途经危机四伏的双锯山。此地处处藏着难解的诡异现象，失踪事件接连发生。他结识各路伙伴，一同搜集线索，探寻怪事背后的根源。众人彼此照应，冷静应对接踵而至的险境，努力寻找稳妥完成副本任务的出路。",
     "ranks": {
@@ -17875,7 +17922,7 @@
     "new": false,
     "score": null,
     "fav": 247000,
-    "like": 498000,
+    "like": 500000,
     "tags": [],
     "desc": "沈菀一家三口登上远洋救援船，开启海上物资搜寻之旅。她凭借空间能力与庄彦默契配合，一路收获颇丰。途中同行者各怀心思，有人觊觎珍贵物资，沈菀沉着应对，与庄彦携手化解接连出现的难题。随着搜寻深入，海上风浪、荒岛变故与未知考验相继出现，沈菀在波折中不断成长，也逐渐探寻到此行背后的线索。本剧改编自《空间囤货，末世求生》，作者允允桠。",
     "ranks": {
@@ -17889,8 +17936,8 @@
     "heat": 49120000,
     "new": false,
     "score": null,
-    "fav": 376000,
-    "like": 865000,
+    "fav": 377000,
+    "like": 867000,
     "tags": [],
     "desc": "林楚楚做了顾家三年透明太太，被丈夫顾承泽冷落多年。离婚那天，她没哭没闹，签完协议回了东北老家。一场真人秀开播，顾承泽追到村口，瞧见她两锤砸野猪、提刀宰肥猪，当场吓昏。从嫌弃到悔悟，他一路寻到漠河极光下，才懂弄丢的人最珍贵。",
     "ranks": {
@@ -17904,8 +17951,8 @@
     "heat": 49070000,
     "new": true,
     "score": null,
-    "fav": 59000,
-    "like": 159000,
+    "fav": 60000,
+    "like": 162000,
     "tags": [],
     "desc": "林郁带着两位天使重返蓝星，却意外发现坐拥数亿信徒的创世教会，他们供奉的竟是一只魂魔。发现这个秘密之后，林郁在踏入万界战场后，又被两大神王盯上了他的起源权杖。但这一切都在他的把握之中，等到魔尊傀儡打上门来，林郁却悄悄叮嘱安吉莉雅，这一仗，千万别赢得太轻松。",
     "ranks": {
@@ -17920,7 +17967,7 @@
     "new": false,
     "score": null,
     "fav": 97000,
-    "like": 117000,
+    "like": 118000,
     "tags": [],
     "desc": "多多是个心性纯真、活泼友善的小姑娘。她喜爱和同伴相伴嬉戏，懂得分享，看见别人遇到难处，愿意热心帮忙。她对周遭事物抱有好奇，心思简单，待人真诚。在亲人的陪伴与引导下，她在日常相处中慢慢学会体谅、关心他人，以一份质朴的善意，给身边人带来温暖。",
     "ranks": {
@@ -17934,8 +17981,8 @@
     "heat": 49030000,
     "new": false,
     "score": null,
-    "fav": 1781000,
-    "like": 7300000,
+    "fav": 1782000,
+    "like": 7314000,
     "tags": [],
     "desc": "陈极一行人深入西天佛境，周旋金蝉获授《浮屠镇世经》，融半佛半魔根基铸成浮屠镇世塔，与渡厄世尊达成和解。青主传命赴青晏天宗接回传人楚砚天，他识破老祖掠夺天道体阴谋，在张道陵护持下脱身。友人渡劫时他借雷灵精华凝聚第五道雷霆元婴，险入杀道幸被封印稳住道心。为救曜天族长深入火麟古地取药，取走赤仙九叶莲引争端。浩然之巅激战天骄无渡，生死关头自创逆乱八式死拼。东陵百族苏醒，大陆新危机降临，陈极在磨砺中持续成长",
     "ranks": {
@@ -17950,7 +17997,7 @@
     "new": true,
     "score": null,
     "fav": 71000,
-    "like": 155000,
+    "like": 160000,
     "tags": [],
     "desc": "紫霄真人霸气出关护下宗门！加上天子府强势出手！逼退仙尊宫，紫云山危机暂解。李寒舟秘修“九神归一”、重铸仙器，被众长老甩锅后，以烟花、火锅冰啤、搓澡麻将把师尊晋仙大典办成修真狂欢。二师兄乌夜侯借法宝闯绝地，与被困十万年的青烟仙者“意外”结缘生女乌青萝，三年破石助其脱困。最终青烟归位雪帝宫圣祖。李寒舟也正式转正紫金巡察使！继续寻找救活弟子的方法！",
     "ranks": {
@@ -17964,10 +18011,10 @@
     "heat": 48800000,
     "new": false,
     "score": null,
-    "fav": 2281000,
-    "like": 8609000,
+    "fav": 2286000,
+    "like": 8632000,
     "tags": [],
-    "desc": "边塞穷县令赵祁带着无限白粥榨菜强拉难民修城墙，不料全城高呼青天，第七天跪求卖命。三个月后，他靠最强物资系统造出水泥雄城、八牛弩、火药炮，收猛将、灭土匪、平匈奴，一路封王拜相。正当他欲挥师北伐、西征大宛时，京城暗流涌动，昏君设局、奸相构陷，还有一个神秘人物与\u0000\u0000他称兄道弟。更诡异的是，那桶从西域挖出的黑油，竟让他后背发凉",
+    "desc": "边塞穷县令赵祁带着无限白粥榨菜强拉难民修城墙，不料全城高呼青天，第七天跪求卖命。三个月后，他靠最强物资系统造出水泥雄城、八牛弩、火药炮，收猛将、灭土匪、平匈奴，一路封王拜相。正当他欲挥师北伐、西征大宛时，京城暗流涌动，昏君设局、奸相构陷，还有一个神秘人物与他称兄道弟。更诡异的是，那桶从西域挖出的黑油，竟让他后背发凉",
     "ranks": {
      "comic": 73
     },
@@ -17980,7 +18027,7 @@
     "new": false,
     "score": null,
     "fav": 95000,
-    "like": 336000,
+    "like": 338000,
     "tags": [],
     "desc": "林十六和哥哥们在星海镇开始了新的生活。新家里，兄妹几人一起布置院子、照顾药植，忙碌中也有不少温馨趣事。开学后，林十六努力学习药剂知识，尝试将所学运用到实践中，并与同学交流、共同成长。为了寻找药植材料、积累经验，林十六多次前往星光森林，在探索中认识不同的植物与动物，也逐渐学会观察环境、应对困难。一次森林历练中，林十六与余子欣遭遇险情，两人相互配合，共同寻找离开的办法。",
     "ranks": {
@@ -17994,8 +18041,8 @@
     "heat": 48710000,
     "new": false,
     "score": null,
-    "fav": 3930000,
-    "like": 10296000,
+    "fav": 3932000,
+    "like": 10303000,
     "tags": [],
     "desc": "天道倾颓，残道留世，是为天道余途。少年余羡生于凡村，机缘踏上仙路，拜入白云宗。闯试炼，访诸宗，探上古遗迹，层层揭开天道崩毁的尘封秘辛。仙途劫难重重，诱惑丛生，他不逐虚妄长生，凭一己凡躯，于残存天道轨迹间求索，守道心，踏一条无人敢行的苍茫长路。",
     "ranks": {
@@ -18009,8 +18056,8 @@
     "heat": 48700000,
     "new": false,
     "score": null,
-    "fav": 1393000,
-    "like": 4020000,
+    "fav": 1394000,
+    "like": 4025000,
     "tags": [],
     "desc": "太阳早已被封死，天上为什么还有月亮？夜林吞噬恶魔、反杀亚人，拼死找到逃出考试的生路，却发现自己险些开启一场灭世浩劫！当他带队逃离虚假的世界，迎接他们的竟是冰封大地与挤满天空的亿万群星。更恐怖的是，这里的怪物，你越强，它就越强！人类究竟在躲什么？所谓超脱，到底要他们逃离什么？",
     "ranks": {
@@ -18024,10 +18071,10 @@
     "heat": 48660000,
     "new": false,
     "score": null,
-    "fav": 175000,
-    "like": 250000,
+    "fav": 179000,
+    "like": 257000,
     "tags": [],
-    "desc": "湘西民俗小伙张维，靠特色委托打工谋生。进山一趟花式操作意外出圈，被749局重点锁定！搞笑磨合之后和特勤队组队闯关，一路过关考核成功入局。一边接私单搞副业，一边跟着处理各类特殊事件，刺激又欢乐的新生活正式上线！",
+    "desc": "湘西民俗小伙张维，靠特色委托打工谋生。进山\u0000一趟花式操作意外出圈，被749局重点锁定！搞笑磨合之后和特勤队组队闯关，一路过关考核成功入局。一边接私单搞副业，一边跟着处理各类特殊事件，刺激又欢乐的新生活正式上线！",
     "ranks": {
      "comic": 77
     },
@@ -18039,8 +18086,8 @@
     "heat": 48630000,
     "new": false,
     "score": null,
-    "fav": 329000,
-    "like": 990000,
+    "fav": 332000,
+    "like": 998000,
     "tags": [],
     "desc": "渡灵河，入黄州，许轻舟携三娃落脚落仙剑院，以忘忧先生之名继续渡女子之忧。钓灵鱼、破雷劫、游历四州，行善积德，声名再起。从落仙剑院到幻梦山，从仙音阁到极道宗，一路解忧消愁，传奇再启，终成黄州人人敬仰的忘忧先生。",
     "ranks": {
@@ -18054,10 +18101,10 @@
     "heat": 48620000,
     "new": false,
     "score": null,
-    "fav": 192000,
-    "like": 393000,
+    "fav": 193000,
+    "like": 395000,
     "tags": [],
-    "desc": "瘸腿少年夏林身负五系废灵根，偶得天降神秘黑珠，不仅重塑体魄、隐匿气息，更可炼化丹毒、吞噬灵力。妹妹夏简兮测出上品双灵根，全女修宗门天缈宫破例连带夏林收入门下。沦为丹灶\u0000\u0000房唯一男杂役的他，饱受白眼与大师姐步步杀机，却暗中吞废丹、饮地火，一路扮猪吃虎修为狂飙。五大仙门争仙大比上，天骄压境、妹妹遇险，人人皆叹天缈宫败局已定，却见这名不起眼的杂役一步登台，横扫群雄，震动修仙界！",
+    "desc": "瘸腿少年夏林身负五系废灵根，偶得天降神秘黑珠，不仅重塑体魄、隐匿气息，更可炼化丹毒、吞噬灵力。妹妹夏简兮测出上品双灵根，全女修宗门天缈宫破例连带夏林收入门下。沦为丹灶房唯一男杂役的他，饱受白眼与大师姐步步杀机，却暗中吞废丹、饮地火，一路扮猪吃虎修为狂飙。五大仙门争仙大比上，天骄压境、妹妹遇险，人人皆叹天缈宫败局已定，却见这名不起眼的杂役一步登台，横扫群雄，震动修仙界！",
     "ranks": {
      "comic": 79
     },
@@ -18069,8 +18116,8 @@
     "heat": 48610000,
     "new": true,
     "score": null,
-    "fav": 122000,
-    "like": 590000,
+    "fav": 123000,
+    "like": 596000,
     "tags": [],
     "desc": "韩贝塔刚出宋家村便遭016、019驾车拦截。郁结诡认主后，他掌握“黑云诡蜮”，以诡线化云压制对手先封住016的防御与恢复手段，再破019的隐身能力，将两人制服。随后审问李想、黄紫熏，只问出他们受016雇来、幕后之人仍未露面。韩贝塔以雷霆手段立威，却也意识到真正的黑手还在暗处，追查才刚刚开始。",
     "ranks": {
@@ -18084,8 +18131,8 @@
     "heat": 48580000,
     "new": false,
     "score": null,
-    "fav": 141000,
-    "like": 260000,
+    "fav": 142000,
+    "like": 263000,
     "tags": [],
     "desc": "来自苗疆的唐岩在城里踏实工作，这天接到村里消息，希望他回乡参与村寨传统比试。去年他没能到场，村寨遗憾落败。唐岩向苏总请假，苏总起初以为他只是找理由，便一同跟着回去核实。亲眼见到当地的事物与景象，苏总过往的认知受到巨大冲击。唐岩好意向她介绍相关内容，陌生的景象让她不由得心生惊惧。",
     "ranks": {
@@ -18099,8 +18146,8 @@
     "heat": 48580000,
     "new": false,
     "score": null,
-    "fav": 1067000,
-    "like": 2798000,
+    "fav": 1068000,
+    "like": 2805000,
     "tags": [],
     "desc": "孤儿苏凡被判定为无法修炼的废灵体，又遭人推下高空。濒死之际，他唤醒能将敌人炼成气血珠的神秘邪鼎，并遇见一条嘴毒又强悍的大黑狗。从任人欺凌的弱者到令各大宗门忌惮的少年强者，苏凡与冷月一路夺机缘、破杀局、战天骄，也必须守住底线，不让自己变成另一个以人为食的恶魔。",
     "ranks": {
@@ -18115,7 +18162,7 @@
     "new": true,
     "score": null,
     "fav": 74000,
-    "like": 155000,
+    "like": 162000,
     "tags": [],
     "desc": "辞旧迎新，林羽与秦雅带着渐渐长大的鱼鱼、果果重返幸福便利店，开启暖心生活。兄弟大山远赴海外，凭诚信与坚守赢得尊重；林羽热心助困境中的洛小军守住善念与希望，也为妻子圆了花店梦想。双娃萌趣不断，摆摊重逢旧邻王嫂。众人历经成长与别离，携手守护最温暖的人间烟火。",
     "ranks": {
@@ -18130,7 +18177,7 @@
     "new": false,
     "score": null,
     "fav": 1835000,
-    "like": 4957000,
+    "like": 4960000,
     "tags": [],
     "desc": "九品巡天卫姜月初，将万名大唐精锐接引上界。众人刚刚落脚，盘踞此地的大妖便杀上门来；她弑仙的旧账，也引来了天庭神将。须弥教步步进逼，太平钱庄更以修行机缘为饵，暗中搜罗天骄，滋养蟠桃仙根。看似仙气缭绕的上界，处处都是吃人的生意。从前遇险尚可抽身，如今身后却是万人的生路。姜月初执掌万妖图录，斩大妖、役群魔、夺功德，在仙佛争夺香火的乱局中一路变强。面对强敌压境与天庭的重重规矩，她要为大唐故人与并肩而战",
     "ranks": {
@@ -18144,8 +18191,8 @@
     "heat": 48480000,
     "new": true,
     "score": null,
-    "fav": 105000,
-    "like": 149000,
+    "fav": 108000,
+    "like": 153000,
     "tags": [],
     "desc": "苏星眠是蓝星上一株修行千年的霸王花。周家有意结亲，她与常年驻守西北的周秉衡商定婚约。赴西北与他团聚途中，苏星眠察觉同行的宋青青受神秘系统驱使，循着她的异常举动，发现有人正暗中拐卖人口。苏星眠及时示警，与周秉衡合力救人。两人在西北安下家来，苏星眠又与驻地众\u0000\u0000人一道改良盐碱地，让这片土地长出了庄稼。",
     "ranks": {
@@ -18159,8 +18206,8 @@
     "heat": 48480000,
     "new": false,
     "score": null,
-    "fav": 2323000,
-    "like": 5655000,
+    "fav": 2328000,
+    "like": 5665000,
     "tags": [],
     "desc": "话剧演员林御意外卷入神秘试炼，获得独特的“欺诈师”能力只要表演足够可信，虚构便可能成为现实。面对层层谜题与复杂阵营，他凭借演技、观察和推理化解危机，并以不同身份追查幕后真相。从一心重返生活，到主动守护同伴与现实世界，林御逐渐触及游戏规则的核心。当舞台延伸至神明面前，他决定用一场前所未有的演出，为众人的命运争取新的答案。",
     "ranks": {
@@ -18174,8 +18221,8 @@
     "heat": 48410000,
     "new": true,
     "score": null,
-    "fav": 98000,
-    "like": 222000,
+    "fav": 100000,
+    "like": 228000,
     "tags": [],
     "desc": "凌晨零点半，南江突然响起警报。绿雾正沿着楼层往上爬，吸入的人会变成毒尸。独居顶楼的白野意外获得提取万物词条的能力，驯服渡鸦黑皇，结识美食博主赵婉晴。南江大厦只剩七十一楼还亮着灯。窗外，第二场毒雨落了下来。",
     "ranks": {
@@ -18189,8 +18236,8 @@
     "heat": 48410000,
     "new": false,
     "score": null,
-    "fav": 726000,
-    "like": 2444000,
+    "fav": 727000,
+    "like": 2449000,
     "tags": [],
     "desc": "五十年代的乡村，三岁的小丫蛋有块自个儿的小菜地，别人下地她跟着学，种红薯、养鸡，把不宽裕的日子过得有滋有味。奶奶王春花嘴皮子利索，讲道理一套接一套，护起一家人从不含糊；哥哥毛蛋话少心细，处处护着妹妹；爹在海岛工作，一家人头一回坐火车、看大海、赶海捡鱼。饭桌上多一个鸡蛋，小丫蛋就笑得眼睛弯成月牙。",
     "ranks": {
@@ -18204,8 +18251,8 @@
     "heat": 48350000,
     "new": false,
     "score": null,
-    "fav": 7189000,
-    "like": 9133000,
+    "fav": 7193000,
+    "like": 9139000,
     "tags": [],
     "desc": "武师踏骨而行，方士驭气而生，这大夏天下，谁配端坐庙堂？赏金客以命换钱，妖兽在荒野嘶吼，这混沌江湖，谁能执掌沉浮？高高在上的皇室暗布削藩局，盗走顾家真嫡子，以假公子冒名顶替，把襁褓中的他丢进血火地狱，笑看棋子自相残杀。十七年后，死人堆里爬出个少年，化名顾十一，破衣烂衫，六指握刀。杀宋家开道，借陆家入局，从江湖一路杀回庙堂。苍天有命我来改，皇室有棋我来掀！",
     "ranks": {
@@ -18220,7 +18267,7 @@
     "new": true,
     "score": null,
     "fav": 59000,
-    "like": 149000,
+    "like": 151000,
     "tags": [],
     "desc": "苏野和机电二班的同学们面对多变环境，大家发挥特长、团结协作，改造工具、收集物资、建设营地，共同克服困难。从神秘深海到辽阔海岛，再到高空秘境，他们建造防御设施、制作空中载具，在欢笑与挑战中不断成长。同学们互相扶持，用智慧探索生存之路，也逐渐懂得珍惜自然资源、爱护生态环境的重要意义。",
     "ranks": {
@@ -18235,7 +18282,7 @@
     "new": false,
     "score": null,
     "fav": 457000,
-    "like": 968000,
+    "like": 970000,
     "tags": [],
     "desc": "结束孔雀城的历练，为突破高阶，楚少野携灵兽横穿百川秘境寻找战技，意外撞上战灵城战妍儿结伴同行。这对欢喜冤家一路斗嘴不断，却又在一次次危机中逐渐默契。可爱萌兽们欢乐跳脱，一段旅程在见识百态、历经波折，既有欢乐也有泪水。楚少野坚定道心即使前路再险，也要踏遍这百川寻找到突破的契机，登临万灵巅峰，无人可挡！",
     "ranks": {
@@ -18250,9 +18297,9 @@
     "new": false,
     "score": null,
     "fav": 1239000,
-    "like": 5121000,
+    "like": 5126000,
     "tags": [],
-    "desc": "剑岛百舰兵临龙目城。危难之际，少年陈昊宇挺身守城；记者李忠书调转镜头，以画面为英雄立传——“英雄不能无名，忠魂不该蒙尘”。卡卡与二臂并肩作战，伪神之力意外觉醒。这不是一人之战，而是一群人的信念接力。看少年如何在强敌压境中扛起担当，守护家国，让每一份忠魂\u0000\u0000都被看见，让每一次坚守都有回响。",
+    "desc": "剑岛百舰兵临龙目城。危难之际，少年陈昊宇挺身守城；记者李忠书调转镜头，以画面为英雄立传——“英雄不能无名，忠魂不该蒙尘”。卡卡与二臂并肩作战，伪神之力意外觉醒。这不是一人之战，而是一群人的信念接力。看少年如何在强敌压境中扛起担当，守护家国，让每一份忠魂都\u0000被看见，让每一次坚守都有回响。",
     "ranks": {
      "comic": 92
     },
@@ -18264,8 +18311,8 @@
     "heat": 48230000,
     "new": true,
     "score": null,
-    "fav": 108000,
-    "like": 156000,
+    "fav": 110000,
+    "like": 158000,
     "tags": [],
     "desc": "46号中转站遭遇灾变之后，陈彦依托图书馆的资源联合五大社区，协助张洪生重建区域秩序。回到北丘，他从陆子秋的债务纠纷里，查到昔日同伴遇险的隐情，同时还要和体内特殊力量博弈，掌握自身能力的主动权。为了变强，查清垞海市覆灭的过往，陈彦在孙大展、何升的安排下前往拘城历练。他在这里结识耿虎与修理厂的众人，逐步揭开暗核、幽矿背后隐藏的秘密。",
     "ranks": {
@@ -18279,8 +18326,8 @@
     "heat": 48220000,
     "new": false,
     "score": null,
-    "fav": 301000,
-    "like": 953000,
+    "fav": 304000,
+    "like": 961000,
     "tags": [],
     "desc": "末世诡雾吞没城市，诡异四处出没。独来独往的陆寻意外绑定“领路人系统”，必须在限定时间内组建队伍。为了活下去，他收服巨型黑犬大黑，带上三个孩子和一名司机，踏上危机四伏的荒野之路。凭借奇物与过人的胆识，陆寻一次次化解危机、寻找生路，也在与队友的相处中，逐渐学会承担与守护。当更大的危机逼近，这支临时组建的小队能否闯出末世",
     "ranks": {
@@ -18294,8 +18341,8 @@
     "heat": 48190000,
     "new": false,
     "score": null,
-    "fav": 772000,
-    "like": 3596000,
+    "fav": 773000,
+    "like": 3604000,
     "tags": [],
     "desc": "少年叶秋闯过白鹿书院诗会，修成至圣神躯，屡遭华光圣殿暗算。他收服鳄主、罗刹、葬主一众手下，为夺取不死神木，奔赴琅琊洞天天门试炼。试炼中，叶秋血战魔吼，力敌华光分身，以八荒斩龙阵死战突围。不料通道异变，他被抛入凶险的无尽魔域。此地遍布上古神魔遗迹，危机与机缘并存。叶秋炼药进阶，角逐魔域势力，对抗魔主白云飞。而仙域华光圣主仍在设下杀局，各大势力的博弈正式展开",
     "ranks": {
@@ -18309,8 +18356,8 @@
     "heat": 48160000,
     "new": true,
     "score": null,
-    "fav": 53000,
-    "like": 209000,
+    "fav": 54000,
+    "like": 211000,
     "tags": [],
     "desc": "七十三级的陈玄，凭什么指挥一群五转高手呢？联邦天才大比搬到荒原后，数百万观众亲眼看她隔着五公里击杀了九十三级的暴风虎。而在另一边，两支队伍闯进地图上没有的黑水沼泽。追兵逼近，重伤的卡利却求队友把自己丢下。",
     "ranks": {
@@ -18325,7 +18372,7 @@
     "new": false,
     "score": null,
     "fav": 73000,
-    "like": 166000,
+    "like": 167000,
     "tags": [],
     "desc": "成为大夏皇子的乔烈，本想过上逍遥自在的日子，却卷入新的危机。武昭国屡次挑衅，边境战火再起，昔日故人万俟青青也突然性情大变，亦爱亦杀的执念背后暗藏玄机。乔烈凭借现代知识研制新式火器，奔赴边疆，迎战数万敌军。然而，战场之外，更大的危机正悄然逼近。当儿女情长与家国大义交织，乔烈又将迎来怎样的命运？",
     "ranks": {
@@ -18339,8 +18386,8 @@
     "heat": 48050000,
     "new": false,
     "score": null,
-    "fav": 2449000,
-    "like": 10481000,
+    "fav": 2451000,
+    "like": 10488000,
     "tags": [],
     "desc": "李承泽一心谋划安定时局、寻得归乡之途。平定草原之后，他率领部众返京，整顿工部、清查粮弊，查办通敌的卢府，设立监察机制整肃朝堂风气。他的举措触动了世家勋贵的固有利益，各方势力联合发难。晋国公出手重创于他，却未能将其击倒。李承泽不改初衷，继续推进革新，打破陈旧积弊。昔日不被看好的皇子，在重重风波之中，一步步走向万众瞩目的位置。",
     "ranks": {
@@ -18354,10 +18401,10 @@
     "heat": 48040000,
     "new": false,
     "score": null,
-    "fav": 369000,
-    "like": 707000,
+    "fav": 372000,
+    "like": 712000,
     "tags": [],
-    "desc": "恐怖游戏降临现实世界，开局每人一套基础装备、一份初始补给。击杀怪物即可爆出奖励，用来打造专属庇护所。净水、燃料、药品、钢材一夜之间成了抢手物资。而夏\u0000宇觉醒了成长系统：只要清怪通关就能积攒点数，用点数对万物进行升级。当别人还在为一桶净水争抢时，夏宇的庇护所已经不断升级。直到某天，他站在已升至顶格的堡垒大门前，忽然收到一条提示：是否将庇护所升级为一座城市。",
+    "desc": "恐怖游戏降临现实世界，开局每人一套基础装备、一份初始补给。击杀怪物即可爆出奖励，用来打造专属庇护所。净水、燃料、药品、钢材一夜之间成了抢手物资。而夏宇觉醒了成长系统：只要清怪通关就能积攒点数，用点数对万物进行升级。当别人还在为一桶净水争抢时，夏宇的庇护所已经不断升级。直到某天，他站在已升至顶格的堡垒大门前，忽然收到一条提示：是否将庇护所升级为一座城市。",
     "ranks": {
      "comic": 99
     },
@@ -18369,8 +18416,8 @@
     "heat": 48030000,
     "new": true,
     "score": null,
-    "fav": 74000,
-    "like": 212000,
+    "fav": 75000,
+    "like": 216000,
     "tags": [],
     "desc": "马虎前半生过得不如意，心中满是遗憾。一场意外，他重回1986年的大青山林场，亲人都还在身边。这一世，他拥有了和山林生灵相伴的机缘，带着机敏的黄狗、小鹿与幼兽一同在林间活动。他熟悉山林，用心采集山货、勤劳谋生，用心弥补过往的遗憾，好好守护家人，靠着踏实肯干，把一家人的日子过得温暖富足。",
     "ranks": {
@@ -23135,8 +23182,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000007298/ce175446-790c-42c6-8f5d-00c637629dbc.jpg",
    "synopsis": "Best friends, Ella and Leah, marry into the HARPER family at the same time – Ella to the firefighter older brother, Charles, and L",
    "episodes": 50,
-   "views": 14228422,
-   "likes": 128390,
+   "views": 14233780,
+   "likes": 128421,
    "tags": [
     "Angsty Romance",
     "Modern",
@@ -23151,8 +23198,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000009198/cdcec0c7-a40f-429b-8a4a-4095c2a2657f.jpg",
    "synopsis": "To get revenge on the ex that used her, hockey-obsessed Alexa disguises herself as a boy and joins the rival hockey team. The plan",
    "episodes": 55,
-   "views": 17103034,
-   "likes": 120687,
+   "views": 17116252,
+   "likes": 120750,
    "tags": [
     "Inspirational",
     "Impostor Identity",
@@ -23167,8 +23214,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000009202/2d0048c8-6523-442f-9792-84e7a8bb6989.jpg",
    "synopsis": "Plus sized med student Bailey Bishop has one rule: no hockey players... especially not Phoenix Kingston, her uncle-coach's cocky s",
    "episodes": 61,
-   "views": 12630468,
-   "likes": 116514,
+   "views": 12727272,
+   "likes": 116655,
    "tags": [
     "Angsty Romance",
     "Devoted Man",
@@ -23183,8 +23230,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000000244/2c2a6e25-6019-437d-b3a2-94d3b050b129.jpg",
    "synopsis": "When Layla and Joshua break up, they sign a separation agreement: If they're both still single in five years, they get married. Fi",
    "episodes": 59,
-   "views": 33255022,
-   "likes": 143644,
+   "views": 33255835,
+   "likes": 143649,
    "tags": [
     "Second Chance Romance",
     "Angsty Romance",
@@ -23199,8 +23246,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000002412/5c362e73-a490-474a-8608-47d8b7d2e5d3.jpg",
    "synopsis": "Dante Bosch returns home after 3 years in the Marine Raiders on a top secret mission, only to discover not only is his fiancée Lil",
    "episodes": 68,
-   "views": 141100968,
-   "likes": 1008001,
+   "views": 141116494,
+   "likes": 1008056,
    "tags": [
     "Return of the Legend",
     "Male-Centric",
@@ -23215,8 +23262,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000000097/52ff37c9-b6db-494d-8228-c7a8662a1d9b.jpg",
    "synopsis": "Desperate to save her dying mother, Cindy Parks strikes a deal with her boss’s daughter, Nikki Jenkins: Pretend to be Nikki and gi",
    "episodes": 76,
-   "views": 300486046,
-   "likes": 1137817,
+   "views": 300487236,
+   "likes": 1137810,
    "tags": [
     "Impostor Identity",
     "Modern",
@@ -23231,8 +23278,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000007452/744aa294-6929-4f44-b5b6-a8fd3b9e5bdf.jpg",
    "synopsis": "The world's greatest secret agent must protect and care for his six-year-old daughter while posing as her nanny. Now, without reve",
    "episodes": 72,
-   "views": 30767566,
-   "likes": 262629,
+   "views": 30787386,
+   "likes": 262709,
    "tags": [
     "Protective Family",
     "Military & Spy",
@@ -23247,8 +23294,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000009200/f8589ed9-30fc-4c19-a956-bf927308ede5.jpg",
    "synopsis": "Christy Cross must choose between two step-brothers, one of which is her brother's worst enemy and her longtime crush, and the oth",
    "episodes": 57,
-   "views": 17671713,
-   "likes": 145029,
+   "views": 17701666,
+   "likes": 145151,
    "tags": [
     "Angsty Romance",
     "Family Roles",
@@ -23263,8 +23310,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/201100000300007535/b564b752-40b4-4b49-bf82-c907974e6a37.jpg",
    "synopsis": "After her fiancé betrays her and leaves her stranded in America, Anna is desperate for a way to stay. Then she saves a mysterious",
    "episodes": 54,
-   "views": 2255644,
-   "likes": 50455,
+   "views": 2255886,
+   "likes": 50458,
    "tags": [
     "Mafia",
     "Modern",
@@ -23279,7 +23326,7 @@
    "cover": "https://v-mps.crazymaplestudios.com/images/10a17270-0573-11f1-84ad-6b5693b490dc.jpg",
    "synopsis": "Professional Ginny was arranged by her grandmother to marry the man she first met, Kesten, who disappeared without a trace after t",
    "episodes": 96,
-   "views": 10612948,
+   "views": 10614391,
    "likes": 36682,
    "tags": [
     "Obsessive Love",
@@ -23295,8 +23342,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000010092/6b55726b-a677-476b-9fcc-20ff8003d825.jpg",
    "synopsis": "When Wren's fiancé cheats on her, she thinks her heart will never recover... until she meets Anders, a guarded cowboy who helps he",
    "episodes": 67,
-   "views": 937429,
-   "likes": 29398,
+   "views": 1153911,
+   "likes": 32239,
    "tags": [
     "Angst",
     "Forbidden Love",
@@ -23311,8 +23358,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000011399/9d5cd9b5-d498-4f71-a00d-e3fc4297cdad.jpg",
    "synopsis": "Based on the novel by Kat Singleton. Margo goes on a business trip in Colorado with her boss Beck. His business partner's son Bran",
    "episodes": 41,
-   "views": 2539291,
-   "likes": 61974,
+   "views": 2679123,
+   "likes": 62992,
    "tags": [
     "Romance",
     "Modern",
@@ -23327,8 +23374,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000009454/2d118dc6-22fe-4932-8b3e-5b96d8ede880.jpg",
    "synopsis": "Elías Farah is a genie trapped in a magic lamp who grants three wishes. After thousands of years, a billionaire uses his last wish",
    "episodes": 51,
-   "views": 730771,
-   "likes": 21510,
+   "views": 755940,
+   "likes": 22028,
    "tags": [
     "Supernatural Races",
     "Identity Twist",
@@ -23343,8 +23390,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000001000012439/70ac83e8-669f-48f0-9b6d-166ec8a68a5d.jpg",
    "synopsis": "After running from her abusive family to protect her baby sister, Brianna Bloom ends up in the arms of Cash Chastain, tech prodigy",
    "episodes": 62,
-   "views": 2904693,
-   "likes": 54890,
+   "views": 3008068,
+   "likes": 55480,
    "tags": [
     "Female-Oriented",
     "Modern",
@@ -23359,8 +23406,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000010085/08abcffc-c54d-4daf-8f9f-ca82af16b0ce.jpg",
    "synopsis": "Based on the novel by Aura Hayes, twenty-six-year-old detective Celine Brennan is assigned to hunt down the mysterious vigilante s",
    "episodes": 46,
-   "views": 3311802,
-   "likes": 58615,
+   "views": 3398692,
+   "likes": 59275,
    "tags": [
     "Supernatural Races",
     "Vampire",
@@ -23375,8 +23422,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/204000000000012510/5c943e5f-b759-4c76-8b11-9a155169d70b.jpg",
    "synopsis": "Las Vegas blackjack dealer Ivy Lane secretly married dying casino king Victor Calloway to unmask which of his three cutthroat chil",
    "episodes": 53,
-   "views": 955762,
-   "likes": 26363,
+   "views": 979842,
+   "likes": 26787,
    "tags": [
     "Independent Woman",
     "Tension",
@@ -23391,8 +23438,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000011646/9d37376f-0f2a-49e2-82c9-ab2cba114952.jpg",
    "synopsis": "Based on the novel by Kandi Steiner. Giana is forced to fake-date the top football star Clay to protect her future. Clay repays he",
    "episodes": 75,
-   "views": 4052464,
-   "likes": 54143,
+   "views": 4116286,
+   "likes": 54425,
    "tags": [],
    "url": "https://www.reelshort.com/episodes/episode-1-blind-side-6aee4e5039504a64910317c9-k4hdvdpzah?play_time=1",
    "shelf": "new"
@@ -23402,8 +23449,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000010084/63a1c35f-a5e5-4254-88a0-4ecd63d354e3.jpg",
    "synopsis": "Based on the novel by Sadie Kincaid. Kat, a vulnerable but defiant nurse, falls under the steel grip of Dante, Chicago's ruthless",
    "episodes": 69,
-   "views": 6215971,
-   "likes": 88310,
+   "views": 6270820,
+   "likes": 88585,
    "tags": [],
    "url": "https://www.reelshort.com/episodes/episode-1-dante-chicago-ruthless-6aee4e47a6cd20f21303ead7-8urr8zq58h?play_time=1",
    "shelf": "new"
@@ -23413,8 +23460,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000010080/21ad5231-aebd-498b-92ae-a94655ef6739.jpg",
    "synopsis": "Based on the novel by Kat Singleton. Illustrator Margo is cheated on by her boyfriend, Carter, and unexpectedly crosses paths with",
    "episodes": 44,
-   "views": 5231176,
-   "likes": 87734,
+   "views": 5301042,
+   "likes": 88113,
    "tags": [
     "Domineering CEO",
     "Romance",
@@ -23429,8 +23476,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/204200000000012520/5d726bda-31f7-4f10-905f-ce2041f8f206.jpg",
    "synopsis": "On their tenth anniversary, Eve is stripped of her title and shares by her boyfriend Derek and his mistress Bianca, then catches t",
    "episodes": 50,
-   "views": 1964097,
-   "likes": 40525,
+   "views": 1981779,
+   "likes": 40707,
    "tags": [
     "Female-Centric",
     "Comeback",
@@ -23444,8 +23491,8 @@
  "status": [
   {
    "name": "短剧 when:14d",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 100
   },
   {
    "name": "微短剧 when:14d",
@@ -23454,13 +23501,13 @@
   },
   {
    "name": "短剧 平台 when:14d",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 100
   },
   {
    "name": "短剧 出海 when:14d",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 73
   },
   {
    "name": "红果短剧 when:14d",
@@ -23480,7 +23527,7 @@
   {
    "name": "\"vertical drama\" OR \"short drama\" app when:14d",
    "ok": true,
-   "count": 37
+   "count": 34
   },
   {
    "name": "ReelShort OR DramaBox when:14d",
@@ -23500,17 +23547,17 @@
   {
    "name": "AIGC 短剧 when:30d",
    "ok": true,
-   "count": 45
+   "count": 49
   },
   {
    "name": "AI 短剧 演员 OR 编剧 OR 从业者 when:30d",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 100
   },
   {
    "name": "AI 短剧 成本 OR 降本 OR 效率 when:30d",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 100
   },
   {
    "name": "AI 短剧 版权 OR 侵权 OR 换脸 when:30d",
@@ -23520,7 +23567,7 @@
   {
    "name": "AI 短剧 冲击 OR 取代 OR 失业 when:30d",
    "ok": true,
-   "count": 63
+   "count": 64
   },
   {
    "name": "AI microdrama OR \"AI-generated\" vertical drama when:30d",
