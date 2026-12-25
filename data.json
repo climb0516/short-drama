@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T20:20:40+08:00",
+ "updated_at": "2026-12-25T20:23:29+08:00",
  "industry": [
   {
    "title": "TVB联手红果短剧 金枝欲孽衍生剧定档12月31日",
@@ -336,6 +336,17 @@
     "Advanced Television",
     "VideoAge International"
    ]
+  },
+  {
+   "title": "安徽大学AI微短剧《简启千年》亮相全国高校主题微短剧创作成果展映会",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZTFNTYmtRY202bkhUMzdyMm5JYVRNMmZIbXd3Ym15aUtZZkZNbDB3akNFOFZxX0ExX3hhdERaRG53dHgwVjNzbTB2REwwT2hKVkVEemlwbmltRTQtZURpbw?oc=5",
+   "source": "ThePaper.cn",
+   "source_url": "https://www.thepaper.cn",
+   "time": "2026-12-24T15:05:00+00:00",
+   "lang": "zh",
+   "section": "industry",
+   "topic": "general",
+   "ai_related": true
   },
   {
    "title": "入职先买“推广套餐”，166名求职者成为短剧App“投资人”，累计投入3321万余元｜今晚九点半_最高检",
@@ -1237,8 +1248,7 @@
    "lang": "zh",
    "section": "industry",
    "topic": "general",
-   "ai_related": false,
-   "also": []
+   "ai_related": false
   },
   {
    "title": "张江青创营已入驻18家AIGC短剧企业 三年拟培育1000家AIGC领域的OPC企业",
@@ -1576,14 +1586,17 @@
   },
   {
    "title": "张朝阳再谈搜狐AI战略！与其与AI短剧正面厮杀 不如选择另一条路线",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfNGVDdDFzOHRhWlpCQVVaWnJXRzRpQ18zeGV0VDl0YmVaYS1GUU55NWgtSERLcThXSzI2eG9SRG1jUUMtQUpSU3haMTczLWNkUUdVYTkxYk4?oc=5",
-   "source": "驱动之家",
-   "source_url": "https://news.mydrivers.com",
-   "time": "2026-12-23T00:05:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2MmFxWFpxWHdDc3I2Qi1vSThnb21CWkNnaEh3U1dSTkd2WmdueXZOc0NzOEVpczlCOGwxTW1aNHI3blBVWWFMdldVdkdRSWh1TnhBR0FB?oc=5",
+   "source": "腾讯新闻",
+   "source_url": "https://news.qq.com",
+   "time": "2026-12-23T00:16:05+00:00",
    "lang": "zh",
    "section": "industry",
    "topic": "general",
-   "ai_related": true
+   "ai_related": true,
+   "also": [
+    "驱动之家"
+   ]
   },
   {
    "title": "“果条”上线一周观察：能“买量”的红果短剧，换推荐逻辑了吗？",
@@ -1734,7 +1747,10 @@
    "lang": "zh",
    "section": "industry",
    "topic": "capital",
-   "ai_related": false
+   "ai_related": false,
+   "also": [
+    "凤凰网"
+   ]
   },
   {
    "title": "红果短剧踩金融营销合规红线被点名 会重视整改吗？",
@@ -2772,17 +2788,6 @@
    "source": "东方财富",
    "source_url": "https://wap.eastmoney.com",
    "time": "2026-12-20T01:24:15+00:00",
-   "lang": "zh",
-   "section": "industry",
-   "topic": "general",
-   "ai_related": true
-  },
-  {
-   "title": "AI短剧的个体机会：把内容经营成一个持续被看见的资产",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02VzdtdDNlczY2cHBvQkU0WmZTTTZxY0c3R1MxemhxbVpBZzdJaVQ4VFgyd1lGQVhxdnhVRk8yejZfSjhfbXV6YVRqTWVQejdUOWZrZVMxamZyWEhKRW5lOQ?oc=5",
-   "source": "ThePaper.cn",
-   "source_url": "https://www.thepaper.cn",
-   "time": "2026-12-20T01:17:27+00:00",
    "lang": "zh",
    "section": "industry",
    "topic": "general",
@@ -4514,10 +4519,10 @@
    ]
   },
   {
-   "title": "东方出海·全球AI微短剧发行总部基地正式揭牌",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ycUtXVlBaMlBMYW54R3FIVGc1WG1SV2FOMWU3djkxZW9OR3F4TGxsUGRscUJ4U2pZd3AxU0hOd3Q4ODVTNHhWR0xvTlRlaU5uRWFfdUM4T1Q3WFU?oc=5",
-   "source": "今日流媒体",
-   "source_url": "https://v.lmtw.com",
+   "title": "45 秒视频54 元，AI 短剧成本门槛下来了，但细节还在劝退|HappyWan|阿里|短剧_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JYjdfcVpKcW1HRVlQWDBweFhuS216RHlsWVR0UEZhb0FCTWdNZ2xucWVOT0U1UU5IVlJTbFNpc2sySlo5MEt2NDlOMm91aENLbHo3ZXg5WEhCX1JQa00weTUtVQ?oc=5",
+   "source": "手机新浪网",
+   "source_url": "https://www.sina.cn",
    "time": "2026-12-08T08:00:00+00:00",
    "lang": "zh",
    "section": "ai",
@@ -4525,10 +4530,10 @@
    "signals": []
   },
   {
-   "title": "45 秒视频54 元，AI 短剧成本门槛下来了，但细节还在劝退|HappyWan|阿里|短剧_新浪新闻",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JYjdfcVpKcW1HRVlQWDBweFhuS216RHlsWVR0UEZhb0FCTWdNZ2xucWVOT0U1UU5IVlJTbFNpc2sySlo5MEt2NDlOMm91aENLbHo3ZXg5WEhCX1JQa00weTUtVQ?oc=5",
-   "source": "手机新浪网",
-   "source_url": "https://www.sina.cn",
+   "title": "东方出海·全球AI微短剧发行总部基地正式揭牌",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ycUtXVlBaMlBMYW54R3FIVGc1WG1SV2FOMWU3djkxZW9OR3F4TGxsUGRscUJ4U2pZd3AxU0hOd3Q4ODVTNHhWR0xvTlRlaU5uRWFfdUM4T1Q3WFU?oc=5",
+   "source": "今日流媒体",
+   "source_url": "https://v.lmtw.com",
    "time": "2026-12-08T08:00:00+00:00",
    "lang": "zh",
    "section": "ai",
@@ -4784,7 +4789,6 @@
     "降至"
    ],
    "also": [
-    "东方财富网",
     "中国经营网"
    ]
   },
@@ -13399,7 +13403,7 @@
  "hongguo": {
   "updated": "12月25日",
   "date": "2026-12-25",
-  "fetched_at": "2026-12-25T20:20:37+08:00",
+  "fetched_at": "2026-12-25T20:23:23+08:00",
   "boards": {
    "all": [
     "7717711678774709310",
@@ -14520,8 +14524,8 @@
     "heat": 85030000,
     "score": 9.1,
     "scorers": 19000,
-    "fav": 4093000,
-    "like": 17680000,
+    "fav": 4094000,
+    "like": 17683000,
     "share": 122000,
     "episodes": 1000,
     "new": false,
@@ -14621,7 +14625,7 @@
     "score": 9.1,
     "scorers": 8959,
     "fav": 870000,
-    "like": 2935000,
+    "like": 2936000,
     "share": 23000,
     "episodes": 398,
     "new": false,
@@ -14646,7 +14650,7 @@
     "score": 8.9,
     "scorers": 6018,
     "fav": 625000,
-    "like": 2728000,
+    "like": 2729000,
     "share": 18000,
     "episodes": 295,
     "new": false,
@@ -14671,7 +14675,7 @@
     "score": 9.6,
     "scorers": 13000,
     "fav": 917000,
-    "like": 3358000,
+    "like": 3359000,
     "share": 19000,
     "episodes": 200,
     "new": false,
@@ -14696,8 +14700,8 @@
     "score": 8.1,
     "scorers": 617,
     "fav": 516000,
-    "like": 1590000,
-    "share": 6460,
+    "like": 1592000,
+    "share": 6465,
     "episodes": 660,
     "new": true,
     "boom": false,
@@ -14723,7 +14727,7 @@
     "score": 8.9,
     "scorers": 6036,
     "fav": 1741000,
-    "like": 5009000,
+    "like": 5011000,
     "share": 26000,
     "episodes": 200,
     "new": false,
@@ -14773,7 +14777,7 @@
     "heat": 61250000,
     "score": 8.8,
     "scorers": 2577,
-    "fav": 1412000,
+    "fav": 1413000,
     "like": 4408000,
     "share": 22000,
     "episodes": 341,
@@ -14897,7 +14901,7 @@
     "score": 7.6,
     "scorers": 540,
     "fav": 312000,
-    "like": 970000,
+    "like": 971000,
     "share": 8727,
     "episodes": 79,
     "new": false,
@@ -14922,7 +14926,7 @@
     "scorers": 1074,
     "fav": 211000,
     "like": 290000,
-    "share": 5394,
+    "share": 5397,
     "episodes": 100,
     "new": true,
     "boom": false,
@@ -14946,7 +14950,7 @@
     "score": 9.4,
     "scorers": 5838,
     "fav": 1243000,
-    "like": 2554000,
+    "like": 2555000,
     "share": 39000,
     "episodes": 84,
     "new": false,
@@ -14970,7 +14974,7 @@
     "score": 9.1,
     "scorers": 8835,
     "fav": 816000,
-    "like": 1299000,
+    "like": 1300000,
     "share": 18000,
     "episodes": 75,
     "new": true,
@@ -14994,7 +14998,7 @@
     "score": 9.6,
     "scorers": 26000,
     "fav": 2103000,
-    "like": 6281000,
+    "like": 6282000,
     "share": 43000,
     "episodes": 191,
     "new": false,
@@ -15019,7 +15023,7 @@
     "scorers": 737,
     "fav": 345000,
     "like": 693000,
-    "share": 9285,
+    "share": 9288,
     "episodes": 74,
     "new": false,
     "boom": false,
@@ -15041,11 +15045,11 @@
     ],
     "cast": "张晋宜 · 陈添祥",
     "heat": 57040000,
-    "score": null,
+    "score": 9.3,
     "scorers": null,
     "fav": 310000,
-    "like": 522000,
-    "share": 3940,
+    "like": 523000,
+    "share": 3942,
     "episodes": 65,
     "new": true,
     "boom": false,
@@ -15118,7 +15122,7 @@
     "scorers": 2334,
     "fav": 395000,
     "like": 1420000,
-    "share": 8274,
+    "share": 8275,
     "episodes": 185,
     "new": false,
     "boom": false,
@@ -15188,7 +15192,7 @@
     "heat": 55990000,
     "score": 8.6,
     "scorers": 1703,
-    "fav": 481000,
+    "fav": 482000,
     "like": 928000,
     "share": 20000,
     "episodes": 100,
@@ -15265,7 +15269,7 @@
     "scorers": 1315,
     "fav": 374000,
     "like": 620000,
-    "share": 6694,
+    "share": 6697,
     "episodes": 118,
     "new": false,
     "boom": false,
@@ -15410,7 +15414,7 @@
     "score": 8.1,
     "scorers": 550,
     "fav": 220000,
-    "like": 612000,
+    "like": 613000,
     "share": 11000,
     "episodes": 85,
     "new": true,
@@ -15532,7 +15536,7 @@
     "scorers": null,
     "fav": 551000,
     "like": 789000,
-    "share": 5782,
+    "share": 5783,
     "episodes": 138,
     "new": false,
     "boom": false,
@@ -15581,7 +15585,7 @@
     "scorers": 875,
     "fav": 203000,
     "like": 851000,
-    "share": 4106,
+    "share": 4111,
     "episodes": 204,
     "new": true,
     "boom": false,
@@ -15605,7 +15609,7 @@
     "score": 9.0,
     "scorers": 1755,
     "fav": 460000,
-    "like": 1240000,
+    "like": 1241000,
     "share": 22000,
     "episodes": 83,
     "new": false,
@@ -15728,7 +15732,7 @@
     "heat": 54290000,
     "score": 9.4,
     "scorers": 99000,
-    "fav": 6135000,
+    "fav": 6136000,
     "like": 7621000,
     "share": 776000,
     "episodes": 71,
@@ -15802,7 +15806,7 @@
     "scorers": 2556,
     "fav": 188000,
     "like": 470000,
-    "share": 2185,
+    "share": 2188,
     "episodes": 125,
     "new": true,
     "boom": false,
@@ -15851,7 +15855,7 @@
     "scorers": 1503,
     "fav": 249000,
     "like": 613000,
-    "share": 5702,
+    "share": 5703,
     "episodes": 132,
     "new": false,
     "boom": false,
@@ -15947,7 +15951,7 @@
     "score": 8.1,
     "scorers": 419,
     "fav": 269000,
-    "like": 703000,
+    "like": 704000,
     "share": 13000,
     "episodes": 76,
     "new": true,
@@ -15972,7 +15976,7 @@
     "scorers": 412,
     "fav": 235000,
     "like": 352000,
-    "share": 5625,
+    "share": 5626,
     "episodes": 44,
     "new": false,
     "boom": false,
@@ -15996,7 +16000,7 @@
     "heat": 53800000,
     "score": 9.0,
     "scorers": 5849,
-    "fav": 671000,
+    "fav": 672000,
     "like": 1189000,
     "share": 10000,
     "episodes": 69,
@@ -16068,9 +16072,9 @@
     "heat": 53560000,
     "score": 5.8,
     "scorers": 2331,
-    "fav": 410000,
+    "fav": 411000,
     "like": 898000,
-    "share": 4728,
+    "share": 4734,
     "episodes": 128,
     "new": false,
     "boom": false,
@@ -16192,7 +16196,7 @@
     "score": 7.7,
     "scorers": 467,
     "fav": 298000,
-    "like": 545000,
+    "like": 546000,
     "share": 6588,
     "episodes": 179,
     "new": false,
@@ -16219,7 +16223,7 @@
     "scorers": 467,
     "fav": 166000,
     "like": 364000,
-    "share": 6801,
+    "share": 6802,
     "episodes": 60,
     "new": true,
     "boom": false,
@@ -16267,7 +16271,7 @@
     "scorers": 6064,
     "fav": 480000,
     "like": 2325000,
-    "share": 4951,
+    "share": 4952,
     "episodes": 166,
     "new": false,
     "boom": false,
@@ -16291,7 +16295,7 @@
     "scorers": 1499,
     "fav": 327000,
     "like": 977000,
-    "share": 8895,
+    "share": 8902,
     "episodes": 151,
     "new": false,
     "boom": false,
@@ -16339,7 +16343,7 @@
     "scorers": 5766,
     "fav": 422000,
     "like": 1299000,
-    "share": 8913,
+    "share": 8914,
     "episodes": 218,
     "new": false,
     "boom": false,
@@ -16513,7 +16517,7 @@
     "scorers": 230,
     "fav": 137000,
     "like": 436000,
-    "share": 9941,
+    "share": 9942,
     "episodes": 80,
     "new": false,
     "boom": false,
@@ -16537,7 +16541,7 @@
     "scorers": 2187,
     "fav": 210000,
     "like": 396000,
-    "share": 2700,
+    "share": 2701,
     "episodes": 55,
     "new": true,
     "boom": false,
@@ -16658,7 +16662,7 @@
     "scorers": 386,
     "fav": 242000,
     "like": 1075000,
-    "share": 8313,
+    "share": 8314,
     "episodes": 1000,
     "new": false,
     "boom": false,
@@ -16681,8 +16685,8 @@
     "score": 9.3,
     "scorers": 5444,
     "fav": 214000,
-    "like": 477000,
-    "share": 3622,
+    "like": 478000,
+    "share": 3624,
     "episodes": 127,
     "new": false,
     "boom": false,
@@ -16707,7 +16711,7 @@
     "scorers": null,
     "fav": 64000,
     "like": 192000,
-    "share": 2190,
+    "share": 2191,
     "episodes": 62,
     "new": false,
     "boom": false,
@@ -16757,7 +16761,7 @@
     "scorers": 1477,
     "fav": 211000,
     "like": 446000,
-    "share": 2046,
+    "share": 2049,
     "episodes": 163,
     "new": false,
     "boom": false,
@@ -16806,7 +16810,7 @@
     "scorers": null,
     "fav": 134000,
     "like": 437000,
-    "share": 1379,
+    "share": 1381,
     "episodes": 1000,
     "new": true,
     "boom": false,
@@ -16950,9 +16954,9 @@
     "heat": 50160000,
     "score": 8.0,
     "scorers": 679,
-    "fav": 153000,
+    "fav": 154000,
     "like": 419000,
-    "share": 8281,
+    "share": 8283,
     "episodes": 71,
     "new": true,
     "boom": false,
@@ -16976,7 +16980,7 @@
     "scorers": null,
     "fav": 18000,
     "like": 55000,
-    "share": 1108,
+    "share": 1109,
     "episodes": 80,
     "new": true,
     "boom": false,
@@ -16999,7 +17003,7 @@
     "score": 8.3,
     "scorers": 2096,
     "fav": 380000,
-    "like": 1079000,
+    "like": 1080000,
     "share": 16000,
     "episodes": 78,
     "new": false,
@@ -17093,7 +17097,7 @@
     "scorers": null,
     "fav": 40000,
     "like": 121000,
-    "share": 1566,
+    "share": 1568,
     "episodes": 98,
     "new": true,
     "boom": false,
@@ -17209,7 +17213,7 @@
     "scorers": 2321,
     "fav": 327000,
     "like": 486000,
-    "share": 4692,
+    "share": 4699,
     "episodes": 73,
     "new": true,
     "boom": false,
@@ -17232,7 +17236,7 @@
     "scorers": 447,
     "fav": 108000,
     "like": 288000,
-    "share": 5023,
+    "share": 5024,
     "episodes": 74,
     "new": true,
     "boom": false,
@@ -17350,7 +17354,7 @@
     "scorers": 329,
     "fav": 87000,
     "like": 244000,
-    "share": 4710,
+    "share": 4711,
     "episodes": 80,
     "new": true,
     "boom": false,
@@ -17490,7 +17494,7 @@
     "scorers": 2740,
     "fav": 402000,
     "like": 661000,
-    "share": 6973,
+    "share": 6974,
     "episodes": 72,
     "new": true,
     "boom": false,
@@ -17513,7 +17517,7 @@
     "scorers": null,
     "fav": 52000,
     "like": 126000,
-    "share": 2523,
+    "share": 2525,
     "episodes": 121,
     "new": true,
     "boom": false,
@@ -17536,7 +17540,7 @@
     "scorers": null,
     "fav": 57000,
     "like": 187000,
-    "share": 5092,
+    "share": 5097,
     "episodes": 60,
     "new": true,
     "boom": false,
@@ -17674,7 +17678,7 @@
     "scorers": 561,
     "fav": 113000,
     "like": 251000,
-    "share": 3955,
+    "share": 3956,
     "episodes": 89,
     "new": true,
     "boom": false,
@@ -17697,7 +17701,7 @@
     "scorers": 513,
     "fav": 105000,
     "like": 209000,
-    "share": 3290,
+    "share": 3294,
     "episodes": 76,
     "new": true,
     "boom": false,
@@ -17743,7 +17747,7 @@
     "scorers": 609,
     "fav": 90000,
     "like": 221000,
-    "share": 3965,
+    "share": 3966,
     "episodes": 64,
     "new": false,
     "boom": false,
@@ -17766,7 +17770,7 @@
     "scorers": null,
     "fav": 10000,
     "like": 32000,
-    "share": 591,
+    "share": 592,
     "episodes": 77,
     "new": true,
     "boom": false,
@@ -18023,7 +18027,7 @@
     "scorers": null,
     "fav": 56000,
     "like": 132000,
-    "share": 1991,
+    "share": 1992,
     "episodes": 95,
     "new": true,
     "boom": false,
@@ -18069,7 +18073,7 @@
     "scorers": null,
     "fav": 53000,
     "like": 73000,
-    "share": 935,
+    "share": 936,
     "episodes": 87,
     "new": true,
     "boom": false,
@@ -18253,7 +18257,7 @@
     "scorers": null,
     "fav": 18000,
     "like": 43000,
-    "share": 756,
+    "share": 757,
     "episodes": 60,
     "new": true,
     "boom": false,
@@ -18276,7 +18280,7 @@
     "scorers": null,
     "fav": 31000,
     "like": 84000,
-    "share": 1193,
+    "share": 1194,
     "episodes": 73,
     "new": true,
     "boom": false,
@@ -18393,7 +18397,7 @@
     "scorers": 313,
     "fav": 76000,
     "like": 160000,
-    "share": 3081,
+    "share": 3082,
     "episodes": 60,
     "new": false,
     "boom": false,
@@ -18646,7 +18650,7 @@
     "scorers": null,
     "fav": 38000,
     "like": 119000,
-    "share": 2918,
+    "share": 2921,
     "episodes": 83,
     "new": true,
     "boom": false,
@@ -18807,7 +18811,7 @@
     "scorers": null,
     "fav": 28000,
     "like": 69000,
-    "share": 2091,
+    "share": 2094,
     "episodes": 67,
     "new": true,
     "boom": false,
@@ -19061,7 +19065,7 @@
     "scorers": 294,
     "fav": 94000,
     "like": 285000,
-    "share": 1304,
+    "share": 1305,
     "episodes": 208,
     "new": true,
     "boom": false,
@@ -19132,7 +19136,7 @@
     "scorers": 390,
     "fav": 80000,
     "like": 158000,
-    "share": 1449,
+    "share": 1450,
     "episodes": 138,
     "new": true,
     "boom": false,
@@ -19230,9 +19234,9 @@
     "heat": 49540000,
     "score": null,
     "scorers": null,
-    "fav": 104000,
+    "fav": 105000,
     "like": 237000,
-    "share": 3731,
+    "share": 3732,
     "episodes": 321,
     "new": true,
     "boom": false,
@@ -19277,7 +19281,7 @@
     "heat": 49450000,
     "score": 9.2,
     "scorers": 28000,
-    "fav": 6175000,
+    "fav": 6176000,
     "like": 11040000,
     "share": 499000,
     "episodes": 126,
@@ -19302,7 +19306,7 @@
     "scorers": 571,
     "fav": 132000,
     "like": 319000,
-    "share": 2327,
+    "share": 2329,
     "episodes": 230,
     "new": false,
     "boom": false,
@@ -19399,7 +19403,7 @@
     "scorers": 451,
     "fav": 138000,
     "like": 369000,
-    "share": 4884,
+    "share": 4885,
     "episodes": 138,
     "new": false,
     "boom": false,
@@ -19422,7 +19426,7 @@
     "scorers": null,
     "fav": 90000,
     "like": 281000,
-    "share": 4020,
+    "share": 4022,
     "episodes": 137,
     "new": false,
     "boom": false,
@@ -19468,7 +19472,7 @@
     "scorers": 257,
     "fav": 120000,
     "like": 342000,
-    "share": 4212,
+    "share": 4213,
     "episodes": 123,
     "new": false,
     "boom": false,
@@ -19537,7 +19541,7 @@
     "scorers": null,
     "fav": 124000,
     "like": 386000,
-    "share": 8761,
+    "share": 8776,
     "episodes": 92,
     "new": false,
     "boom": false,
@@ -19654,7 +19658,7 @@
     "heat": 48650000,
     "score": 7.4,
     "scorers": 329,
-    "fav": 105000,
+    "fav": 106000,
     "like": 284000,
     "share": 11000,
     "episodes": 100,
@@ -19679,7 +19683,7 @@
     "scorers": null,
     "fav": 97000,
     "like": 322000,
-    "share": 2207,
+    "share": 2208,
     "episodes": 295,
     "new": false,
     "boom": false,
@@ -19726,7 +19730,7 @@
     "scorers": 462,
     "fav": 128000,
     "like": 214000,
-    "share": 1263,
+    "share": 1267,
     "episodes": 114,
     "new": true,
     "boom": false,
@@ -19865,8 +19869,8 @@
     "score": 8.6,
     "scorers": 675,
     "fav": 189000,
-    "like": 304000,
-    "share": 4567,
+    "like": 306000,
+    "share": 4570,
     "episodes": 87,
     "new": false,
     "boom": false,
@@ -19913,7 +19917,7 @@
     "scorers": 295,
     "fav": 118000,
     "like": 458000,
-    "share": 3663,
+    "share": 3664,
     "episodes": 123,
     "new": false,
     "boom": false,
@@ -19936,7 +19940,7 @@
     "scorers": 217,
     "fav": 105000,
     "like": 461000,
-    "share": 2659,
+    "share": 2660,
     "episodes": 170,
     "new": false,
     "boom": false,
@@ -19959,7 +19963,7 @@
     "scorers": 720,
     "fav": 193000,
     "like": 444000,
-    "share": 3798,
+    "share": 3800,
     "episodes": 145,
     "new": false,
     "boom": false,
@@ -20099,7 +20103,7 @@
     "scorers": 239,
     "fav": 128000,
     "like": 421000,
-    "share": 2659,
+    "share": 2661,
     "episodes": 173,
     "new": false,
     "boom": false,
@@ -20122,7 +20126,7 @@
     "scorers": null,
     "fav": 118000,
     "like": 216000,
-    "share": 3129,
+    "share": 3130,
     "episodes": 62,
     "new": false,
     "boom": false,
@@ -20171,7 +20175,7 @@
     "scorers": 236,
     "fav": 104000,
     "like": 482000,
-    "share": 4862,
+    "share": 4863,
     "episodes": 171,
     "new": false,
     "boom": false,
@@ -20264,7 +20268,7 @@
     "scorers": null,
     "fav": 62000,
     "like": 194000,
-    "share": 4212,
+    "share": 4216,
     "episodes": 86,
     "new": false,
     "boom": false,
@@ -20287,7 +20291,7 @@
     "scorers": null,
     "fav": 106000,
     "like": 422000,
-    "share": 9374,
+    "share": 9375,
     "episodes": 132,
     "new": false,
     "boom": false,
@@ -20334,7 +20338,7 @@
     "scorers": 477,
     "fav": 137000,
     "like": 361000,
-    "share": 2820,
+    "share": 2821,
     "episodes": 128,
     "new": false,
     "boom": false,
@@ -20448,9 +20452,9 @@
     "heat": 50140000,
     "score": 7.7,
     "scorers": 453,
-    "fav": 216000,
+    "fav": 217000,
     "like": 402000,
-    "share": 3143,
+    "share": 3150,
     "episodes": 107,
     "new": false,
     "boom": false,
@@ -20498,9 +20502,9 @@
     "heat": 50070000,
     "score": null,
     "scorers": null,
-    "fav": 125000,
+    "fav": 126000,
     "like": 197000,
-    "share": 908,
+    "share": 909,
     "episodes": 101,
     "new": true,
     "boom": false,
@@ -20547,7 +20551,7 @@
     "scorers": 940,
     "fav": 471000,
     "like": 1839000,
-    "share": 8065,
+    "share": 8066,
     "episodes": 300,
     "new": false,
     "boom": false,
@@ -20566,11 +20570,11 @@
     ],
     "cast": "林御 · 千幻",
     "heat": 49880000,
-    "score": null,
+    "score": 9.3,
     "scorers": null,
     "fav": 197000,
     "like": 544000,
-    "share": 2088,
+    "share": 2090,
     "episodes": 127,
     "new": false,
     "boom": false,
@@ -20617,7 +20621,7 @@
     "scorers": 3610,
     "fav": 361000,
     "like": 402000,
-    "share": 6358,
+    "share": 6361,
     "episodes": 99,
     "new": false,
     "boom": false,
@@ -20665,7 +20669,7 @@
     "scorers": 923,
     "fav": 336000,
     "like": 949000,
-    "share": 4479,
+    "share": 4483,
     "episodes": 224,
     "new": false,
     "boom": false,
@@ -20829,7 +20833,7 @@
     "scorers": null,
     "fav": 77000,
     "like": 228000,
-    "share": 875,
+    "share": 877,
     "episodes": 102,
     "new": true,
     "boom": false,
@@ -20901,7 +20905,7 @@
     "scorers": 3629,
     "fav": 185000,
     "like": 536000,
-    "share": 2459,
+    "share": 2460,
     "episodes": 130,
     "new": false,
     "boom": false,
@@ -20997,7 +21001,7 @@
     "scorers": 1322,
     "fav": 699000,
     "like": 2349000,
-    "share": 6309,
+    "share": 6310,
     "episodes": 153,
     "new": false,
     "boom": false,
@@ -21137,7 +21141,7 @@
     "heat": 48590000,
     "score": 7.6,
     "scorers": 962,
-    "fav": 316000,
+    "fav": 317000,
     "like": 1078000,
     "share": 6809,
     "episodes": 165,
@@ -21187,7 +21191,7 @@
     "scorers": 1644,
     "fav": 464000,
     "like": 1527000,
-    "share": 5149,
+    "share": 5151,
     "episodes": 104,
     "new": false,
     "boom": false,
@@ -21279,7 +21283,7 @@
     "scorers": 13000,
     "fav": 219000,
     "like": 677000,
-    "share": 5434,
+    "share": 5437,
     "episodes": 149,
     "new": false,
     "boom": false,
@@ -21375,7 +21379,7 @@
     "scorers": 1001,
     "fav": 263000,
     "like": 377000,
-    "share": 8546,
+    "share": 8547,
     "episodes": 83,
     "new": false,
     "boom": false,
@@ -21420,7 +21424,7 @@
     "heat": 48230000,
     "score": 9.4,
     "scorers": 34000,
-    "fav": 2348000,
+    "fav": 2349000,
     "like": 6904000,
     "share": 69000,
     "episodes": 121,
@@ -21514,7 +21518,7 @@
     "scorers": 869,
     "fav": 227000,
     "like": 591000,
-    "share": 1716,
+    "share": 1718,
     "episodes": 163,
     "new": false,
     "boom": false,
@@ -21538,7 +21542,7 @@
     "scorers": null,
     "fav": 80000,
     "like": 149000,
-    "share": 747,
+    "share": 748,
     "episodes": 234,
     "new": true,
     "boom": false,
@@ -21704,7 +21708,7 @@
     "scorers": null,
     "fav": 137000,
     "like": 547000,
-    "share": 2002,
+    "share": 2006,
     "episodes": 146,
     "new": false,
     "boom": false,
@@ -21728,7 +21732,7 @@
     "scorers": null,
     "fav": 36000,
     "like": 70000,
-    "share": 1825,
+    "share": 1827,
     "episodes": 103,
     "new": false,
     "boom": false,
@@ -21809,7 +21813,7 @@
     "ranks": {
      "search": 21
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/b175e4015958614c11122e2b5dc867d3~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/b175e4015958614c11122e2b5dc867d3~tplv-shrink:640:0.image"
    },
    "7719073522626087961": {
     "id": "7719073522626087961",
@@ -21833,7 +21837,7 @@
     "ranks": {
      "search": 22
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/132f09afea06b128f6b0f9f56a7a726a~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/132f09afea06b128f6b0f9f56a7a726a~tplv-shrink:640:0.image"
    },
    "7720307908612738072": {
     "id": "7720307908612738072",
@@ -21847,7 +21851,7 @@
     "score": null,
     "scorers": null,
     "fav": 23000,
-    "like": 73000,
+    "like": 77000,
     "share": 583,
     "episodes": 80,
     "new": true,
@@ -21872,7 +21876,7 @@
     "scorers": null,
     "fav": 53000,
     "like": 124000,
-    "share": 1088,
+    "share": 1089,
     "episodes": 67,
     "new": false,
     "boom": false,
@@ -21881,7 +21885,7 @@
     "ranks": {
      "search": 25
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/2ef4b09e6e2ba221331285988e7ea5e2~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/2ef4b09e6e2ba221331285988e7ea5e2~tplv-shrink:640:0.image"
    },
    "7720166677840677912": {
     "id": "7720166677840677912",
@@ -21894,7 +21898,7 @@
     "heat": 42670000,
     "score": null,
     "scorers": null,
-    "fav": 9598,
+    "fav": 9602,
     "like": 15000,
     "share": 160,
     "episodes": 102,
@@ -21905,7 +21909,7 @@
     "ranks": {
      "search": 28
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/ca32abd3c745950ad1475ebb30b387f6~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/ca32abd3c745950ad1475ebb30b387f6~tplv-shrink:640:0.image"
    },
    "7716829443578137624": {
     "id": "7716829443578137624",
@@ -21920,7 +21924,7 @@
     "scorers": 837,
     "fav": 338000,
     "like": 961000,
-    "share": 7956,
+    "share": 7960,
     "episodes": 255,
     "new": false,
     "boom": false,
@@ -21944,7 +21948,7 @@
     "scorers": null,
     "fav": 37000,
     "like": 63000,
-    "share": 1611,
+    "share": 1612,
     "episodes": 85,
     "new": false,
     "boom": false,
@@ -21967,7 +21971,7 @@
     "score": 8.0,
     "scorers": 220,
     "fav": 43000,
-    "like": 143000,
+    "like": 146000,
     "share": 601,
     "episodes": 180,
     "new": false,
@@ -21990,7 +21994,7 @@
     "heat": 43960000,
     "score": null,
     "scorers": null,
-    "fav": 7551,
+    "fav": 7557,
     "like": 10000,
     "share": 125,
     "episodes": 47,
@@ -22025,7 +22029,7 @@
     "ranks": {
      "search": 34
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/95e89a355268071facbd4c6d2ac9d7da~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/95e89a355268071facbd4c6d2ac9d7da~tplv-shrink:640:0.image"
    },
    "7719929196042013721": {
     "id": "7719929196042013721",
@@ -22064,7 +22068,7 @@
     "scorers": 322,
     "fav": 143000,
     "like": 458000,
-    "share": 2868,
+    "share": 2869,
     "episodes": 231,
     "new": false,
     "boom": false,
@@ -22073,7 +22077,7 @@
     "ranks": {
      "search": 38
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/dda4e3e86eeca7ea85ea7ad9e1525790~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/dda4e3e86eeca7ea85ea7ad9e1525790~tplv-shrink:640:0.image"
    },
    "7710877964476369982": {
     "id": "7710877964476369982",
@@ -22097,7 +22101,7 @@
     "ranks": {
      "search": 39
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/3f96d93f0d1e56930d3372eef89824bc~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/3f96d93f0d1e56930d3372eef89824bc~tplv-shrink:640:0.image"
    },
    "7715734348506336281": {
     "id": "7715734348506336281",
@@ -22112,7 +22116,7 @@
     "scorers": 249,
     "fav": 174000,
     "like": 568000,
-    "share": 3294,
+    "share": 3296,
     "episodes": 171,
     "new": false,
     "boom": false,
@@ -22169,7 +22173,7 @@
     "ranks": {
      "search": 42
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/e9f0a21547a45766f7072b843b321e4e~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/e9f0a21547a45766f7072b843b321e4e~tplv-shrink:640:0.image"
    },
    "7712803100154678296": {
     "id": "7712803100154678296",
@@ -22208,7 +22212,7 @@
     "scorers": null,
     "fav": 57000,
     "like": 73000,
-    "share": 534,
+    "share": 535,
     "episodes": 102,
     "new": true,
     "boom": false,
@@ -22217,7 +22221,7 @@
     "ranks": {
      "search": 44
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/6dc1281aa6537b1e817ac45c9b449643~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/6dc1281aa6537b1e817ac45c9b449643~tplv-shrink:640:0.image"
    },
    "7720194767610448921": {
     "id": "7720194767610448921",
@@ -22254,7 +22258,7 @@
     "heat": 43100000,
     "score": null,
     "scorers": null,
-    "fav": 6867,
+    "fav": 6869,
     "like": 21000,
     "share": 147,
     "episodes": 65,
@@ -22278,7 +22282,7 @@
     "heat": 42060000,
     "score": null,
     "scorers": null,
-    "fav": 3962,
+    "fav": 3968,
     "like": 8861,
     "share": 78,
     "episodes": 74,
@@ -22289,7 +22293,7 @@
     "ranks": {
      "search": 47
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/7d509b7bed00431b3ea61c184971bcaa~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/7d509b7bed00431b3ea61c184971bcaa~tplv-shrink:640:0.image"
    },
    "7703823496790428696": {
     "id": "7703823496790428696",
@@ -22313,7 +22317,7 @@
     "ranks": {
      "search": 48
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/b78d269047c2ffc88d3d8d78417dce1e~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/b78d269047c2ffc88d3d8d78417dce1e~tplv-shrink:640:0.image"
    },
    "7720259301775789118": {
     "id": "7720259301775789118",
@@ -22352,7 +22356,7 @@
     "scorers": 1386,
     "fav": 173000,
     "like": 361000,
-    "share": 4105,
+    "share": 4106,
     "episodes": 132,
     "new": false,
     "boom": false,
@@ -22361,7 +22365,7 @@
     "ranks": {
      "search": 54
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/0ede1027140e7b0b44552240d09dd669~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/0ede1027140e7b0b44552240d09dd669~tplv-shrink:640:0.image"
    },
    "7718620867223112766": {
     "id": "7718620867223112766",
@@ -22409,7 +22413,7 @@
     "ranks": {
      "search": 56
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/f2ecd1436a43d7598aa57b600f393cf9~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/f2ecd1436a43d7598aa57b600f393cf9~tplv-shrink:640:0.image"
    },
    "7717907764793592857": {
     "id": "7717907764793592857",
@@ -22433,7 +22437,7 @@
     "ranks": {
      "search": 57
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/0648a75ebffc4e07c350a4a8162ab894~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/0648a75ebffc4e07c350a4a8162ab894~tplv-shrink:640:0.image"
    },
    "7721676118851324953": {
     "id": "7721676118851324953",
@@ -22446,7 +22450,7 @@
     "heat": 44780000,
     "score": null,
     "scorers": null,
-    "fav": 7897,
+    "fav": 7900,
     "like": 20000,
     "share": 303,
     "episodes": 95,
@@ -22470,8 +22474,8 @@
     "heat": 41630000,
     "score": null,
     "scorers": null,
-    "fav": 5397,
-    "like": 9950,
+    "fav": 5402,
+    "like": 10000,
     "share": 102,
     "episodes": 61,
     "new": false,
@@ -22505,7 +22509,7 @@
     "ranks": {
      "search": 60
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/2f239de42fd13a0e51cc249f52514c9d~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/2f239de42fd13a0e51cc249f52514c9d~tplv-shrink:640:0.image"
    },
    "7720663010133412888": {
     "id": "7720663010133412888",
@@ -22531,7 +22535,7 @@
     "ranks": {
      "reserve": 1
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f2d436e4b97d518bcd3ae41849b0bc31~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=d925NDA2tcegP9F3nus%2FqRHYlqg%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f2d436e4b97d518bcd3ae41849b0bc31~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=ALFqXNj%2BR4%2BSIcLIQ5Z7oOw1VZM%3D"
    },
    "7720663010221493272": {
     "id": "7720663010221493272",
@@ -22557,7 +22561,7 @@
     "ranks": {
      "reserve": 2
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/03c647ff64a25950d678b31a5145a561~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=gIFX5ieT6LFDioN%2BLJtY4F3PC9I%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/03c647ff64a25950d678b31a5145a561~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=Q2rwQflY40cYJ5tgn2PxcAqGyYI%3D"
    },
    "7720262895140867097": {
     "id": "7720262895140867097",
@@ -22583,7 +22587,7 @@
     "ranks": {
      "reserve": 3
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e4f581eea2593ccc2b48c1801e7ec758~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=ri6XiyddBr%2BRDZWyCE5ljaq2pOs%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e4f581eea2593ccc2b48c1801e7ec758~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=gr0xVTk5pA97GznVBmIbV6sLaFU%3D"
    },
    "7721208803235990552": {
     "id": "7721208803235990552",
@@ -22609,7 +22613,7 @@
     "ranks": {
      "reserve": 4
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/5c21e526c041ff97a0e70659cce09ca3~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=UdtnvHndy0s2CjiRJzmWV6JZA7k%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/5c21e526c041ff97a0e70659cce09ca3~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=4EKav0HTPXUk4lnz%2BQ%2B%2Fzz1Ay1Q%3D"
    },
    "7717568104229784600": {
     "id": "7717568104229784600",
@@ -22635,7 +22639,7 @@
     "ranks": {
      "reserve": 5
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2f235c599fc36a0f1ac9a6302ee20427~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=5FCsMfFhkhlcI4hWohuq29Zv4X8%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2f235c599fc36a0f1ac9a6302ee20427~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=WIC5xKIkefiRHjJgzFfSR7q15lA%3D"
    },
    "7718616490752085017": {
     "id": "7718616490752085017",
@@ -22661,7 +22665,7 @@
     "ranks": {
      "reserve": 6
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/0e93fae5f385fc057919a21289b2edb2~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=aDwiOzIrcZG4Wlu0J1qJWKVDvZU%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/0e93fae5f385fc057919a21289b2edb2~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=fQ6MNOam0RSzS8%2F%2BI9tTYLRnBT0%3D"
    },
    "7704633300471516185": {
     "id": "7704633300471516185",
@@ -22687,7 +22691,7 @@
     "ranks": {
      "reserve": 7
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d2dbd86d5302ad3b0f727f7c2119d5c7~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=5RgWKHRYgJkZDP8bsjHFEt9%2FjLg%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d2dbd86d5302ad3b0f727f7c2119d5c7~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=gvn0je64iltAMphRXFetyuqQ%2Fnc%3D"
    },
    "7718788359488818238": {
     "id": "7718788359488818238",
@@ -22713,7 +22717,7 @@
     "ranks": {
      "reserve": 8
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d9133dcd714c81cfc1aa9ce64655bf98~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=rPeIs2c7t%2F%2BfMyg0RsU9hC4RtyI%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d9133dcd714c81cfc1aa9ce64655bf98~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=Pl793XntCyVTkRWhqYN728RF0WA%3D"
    },
    "7715738575093894206": {
     "id": "7715738575093894206",
@@ -22739,7 +22743,7 @@
     "ranks": {
      "reserve": 9
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9ea2bdaa709f3c9e8e094252965b9ced~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=s%2FKe6Pn6IaVWFS6YHI0QBJ48NKk%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9ea2bdaa709f3c9e8e094252965b9ced~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=OKo493ePsH14BJgkMfkrLb6r6S4%3D"
    },
    "7720938186993585177": {
     "id": "7720938186993585177",
@@ -22765,7 +22769,7 @@
     "ranks": {
      "reserve": 10
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ddca4ab548ca09a830d1cf55f8bf4906~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=TDvAaIJY5EV6u7tUzYTNy2kbdOU%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ddca4ab548ca09a830d1cf55f8bf4906~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=4FHiMD%2B7mxVkzIP%2BynexWq6AAkI%3D"
    },
    "7704150894765411352": {
     "id": "7704150894765411352",
@@ -22791,7 +22795,7 @@
     "ranks": {
      "reserve": 11
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2498096b3f82965468482d1c0d6672bd~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=TPWOdbcuhCBvZn1aDxJw1CVL%2Bf8%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2498096b3f82965468482d1c0d6672bd~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=AGDBecrp%2FbVzWCk9OKN9KI1O3zU%3D"
    },
    "7710451894090468376": {
     "id": "7710451894090468376",
@@ -22817,7 +22821,7 @@
     "ranks": {
      "reserve": 12
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f0d3da1b0c986c4a5c396821737299c0~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=ai0UXOMiOuKNQCtWtRJIPCqpeEg%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f0d3da1b0c986c4a5c396821737299c0~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=kjzCQeJLDnDpUdHveJ8SSLdFqaQ%3D"
    },
    "7721044365279235134": {
     "id": "7721044365279235134",
@@ -22843,7 +22847,7 @@
     "ranks": {
      "reserve": 13
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/5f4c82e36cea63980f0a2af42df7c919~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=ISrN7y4HNwPttVUIZfD%2B8ItVA0w%3D"
+    "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/5f4c82e36cea63980f0a2af42df7c919~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=Eiv5OBGc6gF7M95maQk9%2BlYKWmo%3D"
    },
    "7702453388994153496": {
     "id": "7702453388994153496",
@@ -22869,7 +22873,7 @@
     "ranks": {
      "reserve": 14
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6169b80a7cbcd5c48f0bee0a6daabe67~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=9k9FCJ6WtTBEkUHnqz5XTngbefg%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6169b80a7cbcd5c48f0bee0a6daabe67~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=PEz7Tcyf93WghL1T9zqwv23405M%3D"
    },
    "7720620765128707097": {
     "id": "7720620765128707097",
@@ -22895,7 +22899,7 @@
     "ranks": {
      "reserve": 15
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/47a68132cd48b6b287bb302e3ceb9296~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=EjNCRjlvnINTLifMtRg3NdtmJg8%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/47a68132cd48b6b287bb302e3ceb9296~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=bn7abaaPwO94fwQIZcEfAxur4xw%3D"
    },
    "7715377736788741182": {
     "id": "7715377736788741182",
@@ -22921,7 +22925,7 @@
     "ranks": {
      "reserve": 16
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7789c9f274b3280fa0d47ac02830cc2e~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=HUwAUw9KlKDTadk7VWm7QzhrSeY%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7789c9f274b3280fa0d47ac02830cc2e~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=S9EIaTFnww2XajpWfWEbdWZ%2Fvsc%3D"
    },
    "7720599143214746648": {
     "id": "7720599143214746648",
@@ -22947,7 +22951,7 @@
     "ranks": {
      "reserve": 17
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d4ea90cd1ffe767add5524279f844384~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=PY2T%2B9ae6jBRYrLDLi5DGNTuazk%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d4ea90cd1ffe767add5524279f844384~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=a1EIhBzZ6vh54Y3dlqHC0LwP5oA%3D"
    },
    "7713815453797190681": {
     "id": "7713815453797190681",
@@ -22973,7 +22977,7 @@
     "ranks": {
      "reserve": 18
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/8d5b4c9b6c89570177872ceac2f73b27~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=fmB2lfR65ABhjrOUr%2FACwHPwPkw%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/8d5b4c9b6c89570177872ceac2f73b27~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=fNwyfrk86VecCxbn1leLtDYJP2g%3D"
    },
    "7719403635230133273": {
     "id": "7719403635230133273",
@@ -22993,13 +22997,13 @@
     "new": false,
     "boom": false,
     "desc": "在人人觉醒本命天赋的奇幻世界，少年尽飞尘觉醒罕见的高阶天赋，自此备受各方关注。他进入顶尖书院求学，结识一众同辈天骄，在历练竞赛与秘境探索中磨砺自我。面对潜藏的危机与多方博弈，少年坚守本心，和伙伴并肩前行，在一次次考验中收获成长与珍贵情谊。",
-    "reserve": 2016000,
+    "reserve": 2018000,
     "expect": 9448000,
     "online": "预计1月10日上线",
     "ranks": {
      "reserve": 19
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d71eb12a5868a86c03f0f776bdb9d20b~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=TyezfA45%2FEOBHYoHlXqRlU4eBuE%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d71eb12a5868a86c03f0f776bdb9d20b~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=unJyW68OCYuICaWmBDuj9E%2F3Gzc%3D"
    },
    "7713556226553941017": {
     "id": "7713556226553941017",
@@ -23025,7 +23029,7 @@
     "ranks": {
      "reserve": 20
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d88f4f423f819469fda52c724fa3b26f~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=d41DBgWHnIhWJSi9UcQ%2FbeZnNFc%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d88f4f423f819469fda52c724fa3b26f~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=dExxgHa3X33EbO6z5qaj5eBsfw4%3D"
    },
    "7714561955771468862": {
     "id": "7714561955771468862",
@@ -23051,7 +23055,7 @@
     "ranks": {
      "reserve": 21
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/36f8562c650d03405d513a975cf380e7~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=OW3vI%2B1XTCXiqhpccujGcqk12BM%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/36f8562c650d03405d513a975cf380e7~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=VVYPiJZIn2f0eNmrFh845YUwZcw%3D"
    },
    "7717942927573388312": {
     "id": "7717942927573388312",
@@ -23064,7 +23068,7 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 121,
+    "fav": 123,
     "like": null,
     "share": null,
     "episodes": null,
@@ -23077,7 +23081,7 @@
     "ranks": {
      "reserve": 22
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4fe569a9192a3543e3963109e2d8be81~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=6u35aMylf5VztlQzrtX%2F%2BR1IaMg%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4fe569a9192a3543e3963109e2d8be81~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803384960&x-signature=LgmrlfAWSJZrZ85W2qCmFtqmEzU%3D"
    },
    "7718069843617909785": {
     "id": "7718069843617909785",
@@ -23090,7 +23094,7 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 155,
+    "fav": 157,
     "like": null,
     "share": null,
     "episodes": null,
@@ -23103,7 +23107,7 @@
     "ranks": {
      "reserve": 23
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/af6e223083ec5aa9d1688845ad1d46c7~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=f67T35%2BhNravHlDawgZQTlGBs40%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/af6e223083ec5aa9d1688845ad1d46c7~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=yIkJC9h3oZZAgkZmy1oCEHJOi0Y%3D"
    },
    "7719154496340773912": {
     "id": "7719154496340773912",
@@ -23129,7 +23133,7 @@
     "ranks": {
      "reserve": 24
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/b1337d9383a209a01571eff16dd8ad92~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=rQJAKPHX5an0ClNioSkKx0e0B5M%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/b1337d9383a209a01571eff16dd8ad92~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=0qigXcUZiCJOyFmYG0oB5bHvss8%3D"
    },
    "7717999142936513561": {
     "id": "7717999142936513561",
@@ -23155,7 +23159,7 @@
     "ranks": {
      "reserve": 25
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/c9ae0014bf064f396c3b238abe424411~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=ky6W6IOvxE5EzVSNA%2FtYHUqGaWA%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/c9ae0014bf064f396c3b238abe424411~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=jD44CIjERmRZvqwdjEdqEcW7WvI%3D"
    },
    "7580194086003428376": {
     "id": "7580194086003428376",
@@ -23181,7 +23185,7 @@
     "ranks": {
      "reserve": 26
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6cfcf0d32788ebf0ff6029f7edf24567~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=6cRq7KrIkzNim%2Fld5ZrnmVfHg9A%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6cfcf0d32788ebf0ff6029f7edf24567~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=31buNO26%2FpSCLYFPfn%2FgXZnVm1U%3D"
    },
    "7682240641257983000": {
     "id": "7682240641257983000",
@@ -23207,7 +23211,7 @@
     "ranks": {
      "reserve": 27
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/c71fbe64fe6e292763c8141623c213cb~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=uE1pGcUWqVMmUSKuPgbV2orDSSc%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/c71fbe64fe6e292763c8141623c213cb~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=9M9NRzNyRalCaKTOxxImkk7FPco%3D"
    },
    "7717304871895960638": {
     "id": "7717304871895960638",
@@ -23220,7 +23224,7 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 425,
+    "fav": 428,
     "like": null,
     "share": null,
     "episodes": null,
@@ -23233,14 +23237,14 @@
     "ranks": {
      "reserve": 28
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/29af734e78beaf27f466d1de1516efaf~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=nwv%2BnGqJrWcvA0cHc6kU47apb9o%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/29af734e78beaf27f466d1de1516efaf~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=wR67EI29M9EIlpEFSRAZ%2B%2FdwRbg%3D"
    },
    "7681870746871663640": {
     "id": "7681870746871663640",
     "name": "他深情侵入2",
     "form": "真人剧",
     "tags": [
-     "重生"
+     "都市爱情"
     ],
     "cast": "王小亿 · 沉思",
     "heat": null,
@@ -23259,7 +23263,7 @@
     "ranks": {
      "reserve": 29
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/898103a1c8af81f8c107279f59d25682~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=CXAPsrE39Ojkvi6rx8amat3M7RQ%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/898103a1c8af81f8c107279f59d25682~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=%2FMCCgY6YTNRsb9n3kKWaaeiIWk4%3D"
    },
    "7712340773387111448": {
     "id": "7712340773387111448",
@@ -23272,7 +23276,7 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 285,
+    "fav": 286,
     "like": null,
     "share": null,
     "episodes": null,
@@ -23285,7 +23289,7 @@
     "ranks": {
      "reserve": 30
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/79c7dfb19779cbbb55d91fa9ab37a1f9~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=Jo9KdC3U096dtmsFQhJVgopWB3Q%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/79c7dfb19779cbbb55d91fa9ab37a1f9~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=CuWgJNsLIqO2%2Fbn4NbAwr2DaQo4%3D"
    },
    "7692352470437088318": {
     "id": "7692352470437088318",
@@ -23311,7 +23315,7 @@
     "ranks": {
      "reserve": 31
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/867c8b2110d81fde33ab51baba489081~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=gdwAnRAAgUIanXwxmYXSQGN4WTw%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/867c8b2110d81fde33ab51baba489081~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=oP5c9RVy%2Fj6o%2Fl%2F4Rcq6yALeli0%3D"
    },
    "7712731196324580414": {
     "id": "7712731196324580414",
@@ -23337,7 +23341,7 @@
     "ranks": {
      "reserve": 32
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a5c0808c8bd673dec1a6e48222344773~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=xOgR1M28QWctYDFszRMIW8qMFxA%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a5c0808c8bd673dec1a6e48222344773~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=EbkkKg%2FJOwv%2BlF99ne6mqJ%2BsHz4%3D"
    },
    "7719161469383756824": {
     "id": "7719161469383756824",
@@ -23363,7 +23367,7 @@
     "ranks": {
      "reserve": 33
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f1b9a58979dc2691ccb3482a6c93ff0d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=yjBmE9PzmY7cT%2FltISXQ%2BeIEZUM%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f1b9a58979dc2691ccb3482a6c93ff0d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=3zF6yhLu8lwsuB6ejABzoQvxHpE%3D"
    },
    "7720566820897311768": {
     "id": "7720566820897311768",
@@ -23389,7 +23393,7 @@
     "ranks": {
      "reserve": 34
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/5ee451799edd35fe31f7bffbfaa5a5bc~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=IYAtrojWCA3NV%2Fu3pl0Wq%2BATMtQ%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/5ee451799edd35fe31f7bffbfaa5a5bc~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=Z%2FbS0xee2%2FdfhQPim3PesIax3Y8%3D"
    },
    "7719074960399928344": {
     "id": "7719074960399928344",
@@ -23402,7 +23406,7 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 62,
+    "fav": 63,
     "like": null,
     "share": null,
     "episodes": null,
@@ -23415,7 +23419,7 @@
     "ranks": {
      "reserve": 35
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/818febd1af7a6ae44366aa4d152af7ea~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=umMVZNWzud6dlwPIPbXol4IMHYQ%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/818febd1af7a6ae44366aa4d152af7ea~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=qhaHONOAWZARq5idWSjW2I1%2BY8c%3D"
    },
    "7713928424519126040": {
     "id": "7713928424519126040",
@@ -23428,7 +23432,7 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 311,
+    "fav": 314,
     "like": null,
     "share": null,
     "episodes": null,
@@ -23441,7 +23445,7 @@
     "ranks": {
      "reserve": 36
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e1b74416b8f75b8cebbf3b37e378c085~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=3szr7Jzxd4%2BydFgn2MCR%2FOmcFu0%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e1b74416b8f75b8cebbf3b37e378c085~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=5dRP6mkO2u4rm3pLbSfCTeA82ME%3D"
    },
    "7644926786777648190": {
     "id": "7644926786777648190",
@@ -23467,7 +23471,7 @@
     "ranks": {
      "reserve": 37
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a6a797e485431e27d0169d258cf4b31a~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=hagw%2FHVEXbvVz%2F%2FJpqKVq8OoxHU%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a6a797e485431e27d0169d258cf4b31a~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=gH%2BZV%2BIlASLaoYFtU3dCFHjAzZw%3D"
    },
    "7709433318336384025": {
     "id": "7709433318336384025",
@@ -23493,7 +23497,7 @@
     "ranks": {
      "reserve": 38
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/fdf0a7eb033a49539df7e90cd420b2d9~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=Zi7WAIlvUdyo3Lg3v5jZLqnmuDo%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/fdf0a7eb033a49539df7e90cd420b2d9~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=eqeyoPMrlkSLBwnzQBhwd5Ch1o8%3D"
    },
    "7720885999231847448": {
     "id": "7720885999231847448",
@@ -23506,7 +23510,7 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 154,
+    "fav": 157,
     "like": null,
     "share": null,
     "episodes": null,
@@ -23519,7 +23523,7 @@
     "ranks": {
      "reserve": 39
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/0f161e7fa8ede12421dec2f6127ee66b~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=yAjU78o8aOLPeNeTMLq2il2%2Fpqk%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/0f161e7fa8ede12421dec2f6127ee66b~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=p9vQjYhnBIE6Ef4u3MeTQGMEh0U%3D"
    },
    "7721757236325780504": {
     "id": "7721757236325780504",
@@ -23539,13 +23543,13 @@
     "new": false,
     "boom": false,
     "desc": "林羊觉醒了预言家和战士双重身份，和队友们通关了《消逝之岛》副本，来到了《搏击俱乐部》副本，在这里，林羊揭开了坏人的阴谋，离世界的真相更近了一步。可是，林羊左侧额头上那个突出的黑色羊角是怎么回事？镜子中另一个声音又是什么东西？所幸，林羊还保有理智，这一次，他还是能够带领众人识破伪装、闯过险关。最终在绝境中凝聚信任与勇气，拼出一条向生之路。",
-    "reserve": 1360000,
+    "reserve": 1361000,
     "expect": 8912000,
     "online": "预计1月3日上线",
     "ranks": {
      "reserve": 40
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/854bb486c07fce9cc225e465fe20255e~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=QxLgYiqunIeZsJHgBBcQ8d%2Fth8A%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/854bb486c07fce9cc225e465fe20255e~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=C4d8%2BYGtPRmRoCHkIePU6sNuwmM%3D"
    },
    "7719904036870179864": {
     "id": "7719904036870179864",
@@ -23571,7 +23575,7 @@
     "ranks": {
      "reserve": 41
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/44f9f5ecdf9fe7fe55d51dd0c162e027~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=UsQ1n%2FFDanBEdGiUmF6QYDC6%2Fp0%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/44f9f5ecdf9fe7fe55d51dd0c162e027~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=9NIpNITdKzw3gPTHusTyyvBUIgo%3D"
    },
    "7721253905249602622": {
     "id": "7721253905249602622",
@@ -23597,7 +23601,7 @@
     "ranks": {
      "reserve": 42
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9c44a1f7c62932f3bb504bad338bce1d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=4lGtOE6SJ%2BREEO7SNQ1prWSRsXE%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9c44a1f7c62932f3bb504bad338bce1d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=KC9Z1%2FvsDCtCPHMZr81U6rqXOrQ%3D"
    },
    "7719048273096346686": {
     "id": "7719048273096346686",
@@ -23623,7 +23627,7 @@
     "ranks": {
      "reserve": 43
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/fff1060b022481c8494fb9266dfa6c24~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=sKFrWZT%2FOaLa5fOVSzRQleGTNZo%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/fff1060b022481c8494fb9266dfa6c24~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=qKeqSzdiSaw25AYrxVYtKa8vLJk%3D"
    },
    "7718711733808090137": {
     "id": "7718711733808090137",
@@ -23649,7 +23653,7 @@
     "ranks": {
      "reserve": 44
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e834191399acf5b806108acdcfd30d36~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=o4XsWIY5VD%2BILdgw0NSjOYu2TlE%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e834191399acf5b806108acdcfd30d36~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=X8QBQ4toU2%2FKy9RUZxPim3GYAyU%3D"
    },
    "7645156562029251609": {
     "id": "7645156562029251609",
@@ -23675,7 +23679,7 @@
     "ranks": {
      "reserve": 45
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7e1980fcc23f1980d205a2552a453e19~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=oDshL%2BkAKL8ihND05e0aNWwnL%2BA%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7e1980fcc23f1980d205a2552a453e19~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=2ooZ9gOkDPAAFNNR3NNfOYkPRNw%3D"
    },
    "7718300546980924441": {
     "id": "7718300546980924441",
@@ -23701,7 +23705,7 @@
     "ranks": {
      "reserve": 46
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6b5bc0910807825c211f6d315c27378c~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=OeKbUMVQdo%2BoalcnO5LpA%2BgnqSo%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6b5bc0910807825c211f6d315c27378c~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=LUBLhymrGOlBCxkDc1K5ows8MvE%3D"
    },
    "7720202766466960408": {
     "id": "7720202766466960408",
@@ -23721,13 +23725,13 @@
     "new": false,
     "boom": false,
     "desc": "唐晓一心经营自己的电子加工厂，努力为家人创造更好的生活。婚后，她与丈夫凌琛在柴米油盐中渐渐走近，却因消费观念不同产生矛盾。一场突如其来的车祸，打破了两人的冷战，也让彼此更加珍惜这份感情。随着误会逐渐消解，凌琛主动承担家庭责任，唐晓也勇敢迎接事业上的新挑战。两个原本生活轨迹截然不同的人，在相互理解与扶持中，携手书写属于他们的温暖人生。",
-    "reserve": 260000,
+    "reserve": 261000,
     "expect": 8802000,
     "online": "即将上线",
     "ranks": {
      "reserve": 47
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/cf0b48685a3b61b575163330195e2f80~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=a4Bbb3tmndnmcN7L%2FCL2BBjtJmM%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/cf0b48685a3b61b575163330195e2f80~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=Wp8cHEskr3reYyod2ahkSD1xC5Q%3D"
    },
    "7718988983652322328": {
     "id": "7718988983652322328",
@@ -23753,7 +23757,7 @@
     "ranks": {
      "reserve": 48
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/1e8b431d06d515222880ca3938c4e1d2~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=hriYQexlEkDhN3QAZva13fAOxcA%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/1e8b431d06d515222880ca3938c4e1d2~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=R%2FA3Swcoyx9BW3ZRNiVJYKjuwbM%3D"
    },
    "7673410590169107480": {
     "id": "7673410590169107480",
@@ -23779,7 +23783,7 @@
     "ranks": {
      "reserve": 49
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7ba5b956f7c5065b2a49318a817fcf3e~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=iz04vSd4Vl78iVEAAjoaubWGLgM%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7ba5b956f7c5065b2a49318a817fcf3e~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=hQ0yFhduEmBvXa66ljrLAmvf1rk%3D"
    },
    "7629291414496496664": {
     "id": "7629291414496496664",
@@ -23805,7 +23809,7 @@
     "ranks": {
      "reserve": 50
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/896422a37af8fba6bf1bbb2221d20c91~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=jPdlrsxU1q8mcX8tuqzG8ES2cTc%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/896422a37af8fba6bf1bbb2221d20c91~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=PuREx9NMM98KuB2a7MSJW5zJ24s%3D"
    },
    "7710230447271201816": {
     "id": "7710230447271201816",
@@ -23825,13 +23829,13 @@
     "new": false,
     "boom": false,
     "desc": "只想合理作死回现代当首富的靖安王李承泽，携证回京，却惊闻父皇被废，昭王篡位，自己更成了举国通缉的逆贼。他率百余亲卫直冲京城，迎战龙虎军，却遭叛党以母妃性命相逼。城门紧闭，宫中危急，他转走昔日密道潜入京城，誓要掀翻这群乱臣贼子。",
-    "reserve": 2631000,
+    "reserve": 2632000,
     "expect": 8759000,
     "online": "预计1月1日上线",
     "ranks": {
      "reserve": 51
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/54cad99dec220648b566db416c34d232~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=W2i%2FhdqtQDJM8VUJeKTZXvmTD0w%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/54cad99dec220648b566db416c34d232~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=6QCZTKMiSlhvIDFJDf95b9oG%2FVk%3D"
    },
    "7722044325202234393": {
     "id": "7722044325202234393",
@@ -23857,7 +23861,7 @@
     "ranks": {
      "reserve": 52
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/add34f8ca3ee01710a8c3fa67cef0f9c~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=kGsLIdKk1b69ts4Np1RCTsxiIv8%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/add34f8ca3ee01710a8c3fa67cef0f9c~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=pmu1e291lb25icLe%2BQTn5q%2FG684%3D"
    },
    "7719739414682848281": {
     "id": "7719739414682848281",
@@ -23883,7 +23887,7 @@
     "ranks": {
      "reserve": 53
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f6ee798f681abb9acefb3282d58c659f~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=8iuPkR12BTM8GHRm4wp0N8ohHI0%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f6ee798f681abb9acefb3282d58c659f~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=A2ZmPCpvPxnBha0HTnQmpiGmweo%3D"
    },
    "7719855521028656152": {
     "id": "7719855521028656152",
@@ -23909,7 +23913,7 @@
     "ranks": {
      "reserve": 54
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ad213e6e7bf38a64aa37f5f5fec184e8~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=lfoaYiv%2BjcPTjXQnxkkHh86BlA8%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ad213e6e7bf38a64aa37f5f5fec184e8~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=EkxgdNxnrvzptsM2eF9o%2BiGdz8Q%3D"
    },
    "7684202301065546814": {
     "id": "7684202301065546814",
@@ -23935,7 +23939,7 @@
     "ranks": {
      "reserve": 55
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/c7dccb26d4af6c7cec4e3c10cd41df88~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=Xcv7mEAmADnXodFpmVtNNH0N%2B44%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/c7dccb26d4af6c7cec4e3c10cd41df88~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803384478&x-signature=4yaY3Nay3%2BPMgFHskyX4HE%2FmxG0%3D"
    },
    "7696018525042789438": {
     "id": "7696018525042789438",
@@ -23961,7 +23965,7 @@
     "ranks": {
      "reserve": 56
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/81215bd50fb8af7914099ec18005ea9d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=t82Rirtpn58TXGIgdeKFDpXR2mM%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/81215bd50fb8af7914099ec18005ea9d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=3JOoADmQBb%2B47svEv9KJmdz0wY4%3D"
    },
    "7716548802831715353": {
     "id": "7716548802831715353",
@@ -23987,7 +23991,7 @@
     "ranks": {
      "reserve": 57
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/302f87dc62964ad9f7ad7b00a008a19d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=DlwS9ypq8GrmtHB3CU7MfIt6wgc%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/302f87dc62964ad9f7ad7b00a008a19d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=t90OHhjz1NeBgYcKAfBTBMbfdn4%3D"
    },
    "7663315339647667224": {
     "id": "7663315339647667224",
@@ -24013,7 +24017,7 @@
     "ranks": {
      "reserve": 58
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/fe28e8ec1935d97bf24649c942b611c0~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=27pQd6iO5i33f8%2FmTRi2R%2B0kXx8%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/fe28e8ec1935d97bf24649c942b611c0~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=T2CLYIlidOHjuS7wbgQ99sLbrF4%3D"
    },
    "7701979466028813336": {
     "id": "7701979466028813336",
@@ -24039,7 +24043,7 @@
     "ranks": {
      "reserve": 59
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e0faaa915f8d9da3ebfb2869545133e7~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=%2Fl%2Fjo0ifyw3PHMbOJG482W9qYR8%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e0faaa915f8d9da3ebfb2869545133e7~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=jw5qcX5Xt02ovS%2F1JewtnccKmFQ%3D"
    },
    "7722006956705057817": {
     "id": "7722006956705057817",
@@ -24059,13 +24063,13 @@
     "new": false,
     "boom": false,
     "desc": "非遗传承人秦玉，因在非遗节目表演中扮演雷祖，意外召来九天雷声普化天尊显圣，诛灭树妖，拯救城市危机。749局为之震惊，一番调查下却没有找到幕后英雄。后来，秦玉在直播表演中接连帮助749局完成任务，真相逐渐曝光，当人类面临妖魔危局，秦玉挺身而出，宁死也要守护人类安危。",
-    "reserve": 937000,
+    "reserve": 942000,
     "expect": 8699000,
     "online": "预计1月上线",
     "ranks": {
      "reserve": 60
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d2526ddf49980f1b0531f9668c058d3d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=z4Ei4TT1FSz9oVfk%2B8X67U2b1YI%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d2526ddf49980f1b0531f9668c058d3d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=rE6qnU8G4tiApJIIdiJmkog%2Ftss%3D"
    },
    "7707110935252454462": {
     "id": "7707110935252454462",
@@ -24091,7 +24095,7 @@
     "ranks": {
      "reserve": 61
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9207c7f2f803ab5ed08736283dad68b1~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=NmonXeOYnXL55Qo2qANSRAejq6A%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9207c7f2f803ab5ed08736283dad68b1~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=PNcm4YUzjAiLCOvHsViJqe3W%2FV4%3D"
    },
    "7720229094859754520": {
     "id": "7720229094859754520",
@@ -24111,13 +24115,13 @@
     "new": false,
     "boom": false,
     "desc": "长江之畔，进化者联合峰会即将召开。面对外部势力的重重压力，苏休放下与进化者管理局的过往分歧，受邀代表大夏出席峰会。面对四项不平等条约，他坚定立场，维护家园的尊严与百姓的权益。峰会过后，神秘遗迹现世，各方势力纷纷介入，新的危机悄然降临。尽管自身异能面临失控的风险，苏休依然坚守初心，启动“桃花源计划”，为普通人寻找安身之所。他始终相信，拥有力量的意义，在于守护每一个平凡而珍贵的生命。",
-    "reserve": 845000,
+    "reserve": 846000,
     "expect": 8667000,
     "online": "预计12月31日上线",
     "ranks": {
      "reserve": 62
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/cbb5d7cb76e16a3670bd09ebb5f23ea3~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=K1n0uKZ%2Bpe3JF1iMv7gTqIENfxM%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/cbb5d7cb76e16a3670bd09ebb5f23ea3~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=I0JP5QF%2F9JWqUnbCDTDEi%2B1Ezoo%3D"
    },
    "7717310492913454104": {
     "id": "7717310492913454104",
@@ -24143,7 +24147,7 @@
     "ranks": {
      "reserve": 63
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a7cedca882627e3e6b0e1493a7cde62e~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=ZFgaL7cc8j7LJDtVZ83uQT32UIM%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a7cedca882627e3e6b0e1493a7cde62e~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=%2FZxUWgfOMi1L8w0z%2FXO7MvUdjRw%3D"
    },
    "7642557923725413400": {
     "id": "7642557923725413400",
@@ -24169,7 +24173,7 @@
     "ranks": {
      "reserve": 64
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/b58b0c8397fbce42bded2a452eac26b0~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=qD7bCb5sLad2AoX2KW1D%2BA0qkw8%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/b58b0c8397fbce42bded2a452eac26b0~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=pGJ9m3SMgFn09FqdSRQcM1X9KCc%3D"
    },
    "7719532466867817496": {
     "id": "7719532466867817496",
@@ -24195,7 +24199,7 @@
     "ranks": {
      "reserve": 65
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/70f6fa3f44e7faf036e42e1e265db8a5~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=VDggM2pxajvT0wQZCY%2FbItAuQr0%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/70f6fa3f44e7faf036e42e1e265db8a5~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=2EqOa413HuqPHsRcfRidIFiNVfA%3D"
    },
    "7718300546683112473": {
     "id": "7718300546683112473",
@@ -24221,7 +24225,7 @@
     "ranks": {
      "reserve": 66
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4a9e7983db10c43f27d98e54db039bb2~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=tDv7tCHhvyBjCZ7PqEnCI17ogoM%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4a9e7983db10c43f27d98e54db039bb2~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=csETZJgN%2BEaFW%2FmCi3%2F5zWsQ7zs%3D"
    },
    "7719116424274250777": {
     "id": "7719116424274250777",
@@ -24247,7 +24251,7 @@
     "ranks": {
      "reserve": 67
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7b497ff7baa1c9faf45fe706bed34c0a~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=xfTps6U53aB0GTpJzZrLFKXJjPg%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7b497ff7baa1c9faf45fe706bed34c0a~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=ZM1Lr7pYaVHmj6Ir%2Fy0H%2FlYRack%3D"
    },
    "7717924006137252888": {
     "id": "7717924006137252888",
@@ -24273,7 +24277,7 @@
     "ranks": {
      "reserve": 68
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/63f6925468df91786b18bf0200ec9742~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=JljjKLpOPUR%2FtWZesgo%2FZ7rX5yk%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/63f6925468df91786b18bf0200ec9742~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=Uxolbs3Bv%2F1kvvtGvkS4vEekzX0%3D"
    },
    "7720961510595382296": {
     "id": "7720961510595382296",
@@ -24299,7 +24303,7 @@
     "ranks": {
      "reserve": 69
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/dfb908898e65eb2e4a441e26b936ba84~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=ypWf64dWOqJyr%2FIXMmGIx%2FqCPUQ%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/dfb908898e65eb2e4a441e26b936ba84~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=OjXbQ92gHxq52zXk%2FO%2B4aWzft48%3D"
    },
    "7717582550234844222": {
     "id": "7717582550234844222",
@@ -24325,7 +24329,7 @@
     "ranks": {
      "reserve": 70
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/49e8b46340da5218047b6e47683cba08~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=OQUlnKD%2FKuHkiC%2B7x1IN8C4oks0%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/49e8b46340da5218047b6e47683cba08~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=7iK82JJl5MvHOJNi4P1sMzQTY5w%3D"
    },
    "7699794424569547801": {
     "id": "7699794424569547801",
@@ -24351,7 +24355,7 @@
     "ranks": {
      "reserve": 71
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/20ef756adcb2d8a41225554b7b4ceb1c~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=3ZDNKa4loa24WJV%2B9CpQ2MU0SLw%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/20ef756adcb2d8a41225554b7b4ceb1c~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=g2vU0aBTUHqtxd%2FKmllv9y%2FdBJU%3D"
    },
    "7709033759630167102": {
     "id": "7709033759630167102",
@@ -24377,7 +24381,7 @@
     "ranks": {
      "reserve": 72
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ca832a5f088613ae54bc8660f178a30b~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=htOnY0tbu4qPSOyfiJjSc0ixBfg%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ca832a5f088613ae54bc8660f178a30b~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=4PLcjvS98gxHocWzQ9ftrLFWv%2BU%3D"
    },
    "7720937301710212120": {
     "id": "7720937301710212120",
@@ -24403,7 +24407,7 @@
     "ranks": {
      "reserve": 73
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/56e48d986479857077ee23cb5ddbc06a~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=Oa5S2%2BrpX2miXY7cExDcCMPqnSA%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/56e48d986479857077ee23cb5ddbc06a~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=PuV9ZdHzyDzySDE26RlS%2FRZF6Xc%3D"
    },
    "7713053881055333401": {
     "id": "7713053881055333401",
@@ -24427,7 +24431,7 @@
     "ranks": {
      "reserve": 74
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4dc783f3520ec019f1929c2bfefe41fe~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=Umws2CHT%2BvFdT0N0POVoW7JAxns%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4dc783f3520ec019f1929c2bfefe41fe~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=IxeQ23tYCvbW31rVeUQ8yOnJnEQ%3D"
    },
    "7705321814989229080": {
     "id": "7705321814989229080",
@@ -24453,7 +24457,7 @@
     "ranks": {
      "reserve": 75
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7f86b45aeeae4d16db26541e577176f6~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=X%2B4l4CBY%2FDTU7X8cOjBmgT%2FmfMY%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7f86b45aeeae4d16db26541e577176f6~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=mnp2IWAddujBpDP4VeyRS5TKgpo%3D"
    },
    "7714693443720580121": {
     "id": "7714693443720580121",
@@ -24479,7 +24483,7 @@
     "ranks": {
      "reserve": 76
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/11678f2f1765e73b4962c538cd7fca43~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=uEr9QogJK9S6QwmQAXKipHrddz0%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/11678f2f1765e73b4962c538cd7fca43~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385007&x-signature=msXAAgXWwxl7Ljnqq7DvhqCC4Vg%3D"
    },
    "7714527062710570008": {
     "id": "7714527062710570008",
@@ -24505,7 +24509,7 @@
     "ranks": {
      "reserve": 77
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f137b0b6e11fb8dff8e222f06554a0ed~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=zbNzpnohJkxJWL4l4cn3WQZMhrI%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f137b0b6e11fb8dff8e222f06554a0ed~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=xED%2FXht8MtF4Sad28uGpGfYw2A0%3D"
    },
    "7697269708201937944": {
     "id": "7697269708201937944",
@@ -24531,7 +24535,7 @@
     "ranks": {
      "reserve": 78
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2b6630fec036e918bd4adb9016bfa4ec~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=dw2a6jWTrBwopL3dUwHJXmMKZAU%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2b6630fec036e918bd4adb9016bfa4ec~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=JIEDgOgoGyGP0ug%2FjIPjcAJeumg%3D"
    },
    "7720230316408851480": {
     "id": "7720230316408851480",
@@ -24557,7 +24561,7 @@
     "ranks": {
      "reserve": 79
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9417ace05066f80a879e8c4c1af4863b~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=Q42n3agGbZiQU2rPO8hbDgiosf8%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9417ace05066f80a879e8c4c1af4863b~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=63ZSKRSQs14Xti0B2XUXvgcmQR4%3D"
    },
    "7682398975831313432": {
     "id": "7682398975831313432",
@@ -24583,7 +24587,7 @@
     "ranks": {
      "reserve": 80
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4d7dab27b7a8f1942d73aee4f2dcecef~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=2CGOk3F%2BYPFj0MUJg3Iqpx9fE00%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4d7dab27b7a8f1942d73aee4f2dcecef~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=ZU54JCx9ufmCAcZ8TYWlroV%2BJHU%3D"
    },
    "7669328946005019672": {
     "id": "7669328946005019672",
@@ -24609,7 +24613,7 @@
     "ranks": {
      "reserve": 81
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9925590ff9146bc0f098e40e4770f8cc~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=pJlbvlCwNq7AWpZb2gBFNebQUyE%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9925590ff9146bc0f098e40e4770f8cc~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=dFOAVp8Q8OH5BGlgDr9WPMOWjnE%3D"
    },
    "7694598438817631256": {
     "id": "7694598438817631256",
@@ -24635,7 +24639,7 @@
     "ranks": {
      "reserve": 82
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9526a9031fe819ffc6437c08540e8012~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=cV4MHqTboqtwL5lHY0GlHeTpSCY%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9526a9031fe819ffc6437c08540e8012~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=g1wrPc6TGgeuwt8XD589%2By7dGdA%3D"
    },
    "7718251856622783513": {
     "id": "7718251856622783513",
@@ -24661,7 +24665,7 @@
     "ranks": {
      "reserve": 83
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/5b4f93289d9f6fce974462841059053a~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=3NKE5TmUTKAFp8CyPH1q%2Firyy8s%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/5b4f93289d9f6fce974462841059053a~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=mXotkvOStfCmb5O2pBdLg7cXDO8%3D"
    },
    "7719776909386599486": {
     "id": "7719776909386599486",
@@ -24685,7 +24689,7 @@
     "ranks": {
      "reserve": 84
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/053321a5da9e0cec553a309092e06266~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=nWa798WqJp%2BelVs8xdgjfn9m3Ok%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/053321a5da9e0cec553a309092e06266~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=zVPVmAZbRX2iTOhSQ2drzF2lkGA%3D"
    },
    "7722078261236206654": {
     "id": "7722078261236206654",
@@ -24711,7 +24715,7 @@
     "ranks": {
      "reserve": 85
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7cc372cb06b0ac1183dce41dc1e58ddc~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=tlDvoX%2BtDtz8WzAEjvWR5ny%2Bde4%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7cc372cb06b0ac1183dce41dc1e58ddc~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=EUU685nhHzQxTKgrw%2FM9B4gHukI%3D"
    },
    "7712756208247000088": {
     "id": "7712756208247000088",
@@ -24735,14 +24739,14 @@
     "ranks": {
      "reserve": 86
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/3e22f6cdd8a66757ac3d18789dc15245~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=uW6AzTLikugTkVChcrQ92LM6wtE%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/3e22f6cdd8a66757ac3d18789dc15245~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=OvtBa5iO7%2F5kIOKhk5UF%2FzzHbGA%3D"
    },
    "7715337780112411710": {
     "id": "7715337780112411710",
     "name": "满级厨灵沈知羹之一勺封神第二季",
     "form": "漫剧",
     "tags": [
-     "逆袭"
+     "大女主"
     ],
     "cast": "",
     "heat": null,
@@ -24761,7 +24765,7 @@
     "ranks": {
      "reserve": 87
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7d7f8ae63af2e57637c66e782f701ee1~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=MLwyvBVVgaE6pBQ%2FiBySpmow90A%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7d7f8ae63af2e57637c66e782f701ee1~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=GLZdfpw2mMeN9rxpkAXcg995zz0%3D"
    },
    "7707589533084159000": {
     "id": "7707589533084159000",
@@ -24787,7 +24791,7 @@
     "ranks": {
      "reserve": 88
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/42e6d2dae46f59d93650ad80a56f1153~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=c4U2otmF34OmndQ2VbltaR7EAUo%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/42e6d2dae46f59d93650ad80a56f1153~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=F5vPLJdOEpjGrALxmgXGbbWiUoo%3D"
    },
    "7721582484621642814": {
     "id": "7721582484621642814",
@@ -24813,7 +24817,7 @@
     "ranks": {
      "reserve": 89
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/31312b5326281b9cbb4f6e2b562af484~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=Nx%2FTOPjHEIWZZ8uFkuaqH4ZHr0M%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/31312b5326281b9cbb4f6e2b562af484~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=Hofe%2BjotQAcKPAwfYCU93pfdNZI%3D"
    },
    "7714266197583203352": {
     "id": "7714266197583203352",
@@ -24839,7 +24843,7 @@
     "ranks": {
      "reserve": 90
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d57259d7bd2c0fa6b50f79d64c5ae834~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=%2BbyRgjwkSXuny124jL46xnaTXCU%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d57259d7bd2c0fa6b50f79d64c5ae834~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=O9ltJ%2FazlmhqqrGLI9p2bIld8dE%3D"
    },
    "7720098585286544409": {
     "id": "7720098585286544409",
@@ -24865,7 +24869,7 @@
     "ranks": {
      "reserve": 91
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4dc09cfde276601b9476331d31156d75~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=h99Ov6%2BhaRwyIz35S9NzLBibVQI%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4dc09cfde276601b9476331d31156d75~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=el5izq1v1LMCe6teXlw5ZE%2BwftM%3D"
    },
    "7716513803763993624": {
     "id": "7716513803763993624",
@@ -24891,7 +24895,7 @@
     "ranks": {
      "reserve": 92
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/8abd06550d8d10ac223e3818a9e35836~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=FUn2oDakKGh7ZhTs4pLx%2FC5EZMQ%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/8abd06550d8d10ac223e3818a9e35836~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=932KFayE56Bnz0sHPMKnUtDxEDM%3D"
    },
    "7717872601510464537": {
     "id": "7717872601510464537",
@@ -24911,13 +24915,13 @@
     "new": false,
     "boom": false,
     "desc": "苏辰踏入危机四伏的囚笼副本。此地秩序诡异，所有人都要在残酷试炼中寻找立足之道。旁人困于规则挣扎求生，苏辰却拥有独一份的特殊筹码，跳出常规思路，搅动副本里错综复杂的势力格局。高墙之内藏着不为人知的秘密，层层迷雾笼罩着潜藏的危机。他游走在各方博弈之间，拨开重重迷局，直面副本深处的存在，探寻藏在这片诡域之下的真相。",
-    "reserve": 1520000,
+    "reserve": 1521000,
     "expect": 8532000,
     "online": "预计1月1日上线",
     "ranks": {
      "reserve": 93
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4c740b9e3fc5295f28ce01759ce38a58~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803381638&x-signature=b5rbb3zYt7RatpMnHnXNSIGaMMI%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4c740b9e3fc5295f28ce01759ce38a58~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=MoLVDWMnfN3QXR7Zzjv99AQOZps%3D"
    },
    "7720937308354006040": {
     "id": "7720937308354006040",
@@ -24943,7 +24947,7 @@
     "ranks": {
      "reserve": 94
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6986eb906e7903b9d52bbf8796c79fd8~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=PUe7NH%2FD35Nc1csI4CcvX0LUp6c%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6986eb906e7903b9d52bbf8796c79fd8~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803384478&x-signature=LkQnANMODPo0o4UqUhja9CrN5B4%3D"
    },
    "7680487187648891928": {
     "id": "7680487187648891928",
@@ -24969,7 +24973,7 @@
     "ranks": {
      "reserve": 95
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/45ae5f901eb58c37bb222c561593e03d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=njQ6k6vk6bboOPyZY%2Fa63M1x%2FYg%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/45ae5f901eb58c37bb222c561593e03d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=ez3LEGlw6phNPxJvGLwamogD8z0%3D"
    },
    "7719904036786605080": {
     "id": "7719904036786605080",
@@ -24995,7 +24999,7 @@
     "ranks": {
      "reserve": 96
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/be52ef02a25af77855fff3d817bcd91a~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383319&x-signature=%2Bvx3yW9o2BwA5RdVxrIc%2BG6sU5Q%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/be52ef02a25af77855fff3d817bcd91a~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=xYb%2FqWOFoYCFZGw%2BYEdw6HCpdRc%3D"
    },
    "7720958514482383896": {
     "id": "7720958514482383896",
@@ -25021,7 +25025,7 @@
     "ranks": {
      "reserve": 97
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ac4828e1b56f66bb0f9a3565b3e55bcb~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=vGuQMOgB7zq8C9nQbsTp%2F2pOFaM%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ac4828e1b56f66bb0f9a3565b3e55bcb~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=IubLRZbjAX6pyfy3ymcdZk2ufSc%3D"
    },
    "7707523680938495001": {
     "id": "7707523680938495001",
@@ -25047,7 +25051,7 @@
     "ranks": {
      "reserve": 98
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4bc05fc38f23566d7d62977b8f3ac558~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=6elFxqFQXhVgI6%2BbhvP7uD3SJok%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4bc05fc38f23566d7d62977b8f3ac558~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=4rXdl6CPOEHuOKh9mVl4CwIckuo%3D"
    },
    "7719896343208021016": {
     "id": "7719896343208021016",
@@ -25073,7 +25077,7 @@
     "ranks": {
      "reserve": 99
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/1446403fb496754136bd3403f5d68e98~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383637&x-signature=xM%2Bbj7xxMUcKWizGT0qZRJHak8g%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/1446403fb496754136bd3403f5d68e98~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=d%2BgLkehseFuP8J03MHYbMmPQ%2Fug%3D"
    },
    "7721732932603218968": {
     "id": "7721732932603218968",
@@ -25099,7 +25103,7 @@
     "ranks": {
      "reserve": 100
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/c4477ce1ea9f9ed0087e19b6ff7013b2~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803383549&x-signature=TLvF19w3tUHiMY5ooqqHTAF94pI%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/c4477ce1ea9f9ed0087e19b6ff7013b2~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803385331&x-signature=trliDCLKeFfT5s3X2FpXHBpw5yI%3D"
    },
    "7481108346636864536": {
     "id": "7481108346636864536",
@@ -26088,7 +26092,7 @@
     "ranks": {
      "prestige": 43
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/bb55304a4fd22a77f10bc9255419abe3~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/bb55304a4fd22a77f10bc9255419abe3~tplv-shrink:640:0.image"
    },
    "7604473258473163801": {
     "id": "7604473258473163801",
@@ -26134,7 +26138,7 @@
     "ranks": {
      "prestige": 45
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/9a489016868507a243253f7ccb06ce76~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/9a489016868507a243253f7ccb06ce76~tplv-shrink:640:0.image"
    },
    "7652336027125697598": {
     "id": "7652336027125697598",
@@ -26157,7 +26161,7 @@
     "ranks": {
      "prestige": 46
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/64ae548ee3b7c52cde4159b5e5ed6ae0~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/64ae548ee3b7c52cde4159b5e5ed6ae0~tplv-shrink:640:0.image"
    },
    "7585103127271984152": {
     "id": "7585103127271984152",
@@ -26180,7 +26184,7 @@
     "ranks": {
      "prestige": 47
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/c25f2bd53015248dacac024d6f9114d9~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/c25f2bd53015248dacac024d6f9114d9~tplv-shrink:640:0.image"
    },
    "7588040881546988568": {
     "id": "7588040881546988568",
@@ -26194,7 +26198,7 @@
     "score": 9.5,
     "scorers": 234000,
     "fav": 8122000,
-    "like": 16301000,
+    "like": 16302000,
     "share": 320000,
     "episodes": 77,
     "new": false,
@@ -26295,7 +26299,7 @@
     "ranks": {
      "prestige": 52
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/b33972d55a3811e458860532fcc56cde~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/b33972d55a3811e458860532fcc56cde~tplv-shrink:640:0.image"
    },
    "7607428277971455000": {
     "id": "7607428277971455000",
@@ -26341,7 +26345,7 @@
     "ranks": {
      "prestige": 54
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/da9c466dbc5da1144d7cbb2eadb46604~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/da9c466dbc5da1144d7cbb2eadb46604~tplv-shrink:640:0.image"
    },
    "7537142713997610009": {
     "id": "7537142713997610009",
@@ -26364,7 +26368,7 @@
     "ranks": {
      "prestige": 55
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/201e95f31d387e0fb77b8c8a0ddae522~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/201e95f31d387e0fb77b8c8a0ddae522~tplv-shrink:640:0.image"
    },
    "7589477032820493336": {
     "id": "7589477032820493336",
@@ -26387,7 +26391,7 @@
     "ranks": {
      "prestige": 56
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/4b6e2d7f9d935df20ecceba6f3674d9b~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/4b6e2d7f9d935df20ecceba6f3674d9b~tplv-shrink:640:0.image"
    },
    "7460317872867249214": {
     "id": "7460317872867249214",
@@ -26433,7 +26437,7 @@
     "ranks": {
      "prestige": 58
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/3177efd2765c7cb067d16cf62f48ddd7~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/3177efd2765c7cb067d16cf62f48ddd7~tplv-shrink:640:0.image"
    },
    "7585575228386839576": {
     "id": "7585575228386839576",
@@ -31258,8 +31262,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000009198/cdcec0c7-a40f-429b-8a4a-4095c2a2657f.jpg",
    "synopsis": "To get revenge on the ex that used her, hockey-obsessed Alexa disguises herself as a boy and joins the rival hockey team. The plan",
    "episodes": 55,
-   "views": 17385519,
-   "likes": 122009,
+   "views": 17385735,
+   "likes": 122011,
    "tags": [
     "Inspirational",
     "Impostor Identity",
@@ -31274,7 +31278,7 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000007298/ce175446-790c-42c6-8f5d-00c637629dbc.jpg",
    "synopsis": "Best friends, Ella and Leah, marry into the HARPER family at the same time – Ella to the firefighter older brother, Charles, and L",
    "episodes": 50,
-   "views": 14328087,
+   "views": 14328165,
    "likes": 128719,
    "tags": [
     "Angsty Romance",
@@ -31290,7 +31294,7 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000000075/087c1559-423f-4f1a-a899-5b9a11704c74.jpg",
    "synopsis": "Amelia Everhart has been a maid her whole life, until she realizes she’s the long-lost heiress of the Keller family, the most powe",
    "episodes": 81,
-   "views": 129760866,
+   "views": 129760912,
    "likes": 446962,
    "tags": [
     "Swapped Heiresses",
@@ -31429,8 +31433,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000011834/e12c5b73-0c82-494b-a7ad-e32410d964ff.jpg",
    "synopsis": "Avery Thorne, a former federal agent, is days from a firing squad for the supposed murder of her five-year-old daughter, Piper, wh",
    "episodes": 48,
-   "views": 2104840,
-   "likes": 45522,
+   "views": 2105182,
+   "likes": 45523,
    "tags": [
     "Crime",
     "Family Roles",
@@ -31477,7 +31481,7 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000001000012439/70ac83e8-669f-48f0-9b6d-166ec8a68a5d.jpg",
    "synopsis": "After running from her abusive family to protect her baby sister, Brianna Bloom ends up in the arms of Cash Chastain, tech prodigy",
    "episodes": 62,
-   "views": 4478785,
+   "views": 4478787,
    "likes": 61828,
    "tags": [
     "Female-Oriented",
@@ -31493,7 +31497,7 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000010085/08abcffc-c54d-4daf-8f9f-ca82af16b0ce.jpg",
    "synopsis": "Based on the novel by Aura Hayes, twenty-six-year-old detective Celine Brennan is assigned to hunt down the mysterious vigilante s",
    "episodes": 46,
-   "views": 5044623,
+   "views": 5044626,
    "likes": 69774,
    "tags": [
     "Supernatural Races",
@@ -31509,7 +31513,7 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000011646/9d37376f-0f2a-49e2-82c9-ab2cba114952.jpg",
    "synopsis": "Based on the novel by Kandi Steiner. Giana is forced to fake-date the top football star Clay to protect her future. Clay repays he",
    "episodes": 75,
-   "views": 5258107,
+   "views": 5258544,
    "likes": 58752,
    "tags": [],
    "url": "https://www.reelshort.com/episodes/episode-1-blind-side-6aee4e5039504a64910317c9-k4hdvdpzah?play_time=1",
@@ -31535,7 +31539,7 @@
   {
    "name": "短剧 出海 when:14d",
    "ok": true,
-   "count": 77
+   "count": 79
   },
   {
    "name": "红果短剧 when:14d",
@@ -31555,12 +31559,12 @@
   {
    "name": "\"vertical drama\" OR \"short drama\" app when:14d",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "name": "ReelShort OR DramaBox when:14d",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "name": "AI短剧 when:30d",
@@ -31595,7 +31599,7 @@
   {
    "name": "AI 短剧 冲击 OR 取代 OR 失业 when:30d",
    "ok": true,
-   "count": 60
+   "count": 59
   },
   {
    "name": "AI microdrama OR \"AI-generated\" vertical drama when:30d",
