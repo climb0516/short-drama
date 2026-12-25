@@ -342,11 +342,21 @@ def douyin_charts(old):
                                 for p in ((board.get("cooccurrence") or {}).get("pairs") or [])[:10]]}}
 
 
-# ── 红果短剧官网（hongguoduanju.com）官方热播榜：服务端渲染的榜单页，robots.txt 允许 /rank、/detail ──
+# ── 红果短剧官网（hongguoduanju.com）官方榜单：读页面内嵌的 _ROUTER_DATA（不依赖样式类名），robots.txt 允许 /rank、/detail ──
 HG = "https://hongguoduanju.com"
-HG_BOARDS = [("all", "hot-drama"), ("real", "hot-real-drama"), ("ai", "hot-ai-drama"), ("comic", "hot-comic-drama")]
-HG_PAGES = 5                                   # 每页 20 部，共 100 部
+HG_BOARDS = [  # (key, URL 路径, 页数, 名称)，每页 20 部
+    ("all", "hot-drama", 5, "热播榜"), ("real", "hot-real-drama", 5, "真人剧热播榜"),
+    ("ai", "hot-ai-drama", 5, "AI剧热播榜"), ("comic", "hot-comic-drama", 5, "漫剧热播榜"),
+    ("new", "new-drama", 3, "新剧榜"), ("search", "hot-search-drama", 3, "热搜榜"),
+    ("reserve", "subscribe-drama", 5, "预约榜"), ("prestige", "prestige-drama", 3, "高分榜"),
+]
+HG_FORMS = ("漫剧", "AI剧", "真人剧")
+HG_FORM_OF = {"real": "真人剧", "ai": "AI剧", "comic": "漫剧"}      # 分类榜页面里不再标类型，按榜名补上
 HG_EXTRA = 40                                  # 抖音榜里不在红果榜的剧，补抓红果详情页（评分、简介）的上限
+# 每个榜哪些字段必须大面积有值（字段 -> 最低占比），低于就判为官网改版 / 数据异常，不写入
+HG_NEED = {"all": {"heat": .9, "score": .5, "form": .9, "tags": .8}, "real": {"heat": .9, "tags": .8}, "ai": {"heat": .9, "tags": .8},
+           "comic": {"heat": .9, "tags": .8}, "new": {"heat": .9, "form": .9}, "search": {"search": .9, "form": .9},
+           "reserve": {"reserve": .9, "form": .9}, "prestige": {"score": .9, "form": .9}}
 
 
 def hg_num(s):
@@ -357,64 +367,150 @@ def hg_num(s):
     return round(float(m.group(1)) * {"万": 1e4, "亿": 1e8}.get(m.group(2), 1))
 
 
-def hg_text(s):
-    return html.unescape(re.sub(r"<!--.*?-->|<[^>]+>", "", s or "")).strip()
+def hg_page(url, key):
+    """取页面内嵌数据里带 key 的那一块；超时 / 503 / 数据缺失时重试两次。返回 (数据块, 页面源码)。"""
+    for i in range(3):
+        try:
+            t = fetch(HG + url, timeout=25)
+            m = re.search(r"_ROUTER_DATA\s*=\s*(?=\{)", t)
+            if not m:
+                raise ValueError("页面里没有 _ROUTER_DATA")
+            loader = json.JSONDecoder().raw_decode(t[m.end():])[0].get("loaderData") or {}
+            for v in loader.values():
+                if isinstance(v, dict):
+                    c = v.get("content") if isinstance(v.get("content"), dict) else v
+                    if key in c:
+                        return c, t
+            raise ValueError(f"_ROUTER_DATA 里没有 {key}")
+        except Exception:
+            if i == 2:
+                raise
+            time.sleep(3 * (i + 1))
 
 
-def hg_rank_page(path, page):
-    t = fetch(f"{HG}/rank/{path}" + (f"?page={page}" if page > 1 else ""), timeout=25)
-    out = []
-    for blk in re.split(r'<article class="pc-item-', t)[1:]:
-        sid = re.search(r'rank-title-(\d+)', blk)
-        if not sid:
-            continue
-        g = lambda pat: (re.search(pat, blk, re.S) or [None, ""])[1]
-        eng = [hg_text(x) for x in re.findall(r'<ul class="pc-engagement[^"]*"[^>]*>(.*?)</ul>', blk, re.S)[0:1] for x in re.findall(r"<li[^>]*>(.*?)</li>", x, re.S)] if 'pc-engagement' in blk else []
-        cats = [hg_text(x) for x in re.findall(r"<span>(.*?)</span>", g(r'<p class="pc-categories[^"]*">(.*?)</p>'), re.S)]
-        out.append({"id": sid.group(1), "name": hg_text(g(r'<h2[^>]*>(.*?)</h2>')),
-                    "rank": int(g(r'pc-badge-number[^"]*">(\d+)<') or 0) or None,
-                    "heat": hg_num(hg_text(g(r'<p class="pc-metrics[^"]*">(.*?)</p>'))),
-                    "new": "新剧" in eng, "score": next((float(x[2:]) for x in eng if x.startswith("评分") and x[2:].replace(".", "", 1).isdigit()), None),
-                    "fav": next((hg_num(x) for x in eng if x.endswith("收藏")), None), "like": next((hg_num(x) for x in eng if x.endswith("点赞")), None),
-                    "tags": [c for c in cats if c and not c.isdigit()], "desc": hg_text(g(r'<p class="pc-description[^"]*">(.*?)</p>'))[:500],
-                    "cover_url": g(r'<img class="pc-cover[^"]*" src="([^"]+)"')})
-    return out, re.search(r"(\d+月\d+日)已更新", t)
+def hg_score(s):
+    v = float((re.search(r"[\d.]+", str(s or "")) or ["0"])[0])
+    return v or None
+
+
+def hg_item(x, key):
+    raw = [str(t).strip() for t in x.get("tags") or [] if str(t).strip()]
+    form = next((t for t in raw if t in HG_FORMS), HG_FORM_OF.get(key, ""))
+    rest = [t for t in raw if t not in HG_FORMS]          # 形如 ["玄幻", "陈极 · 林琅天"]：题材在前，角色 / 演员在后
+    cast = rest.pop() if len(rest) > 1 or (rest and " · " in rest[0]) else ""
+    st = x.get("statusTags") or []
+    it = {"id": str(x["id"]), "name": x.get("title") or "", "form": form, "tags": rest, "cast": cast,
+          "heat": hg_num(x.get("heatText")), "score": hg_score(x.get("scoreText")), "scorers": hg_num(x.get("scoreCountText")),
+          "fav": hg_num(x.get("favoriteText")), "like": hg_num(x.get("likeText")), "share": hg_num(x.get("shareText")),
+          "episodes": x.get("episodeCount") or None, "new": "新剧" in st, "boom": "爆剧" in st,
+          "desc": (x.get("description") or "").strip()[:500]}
+    if key == "search":
+        it["search"] = hg_num(x.get("primaryMetricText"))
+    if key == "reserve":
+        it.update({"reserve": hg_num(x.get("subscribeText")), "expect": hg_num(x.get("primaryMetricText")),
+                   "online": x.get("expectedPublishText") or ""})
+    return it
+
+
+def hg_board(key, path, pages):
+    """抓一个榜：返回 [(条目, 封面地址)…] 和页面标注的更新日。字段大面积缺失时抛错。"""
+    rows, updated, seen = [], "", set()
+    for page in range(1, pages + 1):
+        c, t = hg_page(f"/rank/{path}" + (f"?page={page}" if page > 1 else ""), "rankList")
+        upd = re.search(r"(\d+月\d+日)已更新", t)
+        updated = updated or (upd.group(1) if upd else "")
+        for x in c["rankList"] or []:
+            if str(x.get("id")) not in seen and x.get("title"):
+                seen.add(str(x["id"]))
+                rows.append((hg_item(x, key), x.get("cover") or ""))
+        time.sleep(0.5)
+    if len(rows) < pages * 20 * 0.6:
+        raise ValueError(f"只解析到 {len(rows)} 部")
+    for f, least in HG_NEED[key].items():
+        got = sum(1 for it, _ in rows if it.get(f)) / len(rows)
+        if got < least:
+            raise ValueError(f"字段 {f} 只有 {got:.0%} 有值")
+    return rows, updated
 
 
 def hg_detail(sid):
     """红果详情页：给抖音榜里不在红果榜的剧补评分、点赞、收藏、标签、简介。"""
-    t = fetch(f"{HG}/detail?series_id={sid}", timeout=25)
-    g = lambda pat: (re.search(pat, t, re.S) or [None, ""])[1]
-    score = re.search(r"评分(?:<!-- -->)?([\d.]+)", t)
-    return {"name": hg_text(g(r'<h1 class="pc-hero-title[^"]*">(.*?)</h1>')), "heat": hg_num(hg_text(g(r'pc-hero-heat[^"]*"[^>]*>(.*?)</span>'))),
-            "score": float(score.group(1)) if score else None,
-            "like": hg_num(hg_text(g(r'<div class="pc-hero-social-tag[^"]*">([^<]*(?:<!-- -->)?次点赞)'))),
-            "fav": hg_num(hg_text(g(r'<div class="pc-hero-social-tag[^"]*">([^<]*(?:<!-- -->)?收藏)'))),
-            "tags": [x for x in (hg_text(x) for x in re.findall(r'<div class="pc-hero-tag[^"]*"><span class="pc-hero-tag-text[^"]*">(.*?)</span>', t, re.S)) if not x.isdigit()],
-            "desc": hg_text(re.sub(r"^简介：", "", hg_text(g(r'<p class="pc-hero-desc[^"]*">(.*?)</p>'))))[:500]}
+    c, _ = hg_page(f"/detail?series_id={sid}", "seriesDetail")
+    d, s = c["seriesDetail"] or {}, c.get("seriesSocialInfo") or {}
+    if not d.get("series_name"):
+        raise ValueError("详情页没有剧名")
+    return {"name": d["series_name"], "heat": hg_num(str((s.get("hot_score_data") or {}).get("score") or "")),
+            "score": hg_score(s.get("rating")), "scorers": hg_num(str(s.get("rating_count") or "")),
+            "like": hg_num(str(s.get("series_like_count") or "")), "fav": hg_num(str(s.get("series_favorite_count") or "")),
+            "tags": [str(t) for t in d.get("tags") or []][:6], "desc": (d.get("series_intro") or "").strip()[:500]}
+
+
+def hg_highlights(hg):
+    """今日看点：全部由官方榜单数字生成，不写任何榜单里没有的内容。"""
+    items, boards, used, out = hg["items"], hg["boards"], set(), []
+    pos = {k: {sid: i + 1 for i, sid in enumerate(v)} for k, v in boards.items()}
+    wan = lambda n: f"{n / 1e8:.1f}亿" if n >= 1e8 else f"{n / 1e4:.1f}".rstrip("0").rstrip(".") + "万" if n >= 1e4 else str(n)
+    hot = lambda sid: f"热播榜第 {pos['all'][sid]} 名" if sid in pos.get("all", {}) else ""
+
+    def add(kind, label, sids, why, n=3):
+        for sid in sids:
+            if n and sid not in used and sid in items:
+                used.add(sid)
+                out.append({"id": sid, "kind": kind, "label": label, "why": "，".join(x for x in why(sid) if x)})
+                n -= 1
+
+    base = {sid: i + 1 for i, sid in enumerate((hg.get("base") or {}).get("all") or [])}
+    rise = {sid: base[sid] - r for sid, r in pos.get("all", {}).items() if sid in base and base[sid] - r >= 3}
+    add("new", "新剧热度高", boards.get("new", []), lambda s: [f"新剧榜第 {pos['new'][s]} 名", f"{wan(items[s]['heat'] or 0)}热度", hot(s)])
+    add("search", "热搜靠前", boards.get("search", []), lambda s: [f"热搜榜第 {pos['search'][s]} 名", f"{wan(items[s].get('search') or 0)}热搜", hot(s)])
+    add("rise", "上升最快", sorted(rise, key=lambda s: -rise[s]), lambda s: [f"热播榜从第 {base[s]} 名升到第 {pos['all'][s]} 名"])
+    good = [s for s in boards.get("all", []) if (items[s].get("score") or 0) >= 9 and (items[s].get("scorers") or 0) >= 1000]
+    add("score", "热播里评分高", sorted(good, key=lambda s: (-items[s]["score"], pos["all"][s])),
+        lambda s: [f"评分 {items[s]['score']}", f"{wan(items[s]['scorers'])}人评分", hot(s)])
+
+    top = [items[s] for s in boards["all"][:10]]
+    n = {f: sum(1 for x in top if x["form"] == f) for f in HG_FORMS}
+    summary = "热播榜前十：" + "、".join(f"{f} {c} 部" for f, c in n.items() if c)
+    fresh = sum(1 for x in top if x["new"])
+    summary += f"；其中 {fresh} 部是新剧。" if fresh else "。"
+    return {"summary": summary, "items": out}
 
 
 def hongguo(old, douyin):
+    """返回 (数据, 失败的榜 {名称: 原因})。热播总榜失败直接抛错；其它榜失败时只沿用那个榜的旧数据。"""
     prev = old.get("hongguo") or {}
-    items, boards, updated = {}, {}, ""
-    for key, path in HG_BOARDS:
-        ids = []
-        for page in range(1, HG_PAGES + 1):
-            rows, upd = hg_rank_page(path, page)
-            updated = updated or (upd.group(1) if upd else "")
-            for r in rows:
-                if r["id"] not in ids:
-                    ids.append(r["id"])
-                it = items.setdefault(r["id"], {k: v for k, v in r.items() if k not in ("rank", "cover_url")})
-                it.setdefault("ranks", {})[key] = r["rank"] or len(ids)
-                if not it.get("cover"):
-                    it["cover"] = dj_cover(r["cover_url"], r["id"])
-            time.sleep(0.5)
-        boards[key] = ids
-    if len(boards.get("all", [])) < 50:
-        raise ValueError(f"红果热播榜只解析到 {len(boards.get('all', []))} 部")
+    items, boards, updated, covers, failed = {}, {}, "", {}, {}
+    for key, path, pages, name in HG_BOARDS:
+        try:
+            rows, upd = hg_board(key, path, pages)
+        except Exception as e:
+            if key == "all":
+                raise ValueError(f"{name}：{e}")
+            failed[name] = str(e)[:120]
+            continue
+        if key == "all":
+            updated = upd
+        boards[key] = [it["id"] for it, _ in rows]
+        for i, (it, cover) in enumerate(rows):
+            cur = items.setdefault(it["id"], it)
+            for k, v in it.items():                      # 同一部剧在多个榜：补上缺的字段（热搜值、预约数…）
+                if not cur.get(k) and v:
+                    cur[k] = v
+            cur.setdefault("ranks", {})[key] = i + 1
+            covers.setdefault(it["id"], (cover, key))
+    for key, _, _, name in HG_BOARDS:                    # 失败的榜沿用旧数据
+        if key not in boards and (prev.get("boards") or {}).get(key):
+            boards[key] = [s for s in prev["boards"][key] if s in items or s in (prev.get("items") or {})]
+            for i, sid in enumerate(boards[key]):
+                items.setdefault(sid, dict(prev["items"][sid]) if sid in prev.get("items", {}) else items.get(sid))
+                items[sid].setdefault("ranks", {})[key] = i + 1
+    for sid, (url, key) in covers.items():               # 热播榜封面存本地；其它榜直接用官网图片地址（每次运行都会刷新），避免仓库膨胀
+        local = f"covers/c/{sid}.jpg"
+        hot = key in ("all", "real", "ai", "comic")
+        items[sid]["cover"] = (dj_cover(url, sid) if hot else local if (ROOT / local).exists() else "") or url
+
     # 抖音榜（短剧工程）里的剧号就是红果剧集 id：不在红果榜的，补抓红果详情页（缓存 7 天）
-    cache = dict(prev.get("extra") or {})
+    cache = {k: v for k, v in (prev.get("extra") or {}).items() if v.get("name")}
     today = datetime.now(CST).date().isoformat()
     stale = (datetime.now(CST).date() - timedelta(days=7)).isoformat()
     want = [x["id"] for x in (douyin.get("hot") or [])[:60] + (douyin.get("praise") or []) if x.get("id", "").isdigit() and x["id"] not in items]
@@ -431,7 +527,15 @@ def hongguo(old, douyin):
         hist.setdefault(sid, {})[today] = i + 1
     cut = (datetime.now(CST).date() - timedelta(days=CHART_DAYS)).isoformat()
     hist = {k: {d: r for d, r in v.items() if d >= cut} for k, v in hist.items()}
-    return {"updated": updated, "date": today, "boards": boards, "items": items, "extra": cache, "history": {k: v for k, v in hist.items() if v}}
+    # 名次升降的对比基准：榜单内容变了，上一份就成为基准；没变则沿用原基准（一天跑几次也不会被冲掉）
+    pb, base = prev.get("boards") or {}, dict(prev.get("base") or {})
+    for key, ids in boards.items():
+        if pb.get(key) and pb[key] != ids:
+            base[key] = pb[key]
+    hg = {"updated": updated, "date": today, "fetched_at": datetime.now(CST).isoformat(timespec="seconds"), "boards": boards, "base": base,
+          "items": items, "extra": cache, "history": {k: v for k, v in hist.items() if v}}
+    hg["highlights"] = hg_highlights(hg)
+    return hg, failed
 
 
 def main():
@@ -469,8 +573,9 @@ def main():
         douyin = old.get("douyin") or {}
         status.append({"name": "短剧工程 抖音短剧榜", "ok": False, "error": str(e)[:120], "stale": True})
     try:
-        hg = hongguo(old, douyin)
+        hg, hg_failed = hongguo(old, douyin)
         status.append({"name": "红果短剧官网 热播榜", "ok": True, "count": len(hg["items"])})
+        status += [{"name": f"红果短剧官网 {k}", "ok": False, "error": v, "stale": True} for k, v in hg_failed.items()]
     except Exception as e:
         hg = old.get("hongguo") or {}
         status.append({"name": "红果短剧官网 热播榜", "ok": False, "error": str(e)[:120], "stale": True})

@@ -36,3 +36,14 @@ jobs:
           git diff --cached --quiet || git commit -m "data: update drama news $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')"
           git pull --rebase
           git push
+      # 数据已经提交（失败的来源沿用旧数据），这里再把榜单异常报红，避免悄悄停更
+      - name: Check chart sources
+        run: |
+          python - <<'PY'
+          import json, sys
+          bad = [s for s in json.load(open("data.json"))["status"]
+                 if not s["ok"] and s["name"].startswith(("红果短剧官网", "短剧工程"))]
+          for s in bad:
+              print(f"::error::{s['name']} 抓取失败，页面沿用旧数据：{s.get('error')}")
+          sys.exit(1 if bad else 0)
+          PY

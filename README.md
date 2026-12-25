@@ -1,6 +1,6 @@
 # 🎬 DramaPulse · 短剧速递
 
-> 红果官方热播榜（热播 / 真人 / AI / 漫剧各 100 部，带评分、简介、可直接去红果看）+ 抖音短剧日榜 TOP100 / 预约榜 / 口碑榜（每天自动）+ 每周编辑推荐 + 短剧行业新闻 + AI 对短剧行业的影响（正面 / 负面都收）
+> 红果官方榜单（热播 / 新剧 / 热搜 / 预约 / 高分，可按漫剧、AI剧、真人剧筛选，带评分、简介、可直接去红果看）+ 每天自动挑选的「今日看点」+ 抖音短剧日榜 TOP100 + 短剧行业新闻 + AI 对短剧行业的影响（正面 / 负面都收）
 
 **🌐 在线访问：[https://climb0516.github.io/short-drama/](https://climb0516.github.io/short-drama/)**
 
@@ -8,7 +8,7 @@
 
 ## 截图
 
-**热门推荐**：每周整理的国内热榜（标注 AI 漫剧 / AI 仿真人 / 真人），下方是自动同步的 ReelShort 海外 TOP 和新上线
+**热门推荐**（旧版截图）：红果官方榜单、今日看点、抖音榜分析，下方是自动同步的 ReelShort 海外 TOP 和新上线
 
 ![热门推荐](screenshot-picks.jpg)
 
@@ -22,7 +22,7 @@
 
 | 栏目 | 内容 | 更新方式 |
 |------|------|------|
-| 热门推荐 | **红果官方榜**：红果短剧官网的红果热播榜、真人剧 / AI 剧 / 漫剧热播榜各 100 部，热度、评分、收藏、点赞、题材、剧情简介，详情底部「▶ 在红果看」直达官网播放页。**抖音榜**：抖音短剧热播榜 TOP100（体裁 AI 短剧 / 漫剧 / 真人剧、题材、标签、热播指数、排名升降、在榜天数）、排名飙升、今日新上榜、预约榜 TOP30、口碑宝藏、题材热度；点开有排名走势和数据解读。**编辑推荐**：每周整理的几部，带剧情和「为什么火」。**海外**：ReelShort TOP / 新上线 | 国内榜单：爬虫每次运行抓短剧工程风向标页；编辑推荐：`/go-drama-picks` Skill 每周整理 → `picks.json`；海外：爬虫自动 |
+| 热门推荐 | **红果官方榜单**：热播（全部 / 漫剧 / AI剧 / 真人剧各 100 部）、新剧、热搜、预约、高分，带热度、评分、收藏、题材、简介、名次升降，详情底部「▶ 在红果看」直达官网播放页。**今日看点**：按官方榜单数字自动挑出新剧热度高、热搜靠前、上升最快、评分高的剧。**抖音榜**：分类与题材热度、排名飙升、今日新上榜，点开有走势和数据解读。**海外**：ReelShort TOP / 新上线 | 全部由爬虫自动更新，不需要人工整理 |
 | 行业新闻 | 政策监管、平台、出海、数据报告、资本，中英文媒体，同一事件多家报道会合并 | 爬虫自动，每 3 小时 |
 | AI 影响 | AI 给行业带来的正面影响（降本提效、产能、出海翻译、新机会）和负面影响（岗位冲击、换脸侵权、同质化、亏损泡沫），附舆论温度条 | 爬虫自动，每 3 小时 |
 
@@ -43,17 +43,13 @@ GitHub Actions（每 3 小时第 17 分 / 手动 dispatch / 修改 scraper.py �
   ↓ python scraper.py（只用标准库）
   ↓ 线程池并发（8 线程）：Google News RSS 18 条中英文查询 + ReelShort 首页
   ↓ 串行：短剧工程「短剧风向标」抖音榜（热播 TOP100 / 预约 / 口碑，前 50 部抓单剧页）
-  ↓ 串行：红果短剧官网 /rank 四个热播榜（每榜 5 页 × 20 部）+ 抖音榜里不在红果榜的剧补抓红果详情页
+  ↓ 串行：红果短剧官网 /rank 八个榜（共 34 页，每页 20 部）→ 字段检查 → 生成今日看点 + 抖音榜里不在红果榜的剧补抓红果详情页
   ↓ 新闻：classify() 分栏 + 正负面判断 → 与历史合并（保留 45 天）→ URL 去重 → dedupe() 标题相似合并
   ↓ 封面下载到 covers/c/ → 写入 data.json → commit data.json + covers/c
        ↓
-Claude Code /go-drama-picks Skill（每周手动）
-  ↓ WebFetch 短剧工程日榜 + WebSearch 红果 / DataEye / AI 短剧榜
-  ↓ 筛选归类 → 封面下载到 covers/ → 覆盖写 picks.json → 用户确认后 push
-       ↓
-GitHub Pages（index.html 读取同目录 data.json + picks.json，每 10 分钟重读）
+GitHub Pages（index.html 读取同目录 data.json，每 10 分钟重读）
   ↓ 三个页签：热门推荐 / 行业新闻 / AI 影响
-  ↓ kit 详情抽屉（#/item/pick|hg|dj|reel|news/…）+ 列表页（#/list/hg、hot、upcoming、praise、industry、ai）
+  ↓ kit 详情抽屉（#/item/hg|dj|reel|news/…）+ 列表页（#/list/hg、hot、upcoming、praise、industry、ai）
 ```
 
 ---
@@ -62,17 +58,16 @@ GitHub Pages（index.html 读取同目录 data.json + picks.json，每 10 分钟
 
 | 来源 | 方式 | 每次条数 | 备注 |
 |------|------|---------|------|
-| 红果短剧官网 热播榜 | 网页解析：`hongguoduanju.com/rank/<榜>?page=N`（服务端渲染，robots.txt 允许 /rank、/detail） | 4 榜 × 100 部（`HG_PAGES = 5`，每页 20 部；去重后约 300 部） | 榜单：全部 `hot-drama` / 真人 `hot-real-drama` / AI `hot-ai-drama` / 漫剧 `hot-comic-drama`；热度、评分、收藏、点赞、题材、简介、封面 |
-| 红果详情页 | 网页解析：`/detail?series_id=<id>` | 最多 40 部（`HG_EXTRA = 40`） | 只补抓抖音榜（热播前 60 + 口碑榜）里不在红果榜的剧；缓存 7 天 |
+| 红果短剧官网 榜单 | 读榜单页内嵌的 `_ROUTER_DATA`（`content.rankList`）：`hongguoduanju.com/rank/<榜>?page=N`，robots.txt 允许 /rank、/detail | 热播四榜各 100 部、预约 100 部，新剧 / 热搜 / 高分各 60 部 | 热播 `hot-drama` / 真人 `hot-real-drama` / AI `hot-ai-drama` / 漫剧 `hot-comic-drama` / 新剧 `new-drama` / 热搜 `hot-search-drama` / 预约 `subscribe-drama` / 高分 `prestige-drama`（官网叫臻果榜） |
+| 红果详情页 | 同样读 `_ROUTER_DATA`：`/detail?series_id=<id>` | 最多 40 部（`HG_EXTRA = 40`） | 只补抓抖音榜（热播前 60 + 口碑榜）里不在红果榜的剧；缓存 7 天 |
 | 短剧工程「短剧风向标」 | 网页解析：`duanjugongcheng.com/cn/fengxiangbiao`（Next.js RSC 分片里的结构化数据） | 热播榜 TOP100、口碑宝藏约 20、预约榜约 30（实测） | 整理自抖音官方短剧日榜；体裁、题材、标签、热播指数、排名升降、在榜天数、题材分布 |
 | 短剧工程单剧页 | 网页解析：`/cn/bangdan/ju/<slug>` | 热播榜前 50 部（`DETAIL_TOP = 50`） | 平均排名、首登日、数据解读；同一天只抓一次 |
 | Google News | RSS 搜索：`news.google.com/rss/search` | 18 条查询，每条最多约 100 条（RSS 返回上限，实测 100） | 中文 `hl=zh-CN` / 英文 `hl=en-US`；行业 9 条 + AI 影响 9 条，带 `when:14d` / `when:30d` 时间窗 |
 | ReelShort | 网页解析：首页 `__NEXT_DATA__` | TOP 和 New Release 两个书架各最多 12 部（实测共 20） | 海外热播，封面、集数、播放、点赞、标签 |
-| 编辑推荐 | `/go-drama-picks` Skill → `picks.json` | 10–16 部 | 每周手动，见「Skill 流程」 |
 
 **增删来源 / 搜索词**：
 - 新闻搜索词：`scraper.py` 的 `QUERIES` 列表，每项 `(查询串, ZH 或 EN)`，查询串可带 Google 的 `when:Nd`、`OR`
-- 红果榜单：`HG_BOARDS`（`(key, URL 路径)`），页数 `HG_PAGES`，补抓上限 `HG_EXTRA`
+- 红果榜单：`HG_BOARDS`（`(key, URL 路径, 页数, 名称)`），字段最低占比 `HG_NEED`，补抓上限 `HG_EXTRA`
 - 抖音榜：`douyin_charts()`，单剧页数量 `DETAIL_TOP`，走势 / 封面保留天数 `CHART_DAYS`
 - ReelShort：`reelshort(limit=12)`
 - 新增一类来源：写抓取函数，在 `main()` 里调用并往 `status` 追加一条 `{name, ok, count}`
@@ -103,12 +98,16 @@ GitHub Pages（index.html 读取同目录 data.json + picks.json，每 10 分钟
 
 **红果榜**（`hongguo()`）：
 - `hg_num()` 把「43.1万」「7318万热度」换成整数；同一剧在多个榜的名次合并到 `ranks`
-- 热播榜（`all`）不足 50 部抛错；名次走势同样只留 30 天
+- 不按样式类名解析：官网类名会变（2026-11-11 起评分和题材丢失、2026-12-25 起整榜解析为 0，都是这个原因）
+- 每页失败重试 2 次；条数不足六成，或 `HG_NEED` 里的字段（热度、评分、类型、题材、预约数…）大面积为空，判为失败。热播总榜失败时整份红果数据沿用旧的，其它榜失败时只沿用那个榜
+- `base`：上一份内容不同的榜单，用来算名次升降；榜单没变时不更新，一天跑几次也不会被冲掉
+- `hg_highlights()` 生成今日看点：新剧榜、热搜榜、热播榜上升 3 名以上、热播榜里评分 ≥ 9 且评分人数 ≥ 1000，各取 3 部，理由只写榜单数字
+- 名次走势同样只留 30 天
 - 抖音榜的剧号就是红果剧集 id，所以能把两边数据按 id 合并（前端详情里同时显示红果数据和抖音日榜数据）
 
-**封面**（`dj_cover()`）：源图是约两个月后过期的签名链接，下载到 `covers/c/<id>.jpg`（带 Referer，小于 2000 字节视为失败）；不在任何榜上且文件超过 30 天的自动删除
+**封面**：红果新剧 / 热搜 / 预约 / 高分榜里没有本地封面的剧，直接用官网图片地址，不下载。其余由 `dj_cover()` 处理：源图是约两个月后过期的签名链接，下载到 `covers/c/<id>.jpg`（带 Referer，小于 2000 字节视为失败）；不在任何榜上且文件超过 30 天的自动删除
 
-**容错**：任一来源失败时沿用上一份 `data.json` 对应字段，`status` 里标 `ok: false, stale: true`
+**容错**：任一来源失败时沿用上一份 `data.json` 对应字段，`status` 里标 `ok: false, stale: true`；红果榜失败或超过 24 小时没更新时，页面顶部的数据日期会变色提醒，workflow 在提交数据之后报红
 
 ---
 
@@ -124,7 +123,7 @@ GitHub Pages（index.html 读取同目录 data.json + picks.json，每 10 分钟
   "industry":   [新闻, …],                      最多 240 条
   "ai":         [新闻, …],                      最多 240 条
   "douyin":     { date, hot, praise, upcoming, detail, history, stats },
-  "hongguo":    { updated, date, boards, items, extra, history },
+  "hongguo":    { updated, date, fetched_at, boards, base, items, extra, history, highlights },
   "overseas":   [ReelShort 条目, …],
   "status":     [{ "name": "短剧 when:14d", "ok": true, "count": 100 }, …]
 }
@@ -165,8 +164,12 @@ GitHub Pages（index.html 读取同目录 data.json + picks.json，每 10 分钟
 {
   "updated": "10月22日",                          红果页面上的「X月X日已更新」
   "date": "2026-10-22",
-  "boards": { "all": [id…], "real": [id…], "ai": [id…], "comic": [id…] },
-  "items": { "<id>": { id, name, heat, new, score, fav, like, tags, desc, ranks: { all: 1, ai: 1 }, cover } },
+  "fetched_at": "2026-12-25T20:20:37+08:00",      最近一次抓取成功的时间
+  "boards": { "all", "real", "ai", "comic", "new", "search", "reserve", "prestige": [id…] },
+  "base": { "all": [id…], … },                    上一份榜单，算名次升降用
+  "items": { "<id>": { id, name, form, tags, cast, heat, score, scorers, fav, like, share, episodes, new, boom, desc,
+                       search（热搜值）, reserve（预约人数）, expect（期待值）, online（预计上线）, ranks: { all: 1, comic: 1 }, cover } },
+  "highlights": { "summary": "…", "items": [{ id, kind: "new | search | rise | score", label, why }] },
   "extra": { "<id>": { name, heat, score, like, fav, tags, desc, _d } },    补抓的红果详情
   "history": { "<id>": { "2026-10-22": 1 } }
 }
@@ -174,7 +177,7 @@ GitHub Pages（index.html 读取同目录 data.json + picks.json，每 10 分钟
 
 ReelShort（`overseas[]`）：`title / cover / synopsis / episodes / views / likes / tags / url / shelf(top|new)`
 
-**picks.json**（Skill 维护）：
+**picks.json**（旧的每周编辑推荐，2026-12-25 起页面不再读取，文件保留）：
 
 ```
 {
@@ -197,7 +200,6 @@ ReelShort（`overseas[]`）：`title / cover / synopsis / episodes / views / lik
 
 | 类型 | 地址 | 内容 |
 |------|------|------|
-| 编辑推荐 | `#/item/pick/<picks 下标>` | 概况、剧情、为什么火、来源、本周其它同类；能在红果榜找到同名剧时给「▶ 在红果看」 |
 | 红果榜剧 | `#/item/hg/<红果剧集 id>` | 红果数据（各榜名次、热度、评分、收藏、点赞）、简介、抖音日榜数据、红果名次走势、同类在榜 |
 | 抖音榜剧 | `#/item/dj/<slug>` | 今日排名、较昨日、在榜天数、连续前十、平均排名、首次上榜、排名走势、数据解读、同题材在榜；剧号是红果 id 时合并红果数据 |
 | ReelShort | `#/item/reel/<book_id>` | 集数、播放、点赞、英文简介、同榜热播 |
@@ -205,7 +207,7 @@ ReelShort（`overseas[]`）：`title / cover / synopsis / episodes / views / lik
 
 | 列表 key | 地址参数 |
 |----------|----------|
-| `hg` 红果官方热播榜 | `b`：all / real / ai / comic；`sort`：rank / heat / score / fav / like；`tag`：题材 |
+| `hg` 红果官方榜单 | `b`：hot / new / search / reserve / prestige；`f`：comic / ai / real；`tag`：题材；`sort`：rank / heat / score / move / search / reserve / online / fav / like（按榜显示可用项） |
 | `hot` 抖音短剧热播榜 | `form`：AI短剧 / 漫剧 / 真人剧；`subject`：题材；`tag`：标签；`new=1`：今日新上榜；`sort`：rank / rise / days / heat |
 | `upcoming` 预约榜 | — |
 | `praise` 口碑宝藏 | — |
@@ -213,12 +215,12 @@ ReelShort（`overseas[]`）：`title / cover / synopsis / episodes / views / lik
 | `ai` AI 影响 | `senti`：positive / negative / neutral；`sort`：new / hot |
 
 **本项目特有**：
-- 三个页签（热门推荐 / 行业新闻 / AI 影响），页签、AI / 真人筛选、主题存 `localStorage`（前缀 `dp:`）
-- 热门推荐页：红果官方热播榜四个榜切换（TOP10 海报墙）、抖音榜榜首横幅与 TOP10 金银铜名次、排名飙升 / 新上榜 / 预约 / 口碑横滑卡片、题材热度
+- 三个页签（热门推荐 / 行业新闻 / AI 影响），页签、主题存 `localStorage`（前缀 `dp:`）
+- 热门推荐页顺序：数据日期 → 榜首横幅 → 红果五个榜切换 + 类型筛选（前十名，电脑海报墙、手机一行一部）→ 今日看点 → 抖音榜分类与题材、飙升、新上榜 → 海外；侧栏是预约榜里的「即将上线」
 - 「▶ 在红果看」直达 `hongguoduanju.com/player/<id>`
 - 排名走势小图 `rankSpark()`
 - AI 影响页顶部近 7 天舆论温度条
-- `⌘K` 搜索，每 10 分钟自动重读 `data.json` / `picks.json`（`cache: 'no-cache'`）
+- `⌘K` 搜索，每 10 分钟自动重读 `data.json`（`cache: 'no-cache'`）
 
 ---
 
@@ -235,22 +237,6 @@ python3 -m http.server 8799            # 浏览器打开 http://localhost:8799
 
 ---
 
-## Skill 流程
-
-`/go-drama-picks`（`~/.claude/skills/go-drama-picks/SKILL.md`）每周更新「热门推荐」里的编辑推荐（`picks.json`）。海外 ReelShort 和红果 / 抖音榜由爬虫自动抓，不在 Skill 范围。
-
-| 步骤 | 做什么 | 技术 / 规则 |
-|------|--------|-------------|
-| 1. 并发检索 | ① WebFetch `duanjugongcheng.com/cn/bangdan` 拿最新日榜日期，再抓 `/cn/bangdan/<日期>` 的 TOP40（剧名、题材、热播指数、是否新上榜，TOP10 标漫剧 / AI短剧 / 真人剧）；② WebSearch「红果短剧 三大榜单 总榜 漫剧榜 AI短剧榜 <年月>」；③「真人短剧 热播榜 <月> 红果」；④「DataEye 短剧热力榜 <年月>」；⑤「AI短剧 爆款 <年月>」；⑥ 命令后带关键词时加一条定向搜索 | WebFetch + WebSearch，全部并发 |
-| 2. 筛选 | 只用近 14 天榜单，日期不明或年份不对的丢弃；AI / 真人归类必须有来源依据；简介不得编造；10–16 部，真人至少 3 部；同一系列只留最新一季 | Claude 判断 |
-| 3. 写 picks.json | 先读现有文件再整体覆盖；排序 AI 剧按热度在前、真人剧在后 | 结构见「数据结构」 |
-| 4. 封面 | curl 下载最近 3–4 天日榜页到 scratchpad → 提取 `<img src="…fqnovelpic…" alt="<剧名>封面">`（HTML 反转义）→ 剧名去空格标点后完全一致优先匹配 → 存 `covers/<novel-pic/ 后哈希前 16 位>.jpg`；匹配不到就省略 `cover`；删除不再被引用的旧图 | Bash curl |
-| 5. 校验 | `python3 -c "import json;json.load(open('picks.json'))"` | |
-| 6. 预览 | `python3 -m http.server 8799 --bind 127.0.0.1`，列出本次剧目和与上一版的增删 | |
-| 7. 推送 | **用户确认后**：`git pull --rebase` → `git add -A picks.json covers/` → `git commit -m "data: 更新热门推荐 YYYY-MM-DD"` → `git push` | GitHub Pages 自动生效（不触发爬虫，workflow 的 push 只监听 scraper.py 和 workflow 文件） |
-
----
-
 ## 自动更新机制
 
 | 触发方式 | 时机 |
@@ -258,12 +244,11 @@ python3 -m http.server 8799            # 浏览器打开 http://localhost:8799
 | GitHub Actions 定时任务 | `cron: '17 */3 * * *'` = UTC 每 3 小时第 17 分 = **北京时间 02:17 / 05:17 / 08:17 / 11:17 / 14:17 / 17:17 / 20:17 / 23:17**（高峰期可能延迟） |
 | 修改爬虫后 push | push 到 main 且改动了 `scraper.py` 或 `.github/workflows/scrape.yml` 时，约 1-2 分钟后触发 |
 | GitHub Actions 手动 dispatch | 按需触发（Actions → Drama News Scraper → Run workflow） |
-| `/go-drama-picks` Skill | 每周手动执行，push `picks.json` 后 GitHub Pages 生效 |
-| 页面自动刷新 | 已打开的页面每 10 分钟重读 `data.json` 和 `picks.json` |
+| 页面自动刷新 | 已打开的页面每 10 分钟重读 `data.json` |
 
 - **心跳**：没有单独的 `last_*.txt`；`data.json` 的 `updated_at` 每次运行都变，所以每次都会产生 `data: update drama news …` 提交，仓库保持活跃
 - **60 天停用**：仓库 60 天没有提交时 GitHub 会自动停用定时任务（需在 Actions 页面重新启用）；正常每 3 小时一次提交不会触发停用，但一旦被停用就不再有新提交，需要手动启用
-- 提交前 `git pull --rebase`，避免和 Skill 的 push 冲突；`concurrency: scrape` 不取消正在运行的任务
+- 提交前 `git pull --rebase`，避免和手动 push 冲突；`concurrency: scrape` 不取消正在运行的任务
 
 ---
 
@@ -274,7 +259,7 @@ python3 -m http.server 8799            # 浏览器打开 http://localhost:8799
 | `index.html` | 单页前端（含内联 kit 组件），深色 / 浅色主题，手机适配，⌘K 搜索 |
 | `scraper.py` | 红果榜 + 抖音榜 + 新闻 + ReelShort 抓取、分类、去重 |
 | `covers/c/` | 红果 / 抖音榜单封面（爬虫维护，不在榜超过 30 天自动删除） |
-| `covers/*.jpg` | 编辑推荐封面（Skill 维护） |
+| `covers/*.jpg` | 旧编辑推荐的封面（页面不再使用，保留） |
 | `data.json` | 爬虫输出（自动提交） |
-| `picks.json` | 编辑推荐（Skill 维护） |
+| `picks.json` | 旧编辑推荐（页面不再读取，保留） |
 | `.github/workflows/scrape.yml` | 定时任务 |
