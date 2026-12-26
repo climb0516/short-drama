@@ -168,8 +168,6 @@
     .banner .badge.plain { background: rgba(0,0,0,.45); color: #f1eef4; backdrop-filter: blur(6px); }
     .banner .badge.ai, .banner .badge.live { backdrop-filter: blur(6px); background: color-mix(in srgb, var(--panel-solid) 55%, transparent); }
     .banner-rank { position: absolute; top: 10px; right: 12px; z-index: 1; font-size: 12px; font-weight: 800; color: #fff; padding: 2px 9px; border-radius: 999px; background: var(--grad); box-shadow: 0 2px 10px rgba(0,0,0,.3); }
-    .summary-box { padding: 14px 16px; margin-bottom: 16px; font-size: 13.5px; color: var(--text-2); display: flex; gap: 10px; }
-    .summary-box b { color: var(--text-1); }
 
     /* 海外热播 */
     .reel-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
@@ -359,8 +357,6 @@
     .tag.f-ai { color: var(--ai); border-color: color-mix(in srgb, var(--ai) 40%, transparent); }
     .tag.f-comic { color: var(--comic); border-color: color-mix(in srgb, var(--comic) 40%, transparent); }
     .tag.f-live { color: var(--live); border-color: color-mix(in srgb, var(--live) 40%, transparent); }
-    .dj-cats { padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
-    .dj-cats > div { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
     .dj-cat-k { width: 64px; flex-shrink: 0; font-size: 12px; color: var(--text-3); font-weight: 600; }
     .dj-two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 24px; }
     .dj-two > .panel { padding: 12px 14px 6px; min-width: 0; }
@@ -409,36 +405,39 @@
     .dj-hero-d { font-size: 13px; line-height: 1.6; color: rgba(255,255,255,.75); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; max-width: 640px; }
     .dj-hero-n { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; font-size: 13px; color: rgba(255,255,255,.72); }
     .dj-hero-n b { font-size: 30px; font-weight: 800; color: #fff; letter-spacing: -0.02em; }
-    .dj-stats { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid rgba(255,255,255,.1); }
-    .dj-stats div { padding: 12px 22px; color: rgba(255,255,255,.65); font-size: 12px; }
-    .dj-stats div + div { border-left: 1px solid rgba(255,255,255,.1); }
-    .dj-stats b { display: block; color: #fff; font-size: 17px; font-weight: 800; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     /* 前三名金银铜 */
     .reel-rank.r1 { background: linear-gradient(135deg, #f7d774, #d4a017); color: #2a1d00; }
     .reel-rank.r2 { background: linear-gradient(135deg, #e5e7eb, #9ca3af); color: #1f2937; }
     .reel-rank.r3 { background: linear-gradient(135deg, #f0b27a, #b9682e); color: #2a1300; }
-    /* 横滑卡片（参考杭州周末「看展」） */
-    .hs { display: grid; grid-auto-flow: column; grid-auto-columns: 196px; gap: 14px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x mandatory; scrollbar-width: thin; }
-    .hs > * { scroll-snap-align: start; }
-    .pcard { display: flex; flex-direction: column; overflow: hidden; border-radius: 14px; padding: 0; transition: transform .15s; }
-    .pcard:hover { transform: translateY(-3px); }
-    .pcard:hover .pc-title { color: var(--accent); }
-    .pc-poster { position: relative; aspect-ratio: 3/4; background: var(--ph, var(--panel-2)) center / cover no-repeat; }
-    .pc-poster img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-    .pc-badge { position: absolute; left: 8px; top: 8px; z-index: 1; font-size: 12px; font-weight: 800; padding: 2px 8px; border-radius: 7px; background: rgba(0,0,0,.6); color: #fff; }
-    .pc-badge.gold { background: linear-gradient(135deg, #f7d774, #d4a017); color: #2a1d00; }
-    .pc-body { padding: 11px 12px 12px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
-    .pc-title { font-size: 14px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-    .pc-meta { font-size: 12px; color: var(--text-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .pc-why { font-size: 12px; color: var(--text-2); line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-    .pc-tags { display: flex; gap: 5px; flex-wrap: wrap; margin-top: auto; padding-top: 6px; }
-    .pt { font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 6px; border: 1px solid; white-space: nowrap; }
-    .pt.green { color: var(--pos); border-color: color-mix(in srgb, var(--pos) 45%, transparent); background: color-mix(in srgb, var(--pos) 10%, transparent); }
-    .pt.red { color: var(--neg); border-color: color-mix(in srgb, var(--neg) 45%, transparent); background: color-mix(in srgb, var(--neg) 10%, transparent); }
-    .pt.gold { color: var(--live); border-color: color-mix(in srgb, var(--live) 45%, transparent); background: color-mix(in srgb, var(--live) 10%, transparent); }
-    .pt.f-ai { color: var(--ai); border-color: color-mix(in srgb, var(--ai) 45%, transparent); }
-    .pt.f-comic { color: var(--comic); border-color: color-mix(in srgb, var(--comic) 45%, transparent); }
-    .pt.f-live { color: var(--live); border-color: color-mix(in srgb, var(--live) 45%, transparent); }
+    /* 今日看点：四类，每类两行，小封面 */
+    .hl-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .hl { padding: 12px 14px 6px; --c: var(--ai); min-width: 0; }
+    .hl.green { --c: var(--pos); } .hl.gold { --c: var(--live); } .hl.red { --c: var(--neg); }
+    .hl h3 { display: flex; align-items: baseline; gap: 8px; font-size: 14px; margin-bottom: 2px; }
+    .hl h3 a { color: var(--c); font-weight: 800; white-space: nowrap; }
+    .hl h3 small { font-size: 12px; font-weight: 500; color: var(--text-3); }
+    .hl-row { display: flex; gap: 10px; padding: 9px 0; border-top: 1px solid var(--line); }
+    .hl h3 + .hl-row { border-top: 0; }
+    .hl-row > .dj-cv { flex-shrink: 0; overflow: hidden; } .hl-row .dj-cv img { width: 100%; height: 100%; object-fit: cover; display: block; } .hl-row > div { min-width: 0; flex: 1; }
+    .hl-t { display: block; font-size: 14px; font-weight: 700; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .hl-row:hover .hl-t { color: var(--accent); }
+    .hl-m { display: block; font-size: 11.5px; color: var(--text-3); }
+    .hl-row p { font-size: 12.5px; line-height: 1.5; color: var(--text-2); margin-top: 2px; }
+    .hl-row p b { color: var(--text-1); }
+    /* 榜单后五名：一行一部，不放封面 */
+    .hg-heat { display: flex; align-items: center; gap: 8px; font-size: 12.5px; } .hg-heat b { color: var(--text-2); }
+    .hero-note { font-size: 12.5px; color: var(--text-3); margin: 0 0 10px; }
+    .hg-lines { margin-top: 14px; padding: 2px 14px; }
+    .hg-line { display: grid; grid-template-columns: 26px minmax(0, auto) minmax(0, 1fr) auto 40px; gap: 10px; align-items: center; padding: 8px 0; border-top: 1px solid var(--line); }
+    .hg-line:first-child { border-top: 0; }
+    .hg-line .dj-rk { font-size: 14px; } .hg-line b { font-size: 13.5px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .hg-line:hover b { color: var(--accent); }
+    .hg-line small { font-size: 12px; color: var(--text-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .hg-n { font-size: 12.5px; color: var(--text-2); white-space: nowrap; } .hg-mv { text-align: right; white-space: nowrap; }
+    .dy-entry { display: flex; align-items: center; gap: 10px; margin-top: 18px; padding: 12px 14px; font-size: 13.5px; }
+    .dy-entry b { white-space: nowrap; } .dy-entry span { flex: 1; min-width: 0; font-size: 12.5px; color: var(--text-3); } .dy-entry i { font-style: normal; color: var(--text-2); }
+    .dy-entry:hover b { color: var(--accent); }
+    .dy-stats { margin-bottom: 14px; }
     .hs-chips { margin-bottom: 12px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
     /* 分类 + 题材热度 */
     .dj-cat2 { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 14px; }
@@ -453,10 +452,7 @@
     .dj-pairs { margin-top: 12px; display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
     @media (max-width: 760px) {        /* 放在上面这些样式之后，才能覆盖 */
       .dj-hero-in { grid-template-columns: 92px minmax(0, 1fr); gap: 14px; padding: 16px; }
-      .dj-hero-t h1 { font-size: 19px; } .dj-hero-n b { font-size: 24px; }
-      .dj-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .dj-stats div { padding: 10px 16px; } .dj-stats div:nth-child(3) { border-left: 0; } .dj-stats div:nth-child(n+3) { border-top: 1px solid rgba(255,255,255,.1); }
-      .hs { grid-auto-columns: 150px; gap: 10px; }
+      .dj-hero-t h1 { font-size: 19px; } .dj-hero-n { gap: 4px 12px; } .dj-hero-n b { font-size: 24px; }
       .dj-cat2 { grid-template-columns: 1fr; }
       .dj-forms { flex-direction: row; } .dj-form { flex: 1; padding: 10px 12px; } .dj-form span { font-size: 18px; }
       .dj-form div { flex-direction: column; align-items: flex-start; gap: 2px; }
@@ -480,17 +476,18 @@
       .seg button { padding: 7px 9px; font-size: 12.5px; }
       /* 手机上前十名排成一行一部，十部都看得到 */
       .dj-top { grid-template-columns: minmax(0, 1fr); gap: 0; }
-      .dj-top .reel { display: grid; grid-template-columns: 66px minmax(0, 1fr); column-gap: 12px; row-gap: 5px; align-content: center; padding: 9px 0; border-top: 1px solid var(--line); }
+      .dj-top .reel { display: grid; grid-template-columns: 54px minmax(0, 1fr); column-gap: 12px; row-gap: 5px; align-content: center; padding: 9px 0; border-top: 1px solid var(--line); }
       .dj-top .reel:first-child { border-top: 0; }
       .dj-top .reel-cover { grid-row: 1 / 4; border-radius: 9px; }
-      .dj-top .reel-cover, .dj-top .reel-cover img { width: 66px; }
+      .dj-top .reel-cover, .dj-top .reel-cover img { width: 54px; }
       .dj-top .reel { position: relative; grid-template-rows: auto auto auto; }
       .dj-top .reel-cover { position: static; } .dj-top .reel-cover img { border-radius: 9px; }
       .dj-top .reel-rank { top: 13px; left: 4px; }
-      .dj-top .reel-views { position: absolute; left: 78px; right: auto; bottom: 11px; background: none; color: var(--text-2); font-size: 12.5px; font-weight: 700; padding: 0; }
       .dj-top h5 { font-size: 14.5px; -webkit-line-clamp: 1; }
       .dj-top .tags { flex-wrap: nowrap; overflow: hidden; margin-top: 0; } .dj-top .tags > * { flex-shrink: 0; }
-      .dj-two .dj-row:nth-child(n+6) { display: none; }
+      .hl-grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+      .hg-lines { margin-top: 6px; } .hg-line { grid-template-columns: 22px minmax(0, 1fr) auto 38px; gap: 8px; } .hg-line small { display: none; }
+      .reel-home { display: flex; overflow-x: auto; scrollbar-width: none; gap: 10px; } .reel-home .reel { flex: 0 0 112px; }
       .tagrow { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .tagrow a { flex-shrink: 0; }
     }
     /* 可点开详情的元素 */
@@ -794,14 +791,33 @@ const phCls = (r, i) => 'ph-' + ((r.tags?.[0] || r.title || '').length + i) % 4;
 const HOME_N = 20;   // 新闻页签首页条数，其余进列表页
 
 // ── 渲染：热门推荐 ──
-function renderPicks() {
-  const reels = (DATA.overseas || []).filter(r => r.shelf === 'top' && match(r.title + ' ' + (r.tags || []).join(' ')));
-  const fresh = (DATA.overseas || []).filter(r => r.shelf === 'new' && match(r.title + ' ' + (r.tags || []).join(' ')));
-
-  return renderFresh() + renderHero() + renderHgTop() + renderHighlights() + renderCharts() + `
-    <h2 class="section-title">🌏 海外热播 · ReelShort TOP<small>自动抓取 · 点开看简介</small></h2>
-    ${reels.length ? `<div class="reel-grid">${reels.map((r, i) => reelCard(r, i + 1)).join('')}</div>` : '<div class="panel empty">暂无数据</div>'}
-    ${fresh.length ? `<h2 class="section-title">🆕 ReelShort 新上线</h2><div class="reel-grid">${fresh.map(r => reelCard(r)).join('')}</div>` : ''}
+// 首页一次算好各模块放哪些剧：榜首卡 → 榜单前十 → 今日看点 → 侧栏即将上线，前面出现过的后面不再放
+function homePlan() {
+  const tabs = HG_TABS.filter(([k]) => hgList(k, '').length), tab = tabs.find(([k]) => k === state.hgb) || tabs[0];
+  const hero = state.q ? null : hgBoard('all')[0];               // 搜索时不放榜首卡，只看匹配结果
+  const plan = { tabs, tab, hero, forms: [], f: '', list: [], heroRank: 0, hl: [], soon: [] };
+  if (tab) {
+    const b = tab[0];
+    plan.forms = hgForms(b);
+    plan.f = plan.forms.some(x => x[0] === state.hgf) ? state.hgf : '';
+    const list = hgList(b, plan.f).filter(x => match(hgText(x)));
+    const i = hero ? list.findIndex(x => x.id === hero.id) : -1;
+    plan.heroRank = i >= 0 && i < 10 ? list[i].rank : 0;
+    plan.list = list.filter(x => x.id !== hero?.id).slice(0, 10);
+  }
+  const shown = new Set([hero, ...plan.list].filter(Boolean).flatMap(x => [x.id, x.name]));   // 同一部剧可能有两个 id，剧名也要比
+  if (!state.q) plan.hl = pickHighlights(shown);
+  plan.hl.forEach(g => g.items.forEach(x => shown.add(x.id).add(x.name)));
+  plan.soon = hgBoard('reserve').filter(x => !shown.has(x.id) && !shown.has(x.name) && onlineDay(x) < Infinity).sort((a, b) => onlineDay(a) - onlineDay(b) || b.reserve - a.reserve).slice(0, 6);
+  return plan;
+}
+const REEL_HOME = 5;
+const reelMatch = shelf => (DATA.overseas || []).filter(r => (!shelf || r.shelf === shelf) && match(r.title + ' ' + (r.tags || []).join(' ')));
+function renderPicks(plan) {
+  const reels = state.q ? reelMatch() : reelMatch('top').slice(0, REEL_HOME);
+  return renderFresh() + renderHero(plan) + renderHgTop(plan) + renderHighlights(plan) + renderDyEntry() + `
+    <h2 class="section-title">🌏 海外热播 · ReelShort<small>点开看简介</small><a class="kit-morelink" href="#/list/reel">TOP 和新上线 →</a></h2>
+    ${reels.length ? `<div class="reel-grid reel-home">${reels.map((r, i) => reelCard(r, state.q ? 0 : i + 1)).join('')}</div>` : `<div class="panel empty">${state.q ? '没有匹配的剧' : '暂无数据'}</div>`}
   `;
 }
 function reelCard(r, rank) {
@@ -845,14 +861,7 @@ function rankSpark(h) {
     <text x="${W - P}" y="${H - 2}" font-size="11" fill="var(--text-3)" text-anchor="end">${e.at(-1)[0].slice(5)}</text>
     <text x="${W - P}" y="12" font-size="11" fill="var(--text-3)" text-anchor="end">最高 第 ${lo} 名</text></svg>`;
 }
-// 横滑卡片（参考杭州周末「看展」）：海报 + 标题 + 一行信息 + 底部彩色标签
 const formCls = f => FORM_CLS[f] || 'live';
-function pCard(href, item, { cover, badge, badgeCls = '', title, meta, why, tags, ph }) {
-  return `<a class="panel pcard" href="${href}" data-kit-item="${item}">
-    <div class="pc-poster ph-${ph}">${cover ? `<img src="${esc(cover)}" alt="" loading="lazy" onerror="this.remove()">` : ''}${badge ? `<span class="pc-badge ${badgeCls}">${badge}</span>` : ''}</div>
-    <div class="pc-body"><div class="pc-title">${esc(title)}</div>${meta ? `<div class="pc-meta">${esc(meta)}</div>` : ''}${why ? `<div class="pc-why">${esc(why)}</div>` : ''}
-      <div class="pc-tags">${tags.filter(Boolean).join('')}</div></div></a>`;
-}
 // 数据日期：正常时一行小字；红果榜抓取失败或超过一天没更新时变色提醒
 function renderFresh() {
   const h = HGD(), bad = (DATA.status || []).filter(s => !s.ok && /^红果短剧官网/.test(s.name));
@@ -863,8 +872,9 @@ function renderFresh() {
     : bad.length ? `${bad.map(s => esc(s.name.replace('红果短剧官网 ', ''))).join('、')}暂时没更新成功，显示的是上一次的数据` : `红果榜单已更新到 ${esc(h.updated)}`;
   return `<div class="fresh ${main || old ? 'bad' : bad.length ? 'warn' : ''}"><i></i><span>${msg}</span><small>${at ? `抓取于 ${ago(at)}` : ''}</small></div>`;
 }
-function renderHero() {
-  const d = DY(), s = d.stats || {}, hgTop = hgBoard('all')[0];
+function renderHero({ hero: hgTop }) {
+  const d = DY();
+  if (state.q) return '';
   if (!hgTop && !(d.hot || []).length) return '';
   const dj = hgTop && djById(hgTop.id), top = hgTop ? { ...dj, ...hgTop, form: hgForm(hgTop) } : d.hot[0];
   return `
@@ -875,45 +885,91 @@ function renderHero() {
           <h1>${esc(top.name)}</h1>
           <div class="tags">${[...new Set([top.form, top.subject, ...(top.tags || [])])].filter(Boolean).slice(0, 4).map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>
           ${hgTop?.desc ? `<p class="dj-hero-d">${esc(hgTop.desc)}</p>` : ''}
-          <div class="dj-hero-n"><span><b>${hgTop ? fmtW(hgTop.heat) : top.heat}</b> ${hgTop ? '热度' : '热播指数'}</span>${hgTop?.score ? `<span><b class="sm">★ ${sc(hgTop.score)}</b> 评分</span>` : ''}${hgTop?.fav ? `<span>${fmtW(hgTop.fav)}收藏</span>` : ''}${top.top10 ? `<span>连续 ${top.top10} 天进前十</span>` : ''}</div>
+          <div class="dj-hero-n"><span><b>${hgTop ? fmtW(hgTop.heat) : top.heat}</b> ${hgTop ? '热度' : '热播指数'}</span>${hgTop?.score ? `<span><b class="sm">★ ${sc(hgTop.score)}</b> 评分</span>` : ''}${hgTop?.fav ? `<span>${fmtW(hgTop.fav)}收藏</span>` : ''}${top.top10 ? `<span>抖音日榜前十 ${top.top10} 天</span>` : ''}</div>
         </div>
       </div>
-      <div class="dj-stats"><div>今日新上榜<b>${s.new ?? '—'} 部</b></div><div>占比最高<b>${esc(s.top_form || '—')} ${s.top_form_share ?? ''}%</b></div>
-        <div>最热组合<b>${esc(s.hot_pair || '—')}</b></div><div>预约总人数<b>${fmtNum(s.reserve_total) || '—'}</b></div></div>
     </section>`;
 }
-// 今日看点：scraper.py 每次抓取时按官方榜单数字自动挑选
-const HL_CLS = { new: 'f-ai', search: 'red', rise: 'green', score: 'gold' };
-function renderHighlights() {
-  const hl = HGD().highlights, list = (hl?.items || []).map(x => ({ ...x, d: hgGet(x.id) })).filter(x => x.d && match(hgText(x.d)));
-  if (!hl?.items?.length) return '';
-  return `<h2 class="section-title">⭐ 今日看点<small>按红果官方榜单数字自动挑选 · ${esc(HGD().updated || '')}</small></h2>
-    ${hl.summary ? `<div class="panel summary-box"><span>📊</span><div>${esc(hl.summary)}</div></div>` : ''}
-    ${list.length ? `<div class="hs">${list.map(({ d, id, kind, label, why }) => pCard(`#/item/hg/${id}`, `hg/${id}`, {
-      cover: d.cover, title: d.name, meta: [hgForm(d), ...(d.tags || []).slice(0, 2)].filter(Boolean).join(' · '), why, ph: formCls(hgForm(d)),
-      tags: [`<span class="pt ${HL_CLS[kind] || ''}">${esc(label)}</span>`] })).join('')}</div>` : '<div class="panel empty">没有匹配的剧</div>'}`;
+// 今日看点：只用榜单数字的对比来挑，每类最多两部；shown 是首页上面已经完整展示的剧
+const wan1 = n => n >= 1e5 ? fmtW(n) : n >= 1e4 ? +(n / 1e4).toFixed(1) + '万' : String(n);
+const median = a => { const v = [...a].sort((x, y) => x - y), m = v.length >> 1; return !v.length ? 0 : v.length % 2 ? v[m] : (v[m - 1] + v[m]) / 2; };
+function pickHighlights(shown) {
+  const all = hgBoard('all'), hotRank = new Map(all.map(x => [x.id, x.rank])), used = new Set(shown), series = new Set();
+  const take = (list, n = 2) => {
+    const out = [];
+    for (const x of list) {
+      if (out.length >= n) break;
+      const key = x.name.slice(0, 4);                             // 同一系列的不同季只选一部
+      if (used.has(x.id) || used.has(x.name) || series.has(key)) continue;
+      used.add(x.id); series.add(key); out.push(x);
+    }
+    return out;
+  };
+  const rise = all.filter(x => typeof x.move === 'number' && x.move >= 5).sort((a, b) => b.move - a.move)
+    .map(x => ({ ...x, why: `热播榜从上一期第 ${x.rank + x.move} 名升到第 <b>${x.rank}</b> 名，升了 <b>${x.move}</b> 名` }));
+  const enter = all.filter(x => x.move === 'in' && x.rank <= 30)
+    .map(x => ({ ...x, why: `上一期不在热播榜前 ${HGD().base.all.length} 名，这一期直接排到第 <b>${x.rank}</b> 名` }));
+  const dark = [...take(rise, 1), ...take(enter, 1)];
+  if (dark.length < 2) dark.push(...take([...rise, ...enter], 2 - dark.length));
+  const mid = median(all.filter(x => x.score).map(x => x.score));
+  const good = all.filter(x => x.score >= 9 && x.score > mid && x.scorers >= 10000).sort((a, b) => b.score - a.score || b.scorers - a.scorers)
+    .map(x => ({ ...x, why: `<b>${wan1(x.scorers)}</b>人打出 <b>${sc(x.score)}</b> 分，热播榜评分中位数是 ${sc(mid)}` }));
+  const search = hgBoard('search').filter(x => x.rank <= 20 && hotRank.get(x.id) - x.rank >= 20).sort((a, b) => (hotRank.get(b.id) - b.rank) - (hotRank.get(a.id) - a.rank))
+    .map(x => ({ ...x, why: `热搜第 <b>${x.rank}</b> 名，热播只排第 <b>${hotRank.get(x.id)}</b> 名，相差 ${hotRank.get(x.id) - x.rank} 名` }));
+  const book = hgBoard('reserve').filter(x => x.reserve), bookMid = median(book.map(x => x.reserve));
+  const wait = [...book].sort((a, b) => b.reserve - a.reserve).filter(x => x.reserve >= bookMid * 2)
+    .map(x => ({ ...x, why: `<b>${fmtW(x.reserve)}</b>人预约，是预约榜中位数（${fmtW(bookMid)}）的 ${(x.reserve / bookMid).toFixed(1)} 倍` }));
+  return [
+    { cls: 'green', name: '黑马', note: '名次蹿升 / 新进榜就靠前', href: '#/list/hg?sort=move', items: dark },
+    { cls: 'gold', name: '口碑', note: '评分高，且至少 1 万人打分', href: '#/list/hg?sort=score', items: take(good) },
+    { cls: 'red', name: '热搜反超热播', note: '搜的人多，热播还没跟上', href: '#/list/hg?b=search', items: take(search) },
+    { cls: 'ai', name: '最受期待', note: '还没上线，预约人数最多', href: '#/list/hg?b=reserve&sort=reserve', items: take(wait) },
+  ].filter(g => g.items.length);
 }
-function renderCharts() {
-  const d = DY(), hot = (d.hot || []).filter(x => match(djText(x))), s = d.stats || {};
-  if (!(d.hot || []).length) return '';
+function renderHighlights({ hl }) {
+  if (!hl.length) return '';
+  return `<h2 class="section-title">⭐ 今日看点<small>上面没出现过的剧，按榜单数字对比挑选</small></h2>
+    <div class="hl-grid">${hl.map(g => `<div class="panel hl ${g.cls}"><h3><a href="${g.href}">${g.name}</a><small>${g.note}</small></h3>
+      ${g.items.map(x => { const f = hgForm(x); return `<a class="hl-row" href="#/item/hg/${x.id}" data-kit-item="hg/${x.id}">
+        <i class="dj-cv ph-${formCls(f)}">${x.cover ? `<img src="${esc(x.cover)}" alt="" onerror="this.remove()">` : ''}</i>
+        <div><b class="hl-t">${esc(x.name)}</b><span class="hl-m">${esc([f, (x.tags || [])[0], x.reserve && !x.heat ? x.online : ''].filter(Boolean).join(' · '))}</span><p>${x.why}</p></div></a>`; }).join('')}</div>`).join('')}</div>`;
+}
+// 抖音日榜：首页只留一个入口，分析在 #/list/douyin
+function renderDyEntry() {
+  const d = DY(), n = (d.hot || []).length;
+  if (!n) return '';
+  const hit = state.q ? d.hot.filter(x => match(djText(x))).length : 0;
+  if (state.q && !hit) return '';
+  return `<a class="panel dy-entry" href="#/list/${state.q ? 'hot' : 'douyin'}"><b>📊 抖音短剧日榜</b><span>${state.q ? `有 ${hit} 部匹配「${esc(state.q)}」` : '分类与题材分析、排名飙升、新上榜、TOP100'}</span><i>→</i></a>`;
+}
+const DY_NAV = [['douyin', '分类与题材'], ['hot', 'TOP100'], ['upcoming', '预约榜'], ['praise', '口碑宝藏']];
+const dyNav = cur => DY_NAV.map(([k, n]) => ({ text: n, href: '#/list/' + k, on: k === cur }));
+KIT.list('douyin', (_, q, box) => {
+  const d = DY(), hot = (d.hot || []).filter(x => match(djText(x))), s = d.stats || {}, total = (d.hot || []).length;
   const subjects = Object.entries((d.hot || []).reduce((m, x) => (x.subject && (m[x.subject] = (m[x.subject] || 0) + 1), m), {})).sort((a, b) => b[1] - a[1]);
-  const rising = [...hot].filter(x => !x.new && x.change > 0).sort((a, b) => b.change - a.change).slice(0, 8);
-  const fresh = hot.filter(x => x.new).slice(0, 8);
-  const maxSub = subjects[0]?.[1] || 1, total = (d.hot || []).length;
-  return `
-    <h2 class="section-title">🗂 抖音短剧日榜 · 分类与题材热度<small>短剧工程整理 · 点任意一项看对应榜单</small><a class="kit-morelink" href="#/list/hot" style="margin-left:auto">抖音 TOP100 →</a></h2>
+  const rising = hot.filter(x => !x.new && x.change > 0).sort((a, b) => b.change - a.change).slice(0, 8);
+  const fresh = hot.filter(x => x.new).slice(0, 8), maxSub = subjects[0]?.[1] || 1;
+  box.innerHTML = KIT.shell({ title: '抖音短剧日榜', note: `${esc(d.date || '')} · 短剧工程整理 · 点任意一项看对应榜单`, chips: dyNav('douyin'),
+    body: !total ? '<div class="panel empty">暂无数据</div>' : `
+    <div class="kit-kv dy-stats"><div><small>今日新上榜</small><b>${s.new ?? '—'} 部</b></div><div><small>占比最高</small><b>${esc(s.top_form || '—')} ${s.top_form_share ?? ''}%</b></div>
+      <div><small>最热组合</small><b>${esc(s.hot_pair || '—')}</b></div><div><small>预约总人数</small><b>${fmtNum(s.reserve_total) || '—'}</b></div></div>
     <div class="dj-cat2">
       <div class="dj-forms">${(s.forms || []).map(f => `<a class="panel dj-form" href="#/list/hot?form=${encodeURIComponent(f.form)}" style="--c:var(--${formCls(f.form)});--w:${f.count / total * 100}%">
         <div><b>${esc(f.form)}</b><span>${f.count}<small>部 · ${Math.round(f.count / total * 100)}%</small></span></div><i></i></a>`).join('')}</div>
       <div class="panel dj-bars">${subjects.slice(0, 10).map(([k, n]) => `<a href="#/list/hot?subject=${encodeURIComponent(k)}"><span>${esc(k)}</span><i style="--w:${n / maxSub * 100}%"></i><b>${n}</b></a>`).join('')}</div>
     </div>
     <div class="dj-pairs"><span class="dj-cat-k" style="width:auto;margin-right:4px">热门组合</span>${(s.pairs || []).slice(0, 8).map(p => `<a class="chip" href="#/list/hot?tag=${encodeURIComponent(p.label.split('+')[0])}">${esc(p.label)}<span class="n">${p.count}</span></a>`).join('')}</div>
-
     <div class="dj-two">
       <div class="panel"><h3 class="dj-h">🚀 排名飙升<a class="kit-morelink" href="#/list/hot?sort=rise">全部 →</a></h3><div class="dj-list">${rising.map(x => djRow(x, `<span class="dj-up">↑${x.change}</span><small>第 ${x.rank} 名</small>`)).join('') || '<div class="empty">暂无</div>'}</div></div>
       <div class="panel"><h3 class="dj-h">🆕 今日新上榜<a class="kit-morelink" href="#/list/hot?new=1">全部 →</a></h3><div class="dj-list">${fresh.map(x => djRow(x, `<b>${x.heat}</b><small>第 ${x.rank} 名</small>`)).join('') || '<div class="empty">暂无</div>'}</div></div>
-    </div>`;
-}
+    </div>` });
+});
+KIT.list('reel', (_, q, box) => {
+  const top = reelMatch('top'), fresh = reelMatch('new');
+  box.innerHTML = KIT.shell({ title: '海外热播 · ReelShort', note: `${top.length + fresh.length} 部 · 取自官网首页`,
+    body: `${top.length ? `<h2 class="section-title" style="margin-top:4px">TOP</h2><div class="reel-grid">${top.map((r, i) => reelCard(r, i + 1)).join('')}</div>` : ''}
+      ${fresh.length ? `<h2 class="section-title">🆕 新上线</h2><div class="reel-grid">${fresh.map(r => reelCard(r)).join('')}</div>` : ''}${top.length + fresh.length ? '' : '<div class="panel empty">没有匹配的剧</div>'}` });
+});
 // ── 红果短剧官网 · 官方热播榜 ──
 const HGD = () => DATA.hongguo || {};
 const HG_BOARDS = [['all', '热播榜'], ['real', '真人剧热播榜'], ['ai', 'AI剧热播榜'], ['comic', '漫剧热播榜'], ['new', '新剧榜'], ['search', '热搜榜'], ['reserve', '预约榜'], ['prestige', '高分榜']];   // data.json 里的榜
@@ -939,21 +995,24 @@ function hgPoster(x, b) {
   return `<a class="reel" href="#/item/hg/${x.id}" data-kit-item="hg/${x.id}">
     <div class="reel-cover ph-${formCls(f)}">
       ${x.cover ? `<img src="${esc(x.cover)}" alt="" fetchpriority="high" onerror="this.style.display='none'">` : ''}
-      <span class="reel-rank${r <= 3 ? ' r' + r : ''}">#${r}</span><span class="reel-views">${hgMetric(x, b)}</span>
+      <span class="reel-rank${r <= 3 ? ' r' + r : ''}">#${r}</span>
     </div>
     <h5>${esc(x.name)}</h5>
-    <div class="tags">${hgMoveTag(x.move)}${b === 'reserve' && x.online ? `<span class="tag f-live">${esc(x.online.replace('预计', ''))}</span>` : ''}${f ? `<span class="tag f-${formCls(f)}">${esc(f)}</span>` : ''}${x.score && b !== 'prestige' ? `<span class="tag f-live">★ ${sc(x.score)}</span>` : ''}${x.new && b !== 'new' ? '<span class="tag f-ai">新剧</span>' : ''}${(x.tags || []).slice(0, 1).map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>
+    <div class="hg-heat"><b>${hgMetric(x, b)}</b>${hgMoveTag(x.move)}</div>
+    <div class="tags">${b === 'reserve' && x.online ? `<span class="tag f-live">${esc(x.online.replace('预计', ''))}</span>` : ''}${f ? `<span class="tag f-${formCls(f)}">${esc(f)}</span>` : ''}${x.score && b !== 'prestige' ? `<span class="tag f-live">★ ${sc(x.score)}</span>` : ''}${x.new && b !== 'new' ? '<span class="tag f-ai">新剧</span>' : ''}${(x.tags || []).slice(0, 1).map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>
   </a>`;
 }
-function renderHgTop() {
-  if (!(HGD().boards?.all || []).length) return '';
-  const tabs = HG_TABS.filter(([k]) => hgList(k, '').length), tab = tabs.find(([k]) => k === state.hgb) || tabs[0], b = tab[0];
-  const forms = hgForms(b), f = forms.some(x => x[0] === state.hgf) ? state.hgf : '';
-  const list = hgList(b, f).filter(x => match(hgText(x)));
-  return `<h2 class="section-title">红果官方榜单<small>${esc(HGD().updated || '')} · ${tab[2]}</small><a class="kit-morelink" href="#/list/hg?b=${b}${f ? '&f=' + f : ''}" style="margin-left:auto">完整榜单 →</a></h2>
+const hgLine = (x, b) => { const f = hgForm(x); return `<a class="hg-line" href="#/item/hg/${x.id}" data-kit-item="hg/${x.id}"><span class="dj-rk">${x.rank}</span><b>${esc(x.name)}</b>
+  <small>${esc([f, (x.tags || [])[0], b === 'reserve' ? (x.online || '').replace('预计', '') : ''].filter(Boolean).join(' · '))}</small><span class="hg-n">${hgMetric(x, b)}</span><span class="hg-mv">${hgMoveTag(x.move)}</span></a>`; };
+function renderHgTop({ tabs, tab, forms, f, list, hero, heroRank }) {
+  if (!tab) return '';
+  const b = tab[0];
+  return `<h2 class="section-title">红果官方榜单<small>${esc(HGD().updated || '')} · ${tab[2]}</small><a class="kit-morelink" href="#/list/hg?b=${b}${f ? '&f=' + f : ''}">完整榜单 →</a></h2>
     <div class="seg">${tabs.map(([k, n]) => `<button class="${k === b ? 'on' : ''}" data-hgb="${k}">${n}</button>`).join('')}</div>
     ${forms.length > 2 ? `<div class="chips hs-chips">${forms.map(([k, n]) => `<button class="chip ${k === f ? 'active' : ''}" data-hgf="${k}">${n}</button>`).join('')}</div>` : ''}
-    ${list.length ? `<div class="reel-grid dj-top">${list.slice(0, 10).map(x => hgPoster(x, b)).join('')}</div>` : '<div class="panel empty">没有匹配的剧</div>'}`;
+    ${heroRank ? `<div class="hero-note">第 ${heroRank} 名《${esc(hero.name)}》见上方大卡</div>` : ''}
+    ${list.length ? `<div class="reel-grid dj-top">${list.slice(0, 5).map(x => hgPoster(x, b)).join('')}</div>
+      ${list.length > 5 ? `<div class="panel hg-lines">${list.slice(5).map(x => hgLine(x, b)).join('')}</div>` : ''}` : '<div class="panel empty">没有匹配的剧</div>'}`;
 }
 // 抖音榜数据（短剧工程）按剧号合并进详情
 const djById = id => { const d = DY(); return [...(d.hot || []), ...(d.praise || []), ...(d.upcoming || [])].find(x => x.id === id); };
@@ -999,7 +1058,7 @@ KIT.list('hg', (_, q, box) => {
   if (tag && !tags.some(([k]) => k === tag)) tags.unshift([tag, 0]);
   const forms = hgForms(b);
   box.innerHTML = KIT.shell({ title: '红果官方榜单', note: `${esc(HGD().updated || '')} · ${list.length} 部${tag ? ' · ' + esc(tag) : ''}`,
-    chips: HG_TABS.filter(([k]) => hgList(k, '').length).map(([k, n]) => ({ text: n, href: url({ b: k, f: '', tag: '', sort: '' }), on: k === b })),
+    chips: HG_TABS.filter(([k]) => hgList(k, '').length).map(([k, n]) => ({ text: n, href: url({ b: k, f: '', tag: '', sort: '' }), on: k === b })).concat((DY().hot || []).length ? [{ text: '📊 抖音日榜', href: '#/list/douyin' }] : []),
     sort: sorts.map(k => [k, HG_SORTS[k]]), sortVal: sort,
     body: `${forms.length > 2 ? `<div class="kit-chips dj-subs">${forms.map(([k, n, c]) => `<a class="${k === f ? 'on' : ''}" href="${url({ f: k, tag: '' })}">${n}<small>${c}</small></a>`).join('')}</div>` : ''}
       <div class="kit-chips dj-subs tagrow"><a class="${tag ? '' : 'on'}" href="${url({ tag: '' })}">全部题材</a>${tags.map(([k, n]) => `<a class="${k === tag ? 'on' : ''}" href="${url({ tag: k })}">${esc(k)}<small>${n}</small></a>`).join('')}</div>
@@ -1043,20 +1102,21 @@ KIT.list('hot', (_, q, box) => {
   const set = (k, v) => { const p = new URLSearchParams(q); v ? p.set(k, v) : p.delete(k); return '#/list/hot' + (p.toString() ? '?' + p : ''); };
   const subjects = Object.entries(base.reduce((m, x) => (x.subject && (m[x.subject] = (m[x.subject] || 0) + 1), m), {})).sort((a, b) => b[1] - a[1]);
   box.innerHTML = KIT.shell({ title: '抖音短剧热播榜', note: `${esc(d.date || '')} · ${list.length} 部${subject ? ' · ' + esc(subject) : ''}${tag ? ' · 标签「' + esc(tag) + '」' : ''}${fresh ? ' · 新上榜' : ''}`,
-    chips: [{ text: '全部', href: set('form', ''), on: !form, count: base.length }, ...['AI短剧', '漫剧', '真人剧'].map(f => ({ text: f, href: set('form', f), on: form === f, count: base.filter(x => x.form === f).length }))],
+    chips: dyNav('hot'),
     sort: DJ_SORTS, sortVal: sort,
-    body: `<div class="kit-chips dj-subs"><a class="${subject ? '' : 'on'}" href="${set('subject', '')}">全部题材</a>${subjects.map(([k, n]) => `<a class="${k === subject ? 'on' : ''}" href="${set('subject', k)}">${esc(k)}<small>${n}</small></a>`).join('')}</div>
+    body: `<div class="kit-chips dj-subs"><a class="${form ? '' : 'on'}" href="${set('form', '')}">全部<small>${base.length}</small></a>${['AI短剧', '漫剧', '真人剧'].map(f => `<a class="${f === form ? 'on' : ''}" href="${set('form', f)}">${f}<small>${base.filter(x => x.form === f).length}</small></a>`).join('')}</div>
+      <div class="kit-chips dj-subs"><a class="${subject ? '' : 'on'}" href="${set('subject', '')}">全部题材</a>${subjects.map(([k, n]) => `<a class="${k === subject ? 'on' : ''}" href="${set('subject', k)}">${esc(k)}<small>${n}</small></a>`).join('')}</div>
       <div class="panel dj-list">${list.slice(0, listN).map(x => djRow(x)).join('') || '<div class="empty">没有符合条件的剧</div>'}</div>`,
     more: list.length > listN ? `加载更多（${listN} / ${list.length}）` : '' });
 });
 KIT.list('upcoming', (_, q, box) => {
   const list = (DY().upcoming || []).filter(x => match(djText(x)));
-  box.innerHTML = KIT.shell({ title: '即将上线 · 预约榜', note: `${list.length} 部 · 合计 ${fmtNum(DY().stats?.reserve_total)} 人预约`,
+  box.innerHTML = KIT.shell({ title: '抖音短剧预约榜', chips: dyNav('upcoming'), note: `${list.length} 部 · 合计 ${fmtNum(DY().stats?.reserve_total)} 人预约`,
     body: `<div class="panel dj-list">${list.map(x => djRow(x, `<b>${fmtNum(x.reserve)}</b><small>人预约</small>`)).join('')}</div>` });
 });
 KIT.list('praise', (_, q, box) => {
   const list = (DY().praise || []).filter(x => match(djText(x)));
-  box.innerHTML = KIT.shell({ title: '口碑宝藏', note: `${list.length} 部 · 好评分高、热度还没起来`,
+  box.innerHTML = KIT.shell({ title: '抖音短剧口碑宝藏', chips: dyNav('praise'), note: `${list.length} 部 · 好评分高、热度还没起来`,
     body: `<div class="panel dj-list">${list.map(x => djRow(x, `<b>★ ${x.score}</b><small>好评分</small>`)).join('')}</div>` });
 });
 
@@ -1152,9 +1212,8 @@ function renderAI() {
 }
 
 // ── 侧栏 ──
-function renderAside() {
+function renderAside({ soon }) {
   const ai = DATA.ai, all = sentiStats(ai);
-  const soon = hgBoard('reserve').filter(x => onlineDay(x) < Infinity).sort((a, b) => onlineDay(a) - onlineDay(b) || b.reserve - a.reserve).slice(0, 6), topDy = (DY().hot || []).slice(0, 5);
   const latestAI = ai.slice(0, 5);
   const statusOk = DATA.status.filter(s => s.ok).length;
   return `
@@ -1163,11 +1222,6 @@ function renderAside() {
       <div class="mini-list">${soon.map(x => `<div class="mini-item" data-kit-item="hg/${x.id}"><span class="mini-day">${esc(x.online.replace(/预计|上线|上架/g, ''))}</span><div>
         <div class="mini-title">${esc(x.name)}</div><div class="mini-sub">${esc([hgForm(x), (x.tags || [])[0]].filter(Boolean).join(' · '))} · ${fmtW(x.reserve)}人预约</div></div></div>`).join('')}</div>
     </div>` : ''}
-    <div class="panel widget">
-      <h3>📈 抖音短剧日榜<a class="kit-morelink" href="#/list/hot" style="margin-left:auto;font-size:12px">TOP100 →</a></h3>
-      <div class="mini-list">${topDy.map(x => `<div class="mini-item" data-kit-item="dj/${encodeURIComponent(x.slug)}"><span class="mini-rank">${x.rank}</span><div>
-        <div class="mini-title">${esc(x.name)}</div><div class="mini-sub">${esc(x.form)} · ${esc(x.subject)} · 热播 ${x.heat}</div></div></div>`).join('')}</div>
-    </div>
     <div class="panel widget">
       <h3>🤖 AI 影响 · 全部 ${ai.length} 篇<a class="kit-morelink" href="#/list/ai" style="margin-left:auto;font-size:12px">全部 →</a></h3>
       <div class="bar">${['positive', 'neutral', 'negative'].map(k => all[k] ? `<i style="width:${all[k] / (ai.length || 1) * 100}%;background:var(--${k.slice(0, 3)})"></i>` : '').join('')}</div>
@@ -1179,7 +1233,7 @@ function renderAside() {
     <div class="panel widget">
       <h3>📡 数据来源 · ${statusOk}/${DATA.status.length} 正常</h3>
       ${DATA.status.filter(s => !s.ok).map(s => `<div class="status-row"><span>${esc(s.name)}</span><span class="bad">失败</span></div>`).join('')}
-      <div class="foot">新闻：Google News 中英文 ${DATA.status.length - 1} 组关键词，每 3 小时抓取<br>海外热播：ReelShort 首页<br>红果榜：红果短剧官网（热播 / 新剧 / 热搜 / 预约 / 高分）<br>抖音榜：短剧工程（抖音官方日榜）<br>今日看点：按红果榜单数字自动挑选<br>最近抓取：${DATA.updated_at ? new Date(DATA.updated_at).toLocaleString('zh-CN', { hour12: false }) : '—'}</div>
+      <div class="foot">新闻：Google News 中英文 ${DATA.status.length - 1} 组关键词，每 3 小时抓取<br>海外热播：ReelShort 首页<br>红果榜：红果短剧官网（热播 / 新剧 / 热搜 / 预约 / 高分）<br>抖音榜：短剧工程（抖音官方日榜）<br>今日看点：对比红果各榜数字自动挑选<br>最近抓取：${DATA.updated_at ? new Date(DATA.updated_at).toLocaleString('zh-CN', { hour12: false }) : '—'}</div>
     </div>
   `;
 }
@@ -1255,9 +1309,10 @@ function render() {
   document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.tab === cur));
   $('#cnt-industry').textContent = DATA.industry.length || '';
   $('#cnt-ai').textContent = DATA.ai.length || '';
-  $('#aside').innerHTML = renderAside();
+  const plan = homePlan();
+  $('#aside').innerHTML = renderAside(plan);
   if (KIT.route($('#main'))) return;                     // #/list/… 列表页
-  $('#main').innerHTML = { picks: renderPicks, industry: renderIndustry, ai: renderAI }[state.tab]();
+  $('#main').innerHTML = { picks: renderPicks, industry: renderIndustry, ai: renderAI }[state.tab](plan);
 }
 
 document.addEventListener('click', e => {

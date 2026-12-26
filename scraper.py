@@ -468,37 +468,6 @@ def hg_detail(sid):
             "tags": [str(t) for t in d.get("tags") or []][:6], "desc": (d.get("series_intro") or "").strip()[:500]}
 
 
-def hg_highlights(hg):
-    """今日看点：全部由官方榜单数字生成，不写任何榜单里没有的内容。"""
-    items, boards, used, out = hg["items"], hg["boards"], set(), []
-    pos = {k: {sid: i + 1 for i, sid in enumerate(v)} for k, v in boards.items()}
-    wan = lambda n: f"{n / 1e8:.1f}亿" if n >= 1e8 else f"{n / 1e4:.1f}".rstrip("0").rstrip(".") + "万" if n >= 1e4 else str(n)
-    hot = lambda sid: f"热播榜第 {pos['all'][sid]} 名" if sid in pos.get("all", {}) else ""
-
-    def add(kind, label, sids, why, n=3):
-        for sid in sids:
-            if n and sid not in used and sid in items:
-                used.add(sid)
-                out.append({"id": sid, "kind": kind, "label": label, "why": "，".join(x for x in why(sid) if x)})
-                n -= 1
-
-    base = {sid: i + 1 for i, sid in enumerate((hg.get("base") or {}).get("all") or [])}
-    rise = {sid: base[sid] - r for sid, r in pos.get("all", {}).items() if sid in base and base[sid] - r >= 3}
-    add("new", "新剧热度高", boards.get("new", []), lambda s: [f"新剧榜第 {pos['new'][s]} 名", f"{wan(items[s]['heat'] or 0)}热度", hot(s)])
-    add("search", "热搜靠前", boards.get("search", []), lambda s: [f"热搜榜第 {pos['search'][s]} 名", f"{wan(items[s].get('search') or 0)}热搜", hot(s)])
-    add("rise", "上升最快", sorted(rise, key=lambda s: -rise[s]), lambda s: [f"热播榜从第 {base[s]} 名升到第 {pos['all'][s]} 名"])
-    good = [s for s in boards.get("all", []) if (items[s].get("score") or 0) >= 9 and (items[s].get("scorers") or 0) >= 1000]
-    add("score", "热播里评分高", sorted(good, key=lambda s: (-items[s]["score"], pos["all"][s])),
-        lambda s: [f"评分 {items[s]['score']}", f"{wan(items[s]['scorers'])}人评分", hot(s)])
-
-    top = [items[s] for s in boards["all"][:10]]
-    n = {f: sum(1 for x in top if x["form"] == f) for f in HG_FORMS}
-    summary = "热播榜前十：" + "、".join(f"{f} {c} 部" for f, c in n.items() if c)
-    fresh = sum(1 for x in top if x["new"])
-    summary += f"；其中 {fresh} 部是新剧。" if fresh else "。"
-    return {"summary": summary, "items": out}
-
-
 def hongguo(old, douyin):
     """返回 (数据, 失败的榜 {名称: 原因})。热播总榜失败直接抛错；其它榜失败时只沿用那个榜的旧数据。"""
     prev = old.get("hongguo") or {}
@@ -557,7 +526,6 @@ def hongguo(old, douyin):
             base[key] = pb[key]
     hg = {"updated": updated, "date": today, "fetched_at": datetime.now(CST).isoformat(timespec="seconds"), "boards": boards, "base": base,
           "items": items, "extra": cache, "history": {k: v for k, v in hist.items() if v}}
-    hg["highlights"] = hg_highlights(hg)
     return hg, failed
 
 

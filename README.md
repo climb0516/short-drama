@@ -1,6 +1,6 @@
 # 🎬 DramaPulse · 短剧速递
 
-> 红果官方榜单（热播 / 新剧 / 热搜 / 预约 / 高分，可按漫剧、AI剧、真人剧筛选，带评分、简介、可直接去红果看）+ 每天自动挑选的「今日看点」+ 抖音短剧日榜 TOP100 + 短剧行业新闻 + AI 对短剧行业的影响（正面 / 负面都收）
+> 红果官方榜单（热播 / 新剧 / 热搜 / 预约 / 高分，可按漫剧、AI剧、真人剧筛选，带评分、简介、可直接去红果看）+ 按榜单数字对比挑选的「今日看点」（黑马 / 口碑 / 热搜反超热播 / 最受期待）+ 抖音短剧日榜 TOP100 + 短剧行业新闻 + AI 对短剧行业的影响（正面 / 负面都收）
 
 **🌐 在线访问：[https://climb0516.github.io/short-drama/](https://climb0516.github.io/short-drama/)**
 
@@ -22,7 +22,7 @@
 
 | 栏目 | 内容 | 更新方式 |
 |------|------|------|
-| 热门推荐 | **红果官方榜单**：热播（全部 / 漫剧 / AI剧 / 真人剧各 100 部）、新剧、热搜、预约、高分，带热度、评分、收藏、题材、简介、名次升降，详情底部「▶ 在红果看」直达官网播放页。**今日看点**：按官方榜单数字自动挑出新剧热度高、热搜靠前、上升最快、评分高的剧。**抖音榜**：分类与题材热度、排名飙升、今日新上榜，点开有走势和数据解读。**海外**：ReelShort TOP / 新上线 | 全部由爬虫自动更新，不需要人工整理 |
+| 热门推荐 | **红果官方榜单**：热播（全部 / 漫剧 / AI剧 / 真人剧各 100 部）、新剧、热搜、预约、高分，带热度、评分、收藏、题材、简介、名次升降，详情底部「▶ 在红果看」直达官网播放页。**今日看点**：对比各榜数字挑出黑马、口碑、热搜反超热播、最受期待，每类最多两部。**抖音榜**：首页留一个入口，二级页看分类与题材热度、排名飙升、今日新上榜、TOP100。**海外**：ReelShort TOP / 新上线 | 全部由爬虫自动更新，不需要人工整理 |
 | 行业新闻 | 政策监管、平台、出海、数据报告、资本，中英文媒体，同一事件多家报道会合并 | 爬虫自动，每 3 小时 |
 | AI 影响 | AI 给行业带来的正面影响（降本提效、产能、出海翻译、新机会）和负面影响（岗位冲击、换脸侵权、同质化、亏损泡沫），附舆论温度条 | 爬虫自动，每 3 小时 |
 
@@ -43,7 +43,7 @@ GitHub Actions（每 3 小时第 17 分 / 手动 dispatch / 修改 scraper.py �
   ↓ python scraper.py（只用标准库）
   ↓ 线程池并发（8 线程）：Google News RSS 18 条中英文查询 + ReelShort 首页
   ↓ 串行：短剧工程「短剧风向标」抖音榜（热播 TOP100 / 预约 / 口碑，前 50 部抓单剧页）
-  ↓ 串行：红果短剧官网 /rank 八个榜（共 34 页，每页 20 部）→ 字段检查 → 生成今日看点 + 抖音榜里不在红果榜的剧补抓红果详情页
+  ↓ 串行：红果短剧官网 /rank 八个榜（共 34 页，每页 20 部）→ 字段检查 → 抖音榜里不在红果榜的剧补抓红果详情页
   ↓ 新闻：classify() 分栏 + 正负面判断 → 与历史合并（保留 45 天）→ URL 去重 → dedupe() 标题相似合并
   ↓ 封面下载到 covers/c/ → 写入 data.json → commit data.json + covers/c
        ↓
@@ -101,7 +101,11 @@ GitHub Pages（index.html 读取同目录 data.json，每 10 分钟重读）
 - 不按样式类名解析：官网类名会变（2026-11-11 起评分和题材丢失、2026-12-25 起整榜解析为 0，都是这个原因）
 - 每页失败重试 2 次；条数不足六成，或 `HG_NEED` 里的字段（热度、评分、类型、题材、预约数…）大面积为空，判为失败。热播总榜失败时整份红果数据沿用旧的，其它榜失败时只沿用那个榜
 - `base`：上一份内容不同的榜单，用来算名次升降；榜单没变时不更新，一天跑几次也不会被冲掉
-- `hg_highlights()` 生成今日看点：新剧榜、热搜榜、热播榜上升 3 名以上、热播榜里评分 ≥ 9 且评分人数 ≥ 1000，各取 3 部，理由只写榜单数字
+- 今日看点由前端 `pickHighlights()` 从各榜现算（要避开首页已展示的剧，所以不放在爬虫里），每类最多 2 部、同系列只选一部：
+  - 黑马：热播榜比上一期（`base`）升 5 名以上，或上一期不在榜、这期直接进前 30
+  - 口碑：热播榜里评分 ≥ 9 且高于评分中位数，评分人数 ≥ 1 万
+  - 热搜反超热播：热搜前 20，且比热播名次高 20 名以上
+  - 最受期待：预约榜预约人数最多，且至少是中位数的 2 倍
 - 名次走势同样只留 30 天
 - 抖音榜的剧号就是红果剧集 id，所以能把两边数据按 id 合并（前端详情里同时显示红果数据和抖音日榜数据）
 
@@ -123,7 +127,7 @@ GitHub Pages（index.html 读取同目录 data.json，每 10 分钟重读）
   "industry":   [新闻, …],                      最多 240 条
   "ai":         [新闻, …],                      最多 240 条
   "douyin":     { date, hot, praise, upcoming, detail, history, stats },
-  "hongguo":    { updated, date, fetched_at, boards, base, items, extra, history, highlights },
+  "hongguo":    { updated, date, fetched_at, boards, base, items, extra, history },
   "overseas":   [ReelShort 条目, …],
   "status":     [{ "name": "短剧 when:14d", "ok": true, "count": 100 }, …]
 }
@@ -169,7 +173,6 @@ GitHub Pages（index.html 读取同目录 data.json，每 10 分钟重读）
   "base": { "all": [id…], … },                    上一份榜单，算名次升降用
   "items": { "<id>": { id, name, form, tags, cast, heat, score, scorers, fav, like, share, episodes, new, boom, desc,
                        search（热搜值）, reserve（预约人数）, expect（期待值）, online（预计上线）, ranks: { all: 1, comic: 1 }, cover } },
-  "highlights": { "summary": "…", "items": [{ id, kind: "new | search | rise | score", label, why }] },
   "extra": { "<id>": { name, heat, score, like, fav, tags, desc, _d } },    补抓的红果详情
   "history": { "<id>": { "2026-10-22": 1 } }
 }
@@ -208,6 +211,8 @@ ReelShort（`overseas[]`）：`title / cover / synopsis / episodes / views / lik
 | 列表 key | 地址参数 |
 |----------|----------|
 | `hg` 红果官方榜单 | `b`：hot / new / search / reserve / prestige；`f`：comic / ai / real；`tag`：题材；`sort`：rank / heat / score / move / search / reserve / online / fav / like（按榜显示可用项） |
+| `douyin` 抖音短剧日榜分析 | — （分类与题材、热门组合、飙升、新上榜；首页入口和「完整榜单」页签都到这里） |
+| `reel` 海外 ReelShort | — （TOP + 新上线） |
 | `hot` 抖音短剧热播榜 | `form`：AI短剧 / 漫剧 / 真人剧；`subject`：题材；`tag`：标签；`new=1`：今日新上榜；`sort`：rank / rise / days / heat |
 | `upcoming` 预约榜 | — |
 | `praise` 口碑宝藏 | — |
@@ -216,7 +221,8 @@ ReelShort（`overseas[]`）：`title / cover / synopsis / episodes / views / lik
 
 **本项目特有**：
 - 三个页签（热门推荐 / 行业新闻 / AI 影响），页签、主题存 `localStorage`（前缀 `dp:`）
-- 热门推荐页顺序：数据日期 → 榜首横幅 → 红果五个榜切换 + 类型筛选（前十名，电脑海报墙、手机一行一部）→ 今日看点 → 抖音榜分类与题材、飙升、新上榜 → 海外；侧栏是预约榜里的「即将上线」
+- 热门推荐页顺序：数据日期 → 榜首大卡 → 红果五个榜切换 + 类型筛选（榜首之外的前十名：五部带封面、五部一行文字）→ 今日看点 → 抖音日榜入口 → 海外 TOP 5；侧栏是预约榜里的「即将上线」
+- 首页去重：`homePlan()` 按上面的顺序分配，前面出现过的剧后面不再放，切换榜单后重新计算
 - 「▶ 在红果看」直达 `hongguoduanju.com/player/<id>`
 - 排名走势小图 `rankSpark()`
 - AI 影响页顶部近 7 天舆论温度条
