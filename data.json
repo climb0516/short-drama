@@ -1,17 +1,6 @@
 {
- "updated_at": "2026-12-26T19:44:35+08:00",
+ "updated_at": "2026-12-26T20:07:34+08:00",
  "industry": [
-  {
-   "title": "免费参加！快来北京通州短剧潮玩季看剧、逛市集",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpN1Q5VW1UVHpBSlFxeDVGU2lyNEtsOFhISFpwd1RSUUNLNzViVG5kd1pvX3V4X0VEekotQzE2T0gyM2dzc3lxd3BLaUk?oc=5",
-   "source": "凤凰网",
-   "source_url": "https://feng.ifeng.com",
-   "time": "2026-12-26T10:58:18+00:00",
-   "lang": "zh",
-   "section": "industry",
-   "topic": "general",
-   "ai_related": false
-  },
   {
    "title": "长征题材AI微短剧《桂北十九日·绝境归队》传播数据亮眼",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcTdQTEV0dFE1V2s0SEpfWVIxVlRFajY3elBNZEFMXzZFTnNwN0QyVkZHc244aXJzeUN0Zkc4cDF3QnhWX3A5UEZ5N0dzUVpDUVR5V2dnQ05vTU1zZE5lR3oxV28zTUozSGtZeGM5VVo4S21LMFFQV2sybjN2djJoc0d5TWNkNWRLWnVj?oc=5",
@@ -21,10 +10,7 @@
    "lang": "zh",
    "section": "industry",
    "topic": "data",
-   "ai_related": true,
-   "also": [
-    "新浪网"
-   ]
+   "ai_related": true
   },
   {
    "title": "AI浪潮下，南京鼓楼探索微短剧精品生产新范式",
@@ -35,7 +21,8 @@
    "lang": "zh",
    "section": "industry",
    "topic": "general",
-   "ai_related": true
+   "ai_related": true,
+   "also": []
   },
   {
    "title": "微信推出微短剧小说2027年激励活动 综合激励最高105%",
@@ -261,6 +248,17 @@
    "ai_related": true
   },
   {
+   "title": "免费参加！快来北京通州短剧潮玩季看剧、逛市集",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpN1Q5VW1UVHpBSlFxeDVGU2lyNEtsOFhISFpwd1RSUUNLNzViVG5kd1pvX3V4X0VEekotQzE2T0gyM2dzc3lxd3BLaUk?oc=5",
+   "source": "凤凰网",
+   "source_url": "https://feng.ifeng.com",
+   "time": "2026-12-25T09:49:07+00:00",
+   "lang": "zh",
+   "section": "industry",
+   "topic": "general",
+   "ai_related": false
+  },
+  {
    "title": "去世66年后，“好莱坞之王”在AI短剧当“霸总”",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OSDZEaUxwbGp5WVVGVlpYck8zQTBpTEZwODE5U2ZVOTZZWGptYlhxSElIcFllZGN2MWVMRURiZTYwb0ppXzNWR3Rna0ZrZzgtM0xNUnFVRVE5aWRuTGR6YjE3dw?oc=5",
    "source": "观察者网",
@@ -339,14 +337,15 @@
   },
   {
    "title": "2026文娱年度观察·微短剧｜粤产内容进入精品化持续供给阶段",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOFh0QzFhbFBsTDVtbHZVeGVfWS16d19jYjdsMnVMM3pubFEwWFBOY2ZvSHZRemRWSXRPQm9MTm1xX25yMmQ3ZTJySTZ3QklPeVhjUXVqOUNGdk5QaTZMNU5WTWdXNWpsRW1BZzlZaEV0Qkhvb1NwdTFCNVJnYXdFR0diU1hNT0sy?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yeFlZSnZIWWp1R0lXU3RpV0FMbmpjMG5va2o5MVFFZkNRREpIamhhRS00dlpMRnZ0c1ZSejVZODUtUWJ2em5yeXRjNTlvcERvc1E?oc=5",
    "source": "搜狐网",
-   "source_url": "https://m.sohu.com",
+   "source_url": "https://www.sohu.com",
    "time": "2026-12-25T06:45:48+00:00",
    "lang": "zh",
    "section": "industry",
    "topic": "general",
-   "ai_related": false
+   "ai_related": false,
+   "also": []
   },
   {
    "title": "“数生光影”数智AI短剧大赛系列活动| AIGC创作者沙龙举办",
@@ -671,10 +670,7 @@
    "lang": "zh",
    "section": "industry",
    "topic": "general",
-   "ai_related": true,
-   "also": [
-    "搜狐网"
-   ]
+   "ai_related": true
   },
   {
    "title": "86岁奶奶追短剧到凌晨一点，怕被发现躲被窝调低音量看，还被剧情气得直哭",
@@ -1688,10 +1684,7 @@
    "lang": "en",
    "section": "industry",
    "topic": "general",
-   "ai_related": false,
-   "also": [
-    "China Daily Global Edition"
-   ]
+   "ai_related": false
   },
   {
    "title": "截至9月，我国网民规模达11.34亿人，微短剧用户规模7.7亿人",
@@ -1735,7 +1728,10 @@
    "lang": "zh",
    "section": "industry",
    "topic": "general",
-   "ai_related": false
+   "ai_related": false,
+   "also": [
+    "36Kr"
+   ]
   },
   {
    "title": "Z世代请回答 | AI短剧为何让年轻人如此“上头”？",
@@ -1848,8 +1844,7 @@
    "lang": "zh",
    "section": "industry",
    "topic": "general",
-   "ai_related": false,
-   "also": []
+   "ai_related": false
   },
   {
    "title": "AI强势“入侵”，郑州微短剧的下一场戏怎么拍",
@@ -2366,7 +2361,10 @@
    "lang": "zh",
    "section": "industry",
    "topic": "overseas",
-   "ai_related": false
+   "ai_related": false,
+   "also": [
+    "搜狐网"
+   ]
   },
   {
    "title": "AI漫剧：蜀超争霸录（第三集）丨第二届川超",
@@ -2874,9 +2872,9 @@
   },
   {
    "title": "透视AI短剧培训：普通人入局的门槛与陷阱",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lMnB1VjJxOUNydWs1dm9fNzZjQkd3N0ZObVA4bXR0UkVBZzh4ZmlUOThPWlNSeFlEQ205TU1uRzJnODVVODRSZ1hRWnNlNGE5UVE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc25sYjZodXdVZXNBdm53VWp0a01ZRkwxcWhGY1dFWjZCOWlJTzlHelQySzRTSkRXSlNWT0NmeUJSU3pIdGFyR2dPb2dVUkFnWnRDa1EzM1JmMmtFWGhKS0ltdTJReEFxbVdHVVNOalFEUDhPWUhDMk9acmN2X0pBb2ZNck5RVlBo?oc=5",
    "source": "搜狐网",
-   "source_url": "https://www.sohu.com",
+   "source_url": "https://m.sohu.com",
    "time": "2026-12-25T04:26:13+00:00",
    "lang": "zh",
    "section": "ai",
@@ -3991,7 +3989,6 @@
    ],
    "also": [
     "投资界",
-    "搜狐网",
     "36Kr"
    ]
   },
@@ -4438,7 +4435,7 @@
   {
    "title": "肖战遭多部短剧AI盗脸，部分剧方拒下架，律师称可识别即侵权",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FdXBndGxBSWlpNllMVFpjcThlN1V0ZWkycFhkN2Rtc0xIZ1lVcFowQmhzTUx0dVRZb0NnSVF2OFFUZ3BiM1BSNk16Mko1cUxFSThCdTlB?oc=5",
-   "source": "腾讯新闻",
+   "source": "QQ News",
    "source_url": "https://news.qq.com",
    "time": "2026-12-09T08:00:00+00:00",
    "lang": "zh",
@@ -13378,7 +13375,7 @@
  "hongguo": {
   "updated": "12月26日",
   "date": "2026-12-26",
-  "fetched_at": "2026-12-26T19:44:28+08:00",
+  "fetched_at": "2026-12-26T20:07:27+08:00",
   "boards": {
    "all": [
     "7717711678774709310",
@@ -14787,8 +14784,8 @@
     "heat": 84530000,
     "score": 9.1,
     "scorers": 20000,
-    "fav": 4365000,
-    "like": 19071000,
+    "fav": 4371000,
+    "like": 19101000,
     "share": 133000,
     "episodes": 1000,
     "new": false,
@@ -14813,8 +14810,8 @@
     "heat": 80470000,
     "score": 9.0,
     "scorers": 5384,
-    "fav": 692000,
-    "like": 1390000,
+    "fav": 695000,
+    "like": 1399000,
     "share": 36000,
     "episodes": 312,
     "new": true,
@@ -14838,8 +14835,8 @@
     "heat": 80220000,
     "score": null,
     "scorers": null,
-    "fav": 672000,
-    "like": 1527000,
+    "fav": 674000,
+    "like": 1535000,
     "share": 19000,
     "episodes": 197,
     "new": true,
@@ -14865,8 +14862,8 @@
     "heat": 76920000,
     "score": 9.5,
     "scorers": 17000,
-    "fav": 1640000,
-    "like": 4855000,
+    "fav": 1641000,
+    "like": 4858000,
     "share": 45000,
     "episodes": 210,
     "new": false,
@@ -14889,8 +14886,8 @@
     "heat": 74270000,
     "score": 9.4,
     "scorers": 7857,
-    "fav": 1386000,
-    "like": 3572000,
+    "fav": 1387000,
+    "like": 3575000,
     "share": 45000,
     "episodes": 142,
     "new": false,
@@ -14913,9 +14910,9 @@
     "heat": 71940000,
     "score": 8.3,
     "scorers": 2896,
-    "fav": 640000,
-    "like": 1029000,
-    "share": 7293,
+    "fav": 643000,
+    "like": 1037000,
+    "share": 7351,
     "episodes": 104,
     "new": true,
     "boom": false,
@@ -14940,9 +14937,9 @@
     "heat": 70930000,
     "score": 9.0,
     "scorers": 1188,
-    "fav": 617000,
-    "like": 790000,
-    "share": 9412,
+    "fav": 620000,
+    "like": 796000,
+    "share": 9493,
     "episodes": 110,
     "new": true,
     "boom": false,
@@ -14967,8 +14964,8 @@
     "heat": 65470000,
     "score": 9.1,
     "scorers": 10000,
-    "fav": 945000,
-    "like": 3325000,
+    "fav": 946000,
+    "like": 3330000,
     "share": 25000,
     "episodes": 398,
     "new": false,
@@ -14992,8 +14989,8 @@
     "heat": 64180000,
     "score": 8.9,
     "scorers": 3493,
-    "fav": 1854000,
-    "like": 5786000,
+    "fav": 1863000,
+    "like": 5798000,
     "share": 31000,
     "episodes": 341,
     "new": false,
@@ -15018,9 +15015,9 @@
     "heat": 64030000,
     "score": 8.9,
     "scorers": 976,
-    "fav": 396000,
-    "like": 1020000,
-    "share": 7460,
+    "fav": 398000,
+    "like": 1026000,
+    "share": 7518,
     "episodes": 220,
     "new": true,
     "boom": false,
@@ -15044,7 +15041,7 @@
     "score": 9.6,
     "scorers": 14000,
     "fav": 949000,
-    "like": 3513000,
+    "like": 3516000,
     "share": 20000,
     "episodes": 200,
     "new": false,
@@ -15067,8 +15064,8 @@
     "heat": 63620000,
     "score": 9.0,
     "scorers": 6929,
-    "fav": 665000,
-    "like": 2958000,
+    "fav": 666000,
+    "like": 2963000,
     "share": 20000,
     "episodes": 295,
     "new": false,
@@ -15092,9 +15089,9 @@
     "heat": 63270000,
     "score": 8.1,
     "scorers": 617,
-    "fav": 736000,
-    "like": 2211000,
-    "share": 9359,
+    "fav": 741000,
+    "like": 2228000,
+    "share": 9425,
     "episodes": 660,
     "new": false,
     "boom": false,
@@ -15119,7 +15116,7 @@
     "heat": 62840000,
     "score": 8.9,
     "scorers": 6288,
-    "fav": 1889000,
+    "fav": 1893000,
     "like": 5373000,
     "share": 28000,
     "episodes": 200,
@@ -15145,8 +15142,8 @@
     "heat": 61220000,
     "score": 8.0,
     "scorers": 27000,
-    "fav": 1605000,
-    "like": 6049000,
+    "fav": 1606000,
+    "like": 6051000,
     "share": 48000,
     "episodes": 176,
     "new": false,
@@ -15194,7 +15191,7 @@
     "score": 9.3,
     "scorers": 4062,
     "fav": 490000,
-    "like": 1526000,
+    "like": 1527000,
     "share": 14000,
     "episodes": 130,
     "new": false,
@@ -15217,7 +15214,7 @@
     "heat": 59980000,
     "score": 9.0,
     "scorers": 19000,
-    "fav": 5046000,
+    "fav": 5047000,
     "like": 12342000,
     "share": 108000,
     "episodes": 655,
@@ -15241,8 +15238,8 @@
     "heat": 59850000,
     "score": 7.9,
     "scorers": 7227,
-    "fav": 3853000,
-    "like": 10558000,
+    "fav": 3854000,
+    "like": 10561000,
     "share": 118000,
     "episodes": 1000,
     "new": false,
@@ -15265,9 +15262,9 @@
     "heat": 59800000,
     "score": 7.5,
     "scorers": 572,
-    "fav": 331000,
+    "fav": 332000,
     "like": 1031000,
-    "share": 9394,
+    "share": 9411,
     "episodes": 79,
     "new": false,
     "boom": false,
@@ -15289,8 +15286,8 @@
     "heat": 59800000,
     "score": 9.0,
     "scorers": 21000,
-    "fav": 3242000,
-    "like": 14517000,
+    "fav": 3244000,
+    "like": 14530000,
     "share": 114000,
     "episodes": 998,
     "new": false,
@@ -15314,8 +15311,8 @@
     "score": 9.0,
     "scorers": 1209,
     "fav": 180000,
-    "like": 540000,
-    "share": 3165,
+    "like": 544000,
+    "share": 3196,
     "episodes": 126,
     "new": true,
     "boom": false,
@@ -15338,7 +15335,7 @@
     "heat": 59560000,
     "score": 8.7,
     "scorers": 2955,
-    "fav": 755000,
+    "fav": 760000,
     "like": 1392000,
     "share": 35000,
     "episodes": 100,
@@ -15365,7 +15362,7 @@
     "heat": 58790000,
     "score": 7.8,
     "scorers": 696,
-    "fav": 474000,
+    "fav": 475000,
     "like": 1510000,
     "share": 15000,
     "episodes": 215,
@@ -15391,8 +15388,8 @@
     "heat": 58240000,
     "score": 9.2,
     "scorers": 9519,
-    "fav": 885000,
-    "like": 1431000,
+    "fav": 886000,
+    "like": 1433000,
     "share": 21000,
     "episodes": 75,
     "new": true,
@@ -15415,9 +15412,9 @@
     "heat": 57970000,
     "score": 8.5,
     "scorers": 2579,
-    "fav": 1196000,
-    "like": 2320000,
-    "share": 35000,
+    "fav": 1197000,
+    "like": 2322000,
+    "share": 36000,
     "episodes": 163,
     "new": false,
     "boom": false,
@@ -15442,7 +15439,7 @@
     "score": 8.5,
     "scorers": 840,
     "fav": 398000,
-    "like": 799000,
+    "like": 801000,
     "share": 10000,
     "episodes": 74,
     "new": false,
@@ -15468,7 +15465,7 @@
     "score": 9.4,
     "scorers": 5973,
     "fav": 1259000,
-    "like": 2590000,
+    "like": 2591000,
     "share": 40000,
     "episodes": 84,
     "new": false,
@@ -15491,9 +15488,9 @@
     "heat": 57170000,
     "score": 9.0,
     "scorers": 1613,
-    "fav": 173000,
-    "like": 431000,
-    "share": 1331,
+    "fav": 174000,
+    "like": 434000,
+    "share": 1337,
     "episodes": 209,
     "new": true,
     "boom": false,
@@ -15517,8 +15514,8 @@
     "score": 7.8,
     "scorers": 1253,
     "fav": 237000,
-    "like": 332000,
-    "share": 6201,
+    "like": 333000,
+    "share": 6219,
     "episodes": 100,
     "new": false,
     "boom": false,
@@ -15541,9 +15538,9 @@
     "heat": 57070000,
     "score": 8.4,
     "scorers": 875,
-    "fav": 251000,
-    "like": 1143000,
-    "share": 5922,
+    "fav": 252000,
+    "like": 1149000,
+    "share": 5969,
     "episodes": 204,
     "new": true,
     "boom": false,
@@ -15566,8 +15563,8 @@
     "heat": 56460000,
     "score": 9.6,
     "scorers": 27000,
-    "fav": 2161000,
-    "like": 6474000,
+    "fav": 2163000,
+    "like": 6478000,
     "share": 45000,
     "episodes": 191,
     "new": false,
@@ -15590,8 +15587,8 @@
     "heat": 56340000,
     "score": 9.1,
     "scorers": 30000,
-    "fav": 4509000,
-    "like": 6232000,
+    "fav": 4511000,
+    "like": 6236000,
     "share": 110000,
     "episodes": 110,
     "new": false,
@@ -15614,8 +15611,8 @@
     "heat": 55860000,
     "score": 9.4,
     "scorers": 20000,
-    "fav": 1835000,
-    "like": 4335000,
+    "fav": 1836000,
+    "like": 4336000,
     "share": 69000,
     "episodes": 79,
     "new": false,
@@ -15662,8 +15659,8 @@
     "heat": 55650000,
     "score": 7.5,
     "scorers": 635,
-    "fav": 750000,
-    "like": 3080000,
+    "fav": 751000,
+    "like": 3082000,
     "share": 75000,
     "episodes": 463,
     "new": false,
@@ -15687,8 +15684,8 @@
     "score": 9.0,
     "scorers": 2422,
     "fav": 411000,
-    "like": 1487000,
-    "share": 8726,
+    "like": 1488000,
+    "share": 8736,
     "episodes": 185,
     "new": false,
     "boom": false,
@@ -15711,7 +15708,7 @@
     "score": 8.1,
     "scorers": 619,
     "fav": 242000,
-    "like": 673000,
+    "like": 675000,
     "share": 12000,
     "episodes": 85,
     "new": true,
@@ -15734,8 +15731,8 @@
     "heat": 55380000,
     "score": 8.8,
     "scorers": 8025,
-    "fav": 2062000,
-    "like": 3142000,
+    "fav": 2065000,
+    "like": 3149000,
     "share": 50000,
     "episodes": 111,
     "new": false,
@@ -15759,7 +15756,7 @@
     "score": 7.4,
     "scorers": 1058,
     "fav": 405000,
-    "like": 1760000,
+    "like": 1763000,
     "share": 13000,
     "episodes": 377,
     "new": false,
@@ -15782,9 +15779,9 @@
     "heat": 55070000,
     "score": 8.9,
     "scorers": 1497,
-    "fav": 438000,
-    "like": 742000,
-    "share": 7971,
+    "fav": 440000,
+    "like": 745000,
+    "share": 8004,
     "episodes": 118,
     "new": false,
     "boom": false,
@@ -15807,9 +15804,9 @@
     "heat": 54990000,
     "score": 9.0,
     "scorers": 12000,
-    "fav": 2259000,
-    "like": 6807000,
-    "share": 100000,
+    "fav": 2262000,
+    "like": 6812000,
+    "share": 101000,
     "episodes": 571,
     "new": false,
     "boom": false,
@@ -15831,8 +15828,8 @@
     "heat": 54890000,
     "score": 9.0,
     "scorers": 1345,
-    "fav": 280000,
-    "like": 206000,
+    "fav": 284000,
+    "like": 209000,
     "share": 13000,
     "episodes": 115,
     "new": true,
@@ -15880,9 +15877,9 @@
     "heat": 54840000,
     "score": 9.3,
     "scorers": 5154,
-    "fav": 386000,
-    "like": 701000,
-    "share": 5239,
+    "fav": 388000,
+    "like": 704000,
+    "share": 5269,
     "episodes": 65,
     "new": true,
     "boom": false,
@@ -15929,7 +15926,7 @@
     "heat": 54580000,
     "score": 9.0,
     "scorers": 4303,
-    "fav": 889000,
+    "fav": 890000,
     "like": 1409000,
     "share": 10000,
     "episodes": 146,
@@ -15953,9 +15950,9 @@
     "heat": 54570000,
     "score": 7.6,
     "scorers": 598,
-    "fav": 384000,
-    "like": 699000,
-    "share": 8803,
+    "fav": 385000,
+    "like": 700000,
+    "share": 8842,
     "episodes": 179,
     "new": false,
     "boom": false,
@@ -15980,7 +15977,7 @@
     "score": 8.9,
     "scorers": 3603,
     "fav": 431000,
-    "like": 1738000,
+    "like": 1740000,
     "share": 16000,
     "episodes": 225,
     "new": false,
@@ -16003,8 +16000,8 @@
     "heat": 54550000,
     "score": 9.0,
     "scorers": 3434,
-    "fav": 439000,
-    "like": 1169000,
+    "fav": 440000,
+    "like": 1171000,
     "share": 36000,
     "episodes": 80,
     "new": true,
@@ -16027,9 +16024,9 @@
     "heat": 54460000,
     "score": 8.0,
     "scorers": 208,
-    "fav": 205000,
+    "fav": 207000,
     "like": 648000,
-    "share": 15000,
+    "share": 16000,
     "episodes": 92,
     "new": false,
     "boom": false,
@@ -16052,7 +16049,7 @@
     "score": 8.2,
     "scorers": 336,
     "fav": 463000,
-    "like": 1391000,
+    "like": 1393000,
     "share": 34000,
     "episodes": 81,
     "new": false,
@@ -16076,7 +16073,7 @@
     "score": 9.0,
     "scorers": 7380,
     "fav": 1005000,
-    "like": 2314000,
+    "like": 2315000,
     "share": 40000,
     "episodes": 69,
     "new": false,
@@ -16101,7 +16098,7 @@
     "scorers": 1961,
     "fav": 373000,
     "like": 1074000,
-    "share": 3886,
+    "share": 3890,
     "episodes": 130,
     "new": false,
     "boom": false,
@@ -16124,9 +16121,9 @@
     "heat": 54170000,
     "score": 8.8,
     "scorers": 950,
-    "fav": 175000,
+    "fav": 177000,
     "like": 264000,
-    "share": 1587,
+    "share": 1600,
     "episodes": 99,
     "new": true,
     "boom": false,
@@ -16173,9 +16170,9 @@
     "heat": 54130000,
     "score": 9.4,
     "scorers": 99000,
-    "fav": 6183000,
+    "fav": 6184000,
     "like": 7695000,
-    "share": 783000,
+    "share": 784000,
     "episodes": 71,
     "new": false,
     "boom": false,
@@ -16198,7 +16195,7 @@
     "score": 9.0,
     "scorers": 1788,
     "fav": 473000,
-    "like": 1271000,
+    "like": 1272000,
     "share": 23000,
     "episodes": 83,
     "new": false,
@@ -16221,9 +16218,9 @@
     "heat": 53910000,
     "score": 9.0,
     "scorers": 1800,
-    "fav": 210000,
-    "like": 380000,
-    "share": 1343,
+    "fav": 212000,
+    "like": 383000,
+    "share": 1361,
     "episodes": 132,
     "new": true,
     "boom": false,
@@ -16246,9 +16243,9 @@
     "heat": 53870000,
     "score": 9.2,
     "scorers": 2937,
-    "fav": 584000,
+    "fav": 585000,
     "like": 853000,
-    "share": 6161,
+    "share": 6171,
     "episodes": 138,
     "new": false,
     "boom": false,
@@ -16271,8 +16268,8 @@
     "heat": 53810000,
     "score": 9.0,
     "scorers": 6106,
-    "fav": 685000,
-    "like": 1233000,
+    "fav": 687000,
+    "like": 1234000,
     "share": 10000,
     "episodes": 69,
     "new": true,
@@ -16295,8 +16292,8 @@
     "heat": 53770000,
     "score": 8.0,
     "scorers": 1126,
-    "fav": 830000,
-    "like": 1284000,
+    "fav": 831000,
+    "like": 1285000,
     "share": 13000,
     "episodes": 1000,
     "new": false,
@@ -16319,8 +16316,8 @@
     "heat": 53720000,
     "score": 9.5,
     "scorers": 30000,
-    "fav": 2465000,
-    "like": 8002000,
+    "fav": 2466000,
+    "like": 8006000,
     "share": 60000,
     "episodes": 207,
     "new": false,
@@ -16344,7 +16341,7 @@
     "score": 9.0,
     "scorers": 13000,
     "fav": 1726000,
-    "like": 3097000,
+    "like": 3099000,
     "share": 23000,
     "episodes": 106,
     "new": false,
@@ -16369,7 +16366,7 @@
     "scorers": 359,
     "fav": 216000,
     "like": 799000,
-    "share": 6310,
+    "share": 6321,
     "episodes": 148,
     "new": false,
     "boom": false,
@@ -16393,7 +16390,7 @@
     "scorers": 1531,
     "fav": 255000,
     "like": 631000,
-    "share": 5958,
+    "share": 5964,
     "episodes": 132,
     "new": false,
     "boom": false,
@@ -16416,7 +16413,7 @@
     "score": 8.9,
     "scorers": 4758,
     "fav": 637000,
-    "like": 3612000,
+    "like": 3616000,
     "share": 26000,
     "episodes": 324,
     "new": false,
@@ -16439,9 +16436,9 @@
     "heat": 53480000,
     "score": 7.9,
     "scorers": 532,
-    "fav": 185000,
-    "like": 405000,
-    "share": 7705,
+    "fav": 186000,
+    "like": 406000,
+    "share": 7730,
     "episodes": 60,
     "new": true,
     "boom": false,
@@ -16463,9 +16460,9 @@
     "heat": 53440000,
     "score": 9.2,
     "scorers": 788,
-    "fav": 114000,
+    "fav": 115000,
     "like": 88000,
-    "share": 3696,
+    "share": 3744,
     "episodes": 41,
     "new": true,
     "boom": false,
@@ -16489,7 +16486,7 @@
     "score": 8.3,
     "scorers": 434,
     "fav": 268000,
-    "like": 633000,
+    "like": 634000,
     "share": 15000,
     "episodes": 120,
     "new": false,
@@ -16512,9 +16509,9 @@
     "heat": 53410000,
     "score": 8.2,
     "scorers": 296,
-    "fav": 72000,
-    "like": 108000,
-    "share": 1229,
+    "fav": 73000,
+    "like": 110000,
+    "share": 1241,
     "episodes": 115,
     "new": true,
     "boom": false,
@@ -16539,7 +16536,7 @@
     "scorers": 676,
     "fav": 423000,
     "like": 948000,
-    "share": 6225,
+    "share": 6230,
     "episodes": 135,
     "new": false,
     "boom": false,
@@ -16585,9 +16582,9 @@
     "heat": 53340000,
     "score": 8.8,
     "scorers": 695,
-    "fav": 113000,
+    "fav": 114000,
     "like": 203000,
-    "share": 2745,
+    "share": 2752,
     "episodes": 105,
     "new": false,
     "boom": false,
@@ -16610,9 +16607,9 @@
     "heat": 53320000,
     "score": null,
     "scorers": null,
-    "fav": 102000,
+    "fav": 103000,
     "like": 199000,
-    "share": 1138,
+    "share": 1148,
     "episodes": 100,
     "new": true,
     "boom": false,
@@ -16635,8 +16632,8 @@
     "heat": 53300000,
     "score": 9.3,
     "scorers": 15000,
-    "fav": 899000,
-    "like": 8734000,
+    "fav": 900000,
+    "like": 8744000,
     "share": 32000,
     "episodes": 900,
     "new": false,
@@ -16660,8 +16657,8 @@
     "score": null,
     "scorers": null,
     "fav": 87000,
-    "like": 232000,
-    "share": 2910,
+    "like": 233000,
+    "share": 2915,
     "episodes": 57,
     "new": false,
     "boom": false,
@@ -16686,7 +16683,7 @@
     "score": 7.6,
     "scorers": 664,
     "fav": 701000,
-    "like": 2302000,
+    "like": 2304000,
     "share": 79000,
     "episodes": 81,
     "new": false,
@@ -16709,8 +16706,8 @@
     "heat": 53240000,
     "score": 9.2,
     "scorers": 22000,
-    "fav": 2609000,
-    "like": 7417000,
+    "fav": 2610000,
+    "like": 7421000,
     "share": 50000,
     "episodes": 172,
     "new": false,
@@ -16734,8 +16731,8 @@
     "score": 8.9,
     "scorers": 2378,
     "fav": 198000,
-    "like": 927000,
-    "share": 3439,
+    "like": 928000,
+    "share": 3444,
     "episodes": 326,
     "new": false,
     "boom": false,
@@ -16759,8 +16756,8 @@
     "score": 8.0,
     "scorers": 428,
     "fav": 246000,
-    "like": 367000,
-    "share": 5923,
+    "like": 368000,
+    "share": 5927,
     "episodes": 44,
     "new": false,
     "boom": false,
@@ -16786,7 +16783,7 @@
     "scorers": 206,
     "fav": 154000,
     "like": 299000,
-    "share": 3917,
+    "share": 3928,
     "episodes": 63,
     "new": false,
     "boom": false,
@@ -16811,7 +16808,7 @@
     "score": 8.0,
     "scorers": 940,
     "fav": 875000,
-    "like": 1658000,
+    "like": 1659000,
     "share": 28000,
     "episodes": 102,
     "new": false,
@@ -16834,8 +16831,8 @@
     "heat": 53050000,
     "score": 8.3,
     "scorers": 3092,
-    "fav": 1347000,
-    "like": 5228000,
+    "fav": 1348000,
+    "like": 5230000,
     "share": 57000,
     "episodes": 475,
     "new": false,
@@ -16859,7 +16856,7 @@
     "score": 9.4,
     "scorers": 7940,
     "fav": 1099000,
-    "like": 4110000,
+    "like": 4111000,
     "share": 21000,
     "episodes": 200,
     "new": false,
@@ -16883,7 +16880,7 @@
     "score": 7.0,
     "scorers": 252,
     "fav": 206000,
-    "like": 561000,
+    "like": 563000,
     "share": 14000,
     "episodes": 120,
     "new": false,
@@ -16906,9 +16903,9 @@
     "heat": 52960000,
     "score": 7.7,
     "scorers": 453,
-    "fav": 399000,
-    "like": 771000,
-    "share": 6294,
+    "fav": 403000,
+    "like": 778000,
+    "share": 6388,
     "episodes": 107,
     "new": false,
     "boom": false,
@@ -16933,9 +16930,9 @@
     "heat": 52960000,
     "score": 9.5,
     "scorers": 3011,
-    "fav": 206000,
-    "like": 521000,
-    "share": 2516,
+    "fav": 207000,
+    "like": 523000,
+    "share": 2522,
     "episodes": 125,
     "new": false,
     "boom": false,
@@ -16960,7 +16957,7 @@
     "scorers": 2513,
     "fav": 445000,
     "like": 1012000,
-    "share": 5258,
+    "share": 5268,
     "episodes": 128,
     "new": false,
     "boom": false,
@@ -16984,8 +16981,8 @@
     "score": 7.5,
     "scorers": 410,
     "fav": 255000,
-    "like": 1165000,
-    "share": 8992,
+    "like": 1167000,
+    "share": 9017,
     "episodes": 1000,
     "new": false,
     "boom": false,
@@ -17007,7 +17004,7 @@
     "heat": 52840000,
     "score": 8.9,
     "scorers": 4013,
-    "fav": 636000,
+    "fav": 637000,
     "like": 2346000,
     "share": 12000,
     "episodes": 170,
@@ -17031,9 +17028,9 @@
     "heat": 52730000,
     "score": null,
     "scorers": null,
-    "fav": 69000,
-    "like": 211000,
-    "share": 2369,
+    "fav": 70000,
+    "like": 212000,
+    "share": 2377,
     "episodes": 62,
     "new": false,
     "boom": false,
@@ -17058,8 +17055,8 @@
     "score": 8.0,
     "scorers": 762,
     "fav": 171000,
-    "like": 467000,
-    "share": 9417,
+    "like": 468000,
+    "share": 9461,
     "episodes": 71,
     "new": true,
     "boom": false,
@@ -17082,8 +17079,8 @@
     "score": 8.7,
     "scorers": 1049,
     "fav": 300000,
-    "like": 596000,
-    "share": 9596,
+    "like": 598000,
+    "share": 9613,
     "episodes": 80,
     "new": false,
     "boom": false,
@@ -17105,9 +17102,9 @@
     "heat": 52690000,
     "score": null,
     "scorers": null,
-    "fav": 104000,
-    "like": 241000,
-    "share": 699,
+    "fav": 105000,
+    "like": 242000,
+    "share": 701,
     "episodes": 140,
     "new": true,
     "boom": false,
@@ -17130,9 +17127,9 @@
     "heat": 52680000,
     "score": 9.4,
     "scorers": 5367,
-    "fav": 391000,
+    "fav": 392000,
     "like": 718000,
-    "share": 6316,
+    "share": 6329,
     "episodes": 141,
     "new": false,
     "boom": false,
@@ -17154,9 +17151,9 @@
     "heat": 52660000,
     "score": null,
     "scorers": null,
-    "fav": 178000,
+    "fav": 179000,
     "like": 612000,
-    "share": 2130,
+    "share": 2145,
     "episodes": 1000,
     "new": true,
     "boom": false,
@@ -17180,7 +17177,7 @@
     "score": 7.3,
     "scorers": 248,
     "fav": 147000,
-    "like": 468000,
+    "like": 469000,
     "share": 10000,
     "episodes": 80,
     "new": false,
@@ -17203,9 +17200,9 @@
     "heat": 52610000,
     "score": 9.3,
     "scorers": 6193,
-    "fav": 490000,
+    "fav": 491000,
     "like": 2409000,
-    "share": 5260,
+    "share": 5270,
     "episodes": 166,
     "new": false,
     "boom": false,
@@ -17228,8 +17225,8 @@
     "score": 8.6,
     "scorers": 1572,
     "fav": 341000,
-    "like": 1027000,
-    "share": 9421,
+    "like": 1028000,
+    "share": 9429,
     "episodes": 151,
     "new": false,
     "boom": false,
@@ -17251,9 +17248,9 @@
     "heat": 49290000,
     "score": 9.2,
     "scorers": 2187,
-    "fav": 241000,
+    "fav": 242000,
     "like": 444000,
-    "share": 3032,
+    "share": 3036,
     "episodes": 55,
     "new": true,
     "boom": false,
@@ -17275,9 +17272,9 @@
     "heat": 49110000,
     "score": 8.0,
     "scorers": 1066,
-    "fav": 158000,
-    "like": 294000,
-    "share": 2619,
+    "fav": 159000,
+    "like": 296000,
+    "share": 2640,
     "episodes": 70,
     "new": true,
     "boom": false,
@@ -17324,7 +17321,7 @@
     "scorers": 432,
     "fav": 151000,
     "like": 378000,
-    "share": 5990,
+    "share": 6001,
     "episodes": 95,
     "new": true,
     "boom": false,
@@ -17346,8 +17343,8 @@
     "score": 7.9,
     "scorers": 236,
     "fav": 51000,
-    "like": 156000,
-    "share": 1964,
+    "like": 157000,
+    "share": 1976,
     "episodes": 98,
     "new": true,
     "boom": false,
@@ -17371,7 +17368,7 @@
     "scorers": 412,
     "fav": 83000,
     "like": 212000,
-    "share": 2635,
+    "share": 2644,
     "episodes": 75,
     "new": true,
     "boom": false,
@@ -17415,9 +17412,9 @@
     "heat": 48280000,
     "score": null,
     "scorers": null,
-    "fav": 83000,
-    "like": 199000,
-    "share": 3223,
+    "fav": 84000,
+    "like": 201000,
+    "share": 3249,
     "episodes": 95,
     "new": true,
     "boom": false,
@@ -17440,7 +17437,7 @@
     "scorers": 478,
     "fav": 114000,
     "like": 304000,
-    "share": 5272,
+    "share": 5294,
     "episodes": 74,
     "new": true,
     "boom": false,
@@ -17485,7 +17482,7 @@
     "score": null,
     "scorers": null,
     "fav": 19000,
-    "like": 57000,
+    "like": 58000,
     "share": 1145,
     "episodes": 80,
     "new": true,
@@ -17531,8 +17528,8 @@
     "score": null,
     "scorers": null,
     "fav": 71000,
-    "like": 229000,
-    "share": 6248,
+    "like": 230000,
+    "share": 6284,
     "episodes": 60,
     "new": false,
     "boom": false,
@@ -17555,7 +17552,7 @@
     "scorers": 573,
     "fav": 149000,
     "like": 495000,
-    "share": 7165,
+    "share": 7168,
     "episodes": 68,
     "new": false,
     "boom": true,
@@ -17578,7 +17575,7 @@
     "scorers": null,
     "fav": 72000,
     "like": 230000,
-    "share": 5127,
+    "share": 5130,
     "episodes": 80,
     "new": true,
     "boom": false,
@@ -17600,8 +17597,8 @@
     "score": 8.0,
     "scorers": 1148,
     "fav": 127000,
-    "like": 403000,
-    "share": 4237,
+    "like": 404000,
+    "share": 4243,
     "episodes": 86,
     "new": true,
     "boom": false,
@@ -17624,7 +17621,7 @@
     "scorers": 337,
     "fav": 89000,
     "like": 249000,
-    "share": 4782,
+    "share": 4783,
     "episodes": 80,
     "new": true,
     "boom": false,
@@ -17646,8 +17643,8 @@
     "score": null,
     "scorers": null,
     "fav": 34000,
-    "like": 92000,
-    "share": 1402,
+    "like": 93000,
+    "share": 1412,
     "episodes": 60,
     "new": true,
     "boom": false,
@@ -17670,9 +17667,9 @@
     "heat": 47630000,
     "score": 9.3,
     "scorers": 5860,
-    "fav": 443000,
+    "fav": 444000,
     "like": 821000,
-    "share": 7988,
+    "share": 7994,
     "episodes": 70,
     "new": true,
     "boom": false,
@@ -17693,9 +17690,9 @@
     "heat": 47600000,
     "score": null,
     "scorers": null,
-    "fav": 64000,
-    "like": 201000,
-    "share": 4950,
+    "fav": 65000,
+    "like": 202000,
+    "share": 4999,
     "episodes": 83,
     "new": true,
     "boom": false,
@@ -17716,9 +17713,9 @@
     "heat": 47570000,
     "score": 8.5,
     "scorers": 2446,
-    "fav": 342000,
+    "fav": 343000,
     "like": 516000,
-    "share": 4980,
+    "share": 4988,
     "episodes": 73,
     "new": true,
     "boom": false,
@@ -17740,8 +17737,8 @@
     "score": null,
     "scorers": null,
     "fav": 20000,
-    "like": 54000,
-    "share": 757,
+    "like": 55000,
+    "share": 758,
     "episodes": 67,
     "new": true,
     "boom": false,
@@ -17764,7 +17761,7 @@
     "scorers": 276,
     "fav": 31000,
     "like": 76000,
-    "share": 800,
+    "share": 803,
     "episodes": 70,
     "new": true,
     "boom": false,
@@ -17786,8 +17783,8 @@
     "score": null,
     "scorers": null,
     "fav": 68000,
-    "like": 167000,
-    "share": 3261,
+    "like": 168000,
+    "share": 3289,
     "episodes": 121,
     "new": true,
     "boom": false,
@@ -17810,7 +17807,7 @@
     "scorers": null,
     "fav": 106000,
     "like": 248000,
-    "share": 5936,
+    "share": 5942,
     "episodes": 65,
     "new": true,
     "boom": false,
@@ -17832,7 +17829,7 @@
     "score": 9.0,
     "scorers": 3075,
     "fav": 567000,
-    "like": 1476000,
+    "like": 1477000,
     "share": 25000,
     "episodes": 90,
     "new": false,
@@ -17855,8 +17852,8 @@
     "score": 7.5,
     "scorers": 1216,
     "fav": 269000,
-    "like": 563000,
-    "share": 9535,
+    "like": 564000,
+    "share": 9536,
     "episodes": 64,
     "new": false,
     "boom": true,
@@ -17879,7 +17876,7 @@
     "scorers": 687,
     "fav": 131000,
     "like": 390000,
-    "share": 4764,
+    "share": 4770,
     "episodes": 64,
     "new": true,
     "boom": false,
@@ -17901,8 +17898,8 @@
     "score": 8.0,
     "scorers": 1001,
     "fav": 144000,
-    "like": 404000,
-    "share": 4868,
+    "like": 405000,
+    "share": 4871,
     "episodes": 82,
     "new": true,
     "boom": false,
@@ -17923,9 +17920,9 @@
     "heat": 46900000,
     "score": null,
     "scorers": null,
-    "fav": 24000,
-    "like": 59000,
-    "share": 853,
+    "fav": 25000,
+    "like": 61000,
+    "share": 865,
     "episodes": 54,
     "new": true,
     "boom": false,
@@ -17947,8 +17944,8 @@
     "score": 8.0,
     "scorers": 598,
     "fav": 123000,
-    "like": 275000,
-    "share": 4450,
+    "like": 276000,
+    "share": 4468,
     "episodes": 89,
     "new": true,
     "boom": false,
@@ -17969,9 +17966,9 @@
     "heat": 46780000,
     "score": 8.0,
     "scorers": 580,
-    "fav": 117000,
-    "like": 237000,
-    "share": 3791,
+    "fav": 118000,
+    "like": 238000,
+    "share": 3802,
     "episodes": 76,
     "new": true,
     "boom": false,
@@ -17993,7 +17990,7 @@
     "score": 8.0,
     "scorers": 1359,
     "fav": 249000,
-    "like": 618000,
+    "like": 619000,
     "share": 12000,
     "episodes": 81,
     "new": false,
@@ -18017,7 +18014,7 @@
     "scorers": null,
     "fav": 18000,
     "like": 57000,
-    "share": 1054,
+    "share": 1064,
     "episodes": 77,
     "new": true,
     "boom": false,
@@ -18041,7 +18038,7 @@
     "score": 7.7,
     "scorers": 597,
     "fav": 214000,
-    "like": 571000,
+    "like": 572000,
     "share": 12000,
     "episodes": 80,
     "new": false,
@@ -18065,7 +18062,7 @@
     "scorers": 451,
     "fav": 57000,
     "like": 136000,
-    "share": 1670,
+    "share": 1674,
     "episodes": 64,
     "new": true,
     "boom": false,
@@ -18086,9 +18083,9 @@
     "heat": 46640000,
     "score": 8.5,
     "scorers": 2782,
-    "fav": 405000,
+    "fav": 406000,
     "like": 670000,
-    "share": 7073,
+    "share": 7076,
     "episodes": 72,
     "new": true,
     "boom": false,
@@ -18111,7 +18108,7 @@
     "scorers": null,
     "fav": 91000,
     "like": 224000,
-    "share": 4607,
+    "share": 4609,
     "episodes": 75,
     "new": false,
     "boom": false,
@@ -18132,8 +18129,8 @@
     "heat": 46530000,
     "score": 8.8,
     "scorers": 4414,
-    "fav": 539000,
-    "like": 1140000,
+    "fav": 540000,
+    "like": 1141000,
     "share": 57000,
     "episodes": 63,
     "new": false,
@@ -18157,7 +18154,7 @@
     "scorers": 617,
     "fav": 92000,
     "like": 226000,
-    "share": 4076,
+    "share": 4079,
     "episodes": 64,
     "new": false,
     "boom": false,
@@ -18180,7 +18177,7 @@
     "scorers": 212,
     "fav": 60000,
     "like": 127000,
-    "share": 1939,
+    "share": 1940,
     "episodes": 56,
     "new": false,
     "boom": true,
@@ -18273,8 +18270,8 @@
     "score": null,
     "scorers": null,
     "fav": 62000,
-    "like": 130000,
-    "share": 2535,
+    "like": 132000,
+    "share": 2551,
     "episodes": 70,
     "new": true,
     "boom": false,
@@ -18297,7 +18294,7 @@
     "scorers": 1282,
     "fav": 168000,
     "like": 454000,
-    "share": 5751,
+    "share": 5753,
     "episodes": 75,
     "new": false,
     "boom": false,
@@ -18319,7 +18316,7 @@
     "score": 9.3,
     "scorers": 350000,
     "fav": 6673000,
-    "like": 15159000,
+    "like": 15160000,
     "share": 407000,
     "episodes": 89,
     "new": false,
@@ -18342,8 +18339,8 @@
     "score": null,
     "scorers": null,
     "fav": 46000,
-    "like": 145000,
-    "share": 2436,
+    "like": 146000,
+    "share": 2440,
     "episodes": 87,
     "new": true,
     "boom": false,
@@ -18366,7 +18363,7 @@
     "scorers": null,
     "fav": 27000,
     "like": 84000,
-    "share": 1948,
+    "share": 1962,
     "episodes": 81,
     "new": true,
     "boom": false,
@@ -18387,9 +18384,9 @@
     "heat": 46270000,
     "score": null,
     "scorers": null,
-    "fav": 37000,
-    "like": 101000,
-    "share": 1421,
+    "fav": 38000,
+    "like": 102000,
+    "share": 1432,
     "episodes": 73,
     "new": true,
     "boom": false,
@@ -18435,7 +18432,7 @@
     "scorers": null,
     "fav": 40000,
     "like": 110000,
-    "share": 2262,
+    "share": 2264,
     "episodes": 84,
     "new": true,
     "boom": false,
@@ -18458,7 +18455,7 @@
     "scorers": null,
     "fav": 28000,
     "like": 64000,
-    "share": 1140,
+    "share": 1152,
     "episodes": 60,
     "new": true,
     "boom": false,
@@ -18481,7 +18478,7 @@
     "scorers": 327,
     "fav": 65000,
     "like": 96000,
-    "share": 1220,
+    "share": 1229,
     "episodes": 87,
     "new": true,
     "boom": false,
@@ -18548,7 +18545,7 @@
     "heat": 46050000,
     "score": 8.7,
     "scorers": 5294,
-    "fav": 388000,
+    "fav": 389000,
     "like": 944000,
     "share": 14000,
     "episodes": 80,
@@ -18573,7 +18570,7 @@
     "scorers": null,
     "fav": 22000,
     "like": 59000,
-    "share": 1006,
+    "share": 1007,
     "episodes": 80,
     "new": true,
     "boom": false,
@@ -18641,8 +18638,8 @@
     "score": null,
     "scorers": null,
     "fav": 41000,
-    "like": 138000,
-    "share": 1310,
+    "like": 140000,
+    "share": 1318,
     "episodes": 86,
     "new": true,
     "boom": false,
@@ -18665,7 +18662,7 @@
     "scorers": null,
     "fav": 59000,
     "like": 174000,
-    "share": 3387,
+    "share": 3389,
     "episodes": 85,
     "new": true,
     "boom": false,
@@ -18688,7 +18685,7 @@
     "scorers": null,
     "fav": 29000,
     "like": 79000,
-    "share": 1726,
+    "share": 1727,
     "episodes": 61,
     "new": true,
     "boom": false,
@@ -18733,8 +18730,8 @@
     "score": null,
     "scorers": null,
     "fav": 17000,
-    "like": 38000,
-    "share": 597,
+    "like": 39000,
+    "share": 600,
     "episodes": 68,
     "new": true,
     "boom": false,
@@ -18755,9 +18752,9 @@
     "heat": 45840000,
     "score": null,
     "scorers": null,
-    "fav": 6072,
+    "fav": 6093,
     "like": 19000,
-    "share": 373,
+    "share": 374,
     "episodes": 112,
     "new": true,
     "boom": false,
@@ -18779,7 +18776,7 @@
     "score": 8.0,
     "scorers": 10000,
     "fav": 817000,
-    "like": 1535000,
+    "like": 1536000,
     "share": 17000,
     "episodes": 76,
     "new": false,
@@ -18826,7 +18823,7 @@
     "scorers": null,
     "fav": 37000,
     "like": 113000,
-    "share": 1982,
+    "share": 1985,
     "episodes": 80,
     "new": true,
     "boom": false,
@@ -18849,7 +18846,7 @@
     "scorers": 1833,
     "fav": 203000,
     "like": 341000,
-    "share": 2613,
+    "share": 2617,
     "episodes": 86,
     "new": true,
     "boom": false,
@@ -18895,7 +18892,7 @@
     "scorers": 2998,
     "fav": 197000,
     "like": 556000,
-    "share": 7406,
+    "share": 7407,
     "episodes": 80,
     "new": false,
     "boom": false,
@@ -18940,8 +18937,8 @@
     "score": 9.0,
     "scorers": 3502,
     "fav": 325000,
-    "like": 524000,
-    "share": 3354,
+    "like": 525000,
+    "share": 3364,
     "episodes": 70,
     "new": true,
     "boom": false,
@@ -18964,7 +18961,7 @@
     "scorers": 325,
     "fav": 80000,
     "like": 168000,
-    "share": 3261,
+    "share": 3264,
     "episodes": 60,
     "new": false,
     "boom": false,
@@ -18987,7 +18984,7 @@
     "scorers": 1847,
     "fav": 231000,
     "like": 372000,
-    "share": 2625,
+    "share": 2632,
     "episodes": 65,
     "new": true,
     "boom": false,
@@ -19008,9 +19005,9 @@
     "heat": 45640000,
     "score": null,
     "scorers": null,
-    "fav": 34000,
-    "like": 86000,
-    "share": 2543,
+    "fav": 35000,
+    "like": 87000,
+    "share": 2553,
     "episodes": 67,
     "new": true,
     "boom": false,
@@ -19031,9 +19028,9 @@
     "heat": 45570000,
     "score": null,
     "scorers": null,
-    "fav": 26000,
+    "fav": 27000,
     "like": 52000,
-    "share": 756,
+    "share": 764,
     "episodes": 71,
     "new": true,
     "boom": false,
@@ -19078,7 +19075,7 @@
     "score": 8.0,
     "scorers": 5292,
     "fav": 764000,
-    "like": 1812000,
+    "like": 1813000,
     "share": 32000,
     "episodes": 87,
     "new": false,
@@ -19123,9 +19120,9 @@
     "heat": 45440000,
     "score": 8.0,
     "scorers": 438,
-    "fav": 72000,
-    "like": 158000,
-    "share": 1857,
+    "fav": 73000,
+    "like": 159000,
+    "share": 1871,
     "episodes": 79,
     "new": true,
     "boom": false,
@@ -19193,8 +19190,8 @@
     "score": 8.7,
     "scorers": 2463,
     "fav": 236000,
-    "like": 508000,
-    "share": 4577,
+    "like": 509000,
+    "share": 4581,
     "episodes": 75,
     "new": false,
     "boom": false,
@@ -19217,7 +19214,7 @@
     "scorers": 799,
     "fav": 162000,
     "like": 392000,
-    "share": 5864,
+    "share": 5866,
     "episodes": 96,
     "new": false,
     "boom": false,
@@ -19239,7 +19236,7 @@
     "score": 9.1,
     "scorers": 73000,
     "fav": 2587000,
-    "like": 5516000,
+    "like": 5517000,
     "share": 59000,
     "episodes": 100,
     "new": false,
@@ -19263,7 +19260,7 @@
     "scorers": 10000,
     "fav": 333000,
     "like": 869000,
-    "share": 8705,
+    "share": 8707,
     "episodes": 92,
     "new": false,
     "boom": false,
@@ -19285,8 +19282,8 @@
     "heat": 52510000,
     "score": 7.4,
     "scorers": 453,
-    "fav": 135000,
-    "like": 368000,
+    "fav": 136000,
+    "like": 373000,
     "share": 15000,
     "episodes": 100,
     "new": false,
@@ -19308,8 +19305,8 @@
     "heat": 50420000,
     "score": 9.1,
     "scorers": 8344,
-    "fav": 1018000,
-    "like": 5250000,
+    "fav": 1019000,
+    "like": 5252000,
     "share": 33000,
     "episodes": 364,
     "new": false,
@@ -19333,7 +19330,7 @@
     "scorers": null,
     "fav": 69000,
     "like": 197000,
-    "share": 2478,
+    "share": 2487,
     "episodes": 90,
     "new": false,
     "boom": false,
@@ -19357,8 +19354,8 @@
     "score": 8.2,
     "scorers": 270,
     "fav": 129000,
-    "like": 318000,
-    "share": 5066,
+    "like": 319000,
+    "share": 5100,
     "episodes": 321,
     "new": false,
     "boom": false,
@@ -19382,7 +19379,7 @@
     "scorers": 1270,
     "fav": 316000,
     "like": 803000,
-    "share": 8884,
+    "share": 8887,
     "episodes": 126,
     "new": false,
     "boom": false,
@@ -19403,7 +19400,7 @@
     "heat": 50070000,
     "score": 9.5,
     "scorers": 24000,
-    "fav": 7437000,
+    "fav": 7438000,
     "like": 8623000,
     "share": 518000,
     "episodes": 100,
@@ -19426,9 +19423,9 @@
     "heat": 50030000,
     "score": 8.3,
     "scorers": 315,
-    "fav": 196000,
-    "like": 748000,
-    "share": 7798,
+    "fav": 197000,
+    "like": 749000,
+    "share": 7814,
     "episodes": 315,
     "new": false,
     "boom": false,
@@ -19451,7 +19448,7 @@
     "scorers": 17000,
     "fav": 1592000,
     "like": 1813000,
-    "share": 48000,
+    "share": 49000,
     "episodes": 115,
     "new": false,
     "boom": false,
@@ -19474,7 +19471,7 @@
     "scorers": null,
     "fav": 61000,
     "like": 147000,
-    "share": 1937,
+    "share": 1938,
     "episodes": 47,
     "new": false,
     "boom": false,
@@ -19499,8 +19496,8 @@
     "score": 8.3,
     "scorers": 502,
     "fav": 97000,
-    "like": 195000,
-    "share": 1781,
+    "like": 197000,
+    "share": 1793,
     "episodes": 138,
     "new": true,
     "boom": false,
@@ -19523,8 +19520,8 @@
     "score": 8.0,
     "scorers": 809,
     "fav": 204000,
-    "like": 1008000,
-    "share": 9176,
+    "like": 1010000,
+    "share": 9181,
     "episodes": 159,
     "new": false,
     "boom": false,
@@ -19546,7 +19543,7 @@
     "score": 5.8,
     "scorers": 1531,
     "fav": 655000,
-    "like": 1987000,
+    "like": 1988000,
     "share": 16000,
     "episodes": 128,
     "new": false,
@@ -19570,8 +19567,8 @@
     "score": null,
     "scorers": null,
     "fav": 60000,
-    "like": 119000,
-    "share": 781,
+    "like": 121000,
+    "share": 790,
     "episodes": 138,
     "new": true,
     "boom": false,
@@ -19595,7 +19592,7 @@
     "scorers": 299,
     "fav": 132000,
     "like": 379000,
-    "share": 4590,
+    "share": 4600,
     "episodes": 123,
     "new": false,
     "boom": false,
@@ -19617,7 +19614,7 @@
     "score": 8.3,
     "scorers": 1245,
     "fav": 445000,
-    "like": 1003000,
+    "like": 1006000,
     "share": 10000,
     "episodes": 115,
     "new": false,
@@ -19640,8 +19637,8 @@
     "score": 7.9,
     "scorers": 488,
     "fav": 150000,
-    "like": 402000,
-    "share": 5408,
+    "like": 404000,
+    "share": 5423,
     "episodes": 137,
     "new": false,
     "boom": false,
@@ -19685,9 +19682,9 @@
     "heat": 49380000,
     "score": null,
     "scorers": null,
-    "fav": 71000,
-    "like": 171000,
-    "share": 843,
+    "fav": 72000,
+    "like": 175000,
+    "share": 849,
     "episodes": 142,
     "new": true,
     "boom": false,
@@ -19711,8 +19708,8 @@
     "score": 8.1,
     "scorers": 368,
     "fav": 110000,
-    "like": 335000,
-    "share": 1578,
+    "like": 336000,
+    "share": 1585,
     "episodes": 208,
     "new": false,
     "boom": false,
@@ -19734,9 +19731,9 @@
     "heat": 49340000,
     "score": 9.2,
     "scorers": 28000,
-    "fav": 6216000,
+    "fav": 6217000,
     "like": 11104000,
-    "share": 502000,
+    "share": 503000,
     "episodes": 126,
     "new": false,
     "boom": false,
@@ -19758,8 +19755,8 @@
     "score": 8.8,
     "scorers": 943,
     "fav": 188000,
-    "like": 321000,
-    "share": 5816,
+    "like": 322000,
+    "share": 5819,
     "episodes": 122,
     "new": false,
     "boom": false,
@@ -19781,7 +19778,7 @@
     "score": 7.9,
     "scorers": 1230,
     "fav": 432000,
-    "like": 960000,
+    "like": 961000,
     "share": 13000,
     "episodes": 115,
     "new": false,
@@ -19828,9 +19825,9 @@
     "heat": 49200000,
     "score": 7.4,
     "scorers": 812,
-    "fav": 216000,
+    "fav": 217000,
     "like": 593000,
-    "share": 4934,
+    "share": 4937,
     "episodes": 77,
     "new": false,
     "boom": false,
@@ -19852,8 +19849,8 @@
     "score": null,
     "scorers": null,
     "fav": 94000,
-    "like": 298000,
-    "share": 4241,
+    "like": 299000,
+    "share": 4251,
     "episodes": 137,
     "new": false,
     "boom": false,
@@ -19875,7 +19872,7 @@
     "score": 9.0,
     "scorers": 5659,
     "fav": 655000,
-    "like": 3224000,
+    "like": 3225000,
     "share": 20000,
     "episodes": 321,
     "new": false,
@@ -19899,7 +19896,7 @@
     "scorers": 320,
     "fav": 145000,
     "like": 771000,
-    "share": 2522,
+    "share": 2526,
     "episodes": 262,
     "new": false,
     "boom": false,
@@ -19924,8 +19921,8 @@
     "score": 8.2,
     "scorers": 480,
     "fav": 148000,
-    "like": 306000,
-    "share": 2974,
+    "like": 307000,
+    "share": 2978,
     "episodes": 125,
     "new": false,
     "boom": false,
@@ -19946,7 +19943,7 @@
     "heat": 49050000,
     "score": 9.6,
     "scorers": 28000,
-    "fav": 1783000,
+    "fav": 1784000,
     "like": 4336000,
     "share": 61000,
     "episodes": 113,
@@ -19995,7 +19992,7 @@
     "scorers": 348,
     "fav": 181000,
     "like": 773000,
-    "share": 4720,
+    "share": 4754,
     "episodes": 324,
     "new": false,
     "boom": false,
@@ -20040,8 +20037,8 @@
     "score": 7.6,
     "scorers": 299,
     "fav": 152000,
-    "like": 494000,
-    "share": 3258,
+    "like": 499000,
+    "share": 3265,
     "episodes": 173,
     "new": false,
     "boom": false,
@@ -20064,7 +20061,7 @@
     "scorers": 319,
     "fav": 111000,
     "like": 290000,
-    "share": 7389,
+    "share": 7397,
     "episodes": 74,
     "new": false,
     "boom": false,
@@ -20085,9 +20082,9 @@
     "heat": 48910000,
     "score": 8.4,
     "scorers": 591,
-    "fav": 137000,
+    "fav": 138000,
     "like": 334000,
-    "share": 2468,
+    "share": 2477,
     "episodes": 230,
     "new": false,
     "boom": false,
@@ -20108,9 +20105,9 @@
     "heat": 48880000,
     "score": null,
     "scorers": null,
-    "fav": 85000,
-    "like": 299000,
-    "share": 4970,
+    "fav": 86000,
+    "like": 303000,
+    "share": 4987,
     "episodes": 169,
     "new": false,
     "boom": false,
@@ -20133,7 +20130,7 @@
     "scorers": 248,
     "fav": 120000,
     "like": 520000,
-    "share": 3039,
+    "share": 3046,
     "episodes": 170,
     "new": false,
     "boom": false,
@@ -20178,7 +20175,7 @@
     "score": 8.4,
     "scorers": 5107,
     "fav": 1472000,
-    "like": 4565000,
+    "like": 4567000,
     "share": 47000,
     "episodes": 497,
     "new": false,
@@ -20202,7 +20199,7 @@
     "scorers": 311,
     "fav": 116000,
     "like": 303000,
-    "share": 2795,
+    "share": 2803,
     "episodes": 88,
     "new": false,
     "boom": false,
@@ -20224,8 +20221,8 @@
     "score": 8.0,
     "scorers": 342,
     "fav": 38000,
-    "like": 85000,
-    "share": 708,
+    "like": 87000,
+    "share": 716,
     "episodes": 147,
     "new": true,
     "boom": false,
@@ -20249,8 +20246,8 @@
     "score": 7.9,
     "scorers": 249,
     "fav": 74000,
-    "like": 251000,
-    "share": 919,
+    "like": 253000,
+    "share": 923,
     "episodes": 201,
     "new": false,
     "boom": false,
@@ -20272,7 +20269,7 @@
     "heat": 48410000,
     "score": 9.2,
     "scorers": 25000,
-    "fav": 2482000,
+    "fav": 2483000,
     "like": 6664000,
     "share": 116000,
     "episodes": 100,
@@ -20297,8 +20294,8 @@
     "score": 8.4,
     "scorers": 857,
     "fav": 231000,
-    "like": 420000,
-    "share": 2672,
+    "like": 422000,
+    "share": 2679,
     "episodes": 107,
     "new": false,
     "boom": false,
@@ -20320,8 +20317,8 @@
     "score": null,
     "scorers": null,
     "fav": 93000,
-    "like": 396000,
-    "share": 6498,
+    "like": 397000,
+    "share": 6510,
     "episodes": 176,
     "new": false,
     "boom": false,
@@ -20343,8 +20340,8 @@
     "score": 7.0,
     "scorers": 659,
     "fav": 243000,
-    "like": 839000,
-    "share": 5502,
+    "like": 843000,
+    "share": 5511,
     "episodes": 100,
     "new": false,
     "boom": false,
@@ -20366,8 +20363,8 @@
     "score": null,
     "scorers": null,
     "fav": 55000,
-    "like": 171000,
-    "share": 836,
+    "like": 172000,
+    "share": 837,
     "episodes": 69,
     "new": false,
     "boom": false,
@@ -20391,7 +20388,7 @@
     "score": 9.1,
     "scorers": 4930,
     "fav": 584000,
-    "like": 1036000,
+    "like": 1037000,
     "share": 19000,
     "episodes": 106,
     "new": false,
@@ -20415,7 +20412,7 @@
     "scorers": 422,
     "fav": 177000,
     "like": 571000,
-    "share": 5206,
+    "share": 5211,
     "episodes": 108,
     "new": false,
     "boom": false,
@@ -20438,7 +20435,7 @@
     "score": 8.1,
     "scorers": 269,
     "fav": 35000,
-    "like": 87000,
+    "like": 88000,
     "share": 1096,
     "episodes": 238,
     "new": true,
@@ -20484,8 +20481,8 @@
     "score": 8.1,
     "scorers": 353,
     "fav": 111000,
-    "like": 377000,
-    "share": 2704,
+    "like": 382000,
+    "share": 2716,
     "episodes": 295,
     "new": false,
     "boom": false,
@@ -20508,7 +20505,7 @@
     "scorers": null,
     "fav": 68000,
     "like": 213000,
-    "share": 4608,
+    "share": 4623,
     "episodes": 86,
     "new": false,
     "boom": false,
@@ -20531,7 +20528,7 @@
     "scorers": null,
     "fav": 84000,
     "like": 215000,
-    "share": 2609,
+    "share": 2613,
     "episodes": 87,
     "new": false,
     "boom": false,
@@ -20552,9 +20549,9 @@
     "heat": 48120000,
     "score": 8.6,
     "scorers": 675,
-    "fav": 203000,
-    "like": 333000,
-    "share": 5038,
+    "fav": 204000,
+    "like": 334000,
+    "share": 5049,
     "episodes": 87,
     "new": false,
     "boom": false,
@@ -20576,8 +20573,8 @@
     "score": 7.9,
     "scorers": 246,
     "fav": 103000,
-    "like": 370000,
-    "share": 2434,
+    "like": 372000,
+    "share": 2439,
     "episodes": 112,
     "new": false,
     "boom": false,
@@ -20599,9 +20596,9 @@
     "heat": 48050000,
     "score": null,
     "scorers": null,
-    "fav": 88000,
+    "fav": 89000,
     "like": 420000,
-    "share": 7823,
+    "share": 7891,
     "episodes": 150,
     "new": false,
     "boom": false,
@@ -20624,7 +20621,7 @@
     "score": 7.7,
     "scorers": 271,
     "fav": 102000,
-    "like": 596000,
+    "like": 597000,
     "share": 3279,
     "episodes": 183,
     "new": false,
@@ -20647,8 +20644,8 @@
     "score": 7.9,
     "scorers": 266,
     "fav": 89000,
-    "like": 226000,
-    "share": 3164,
+    "like": 227000,
+    "share": 3174,
     "episodes": 120,
     "new": false,
     "boom": false,
@@ -20672,7 +20669,7 @@
     "scorers": null,
     "fav": 46000,
     "like": 251000,
-    "share": 1120,
+    "share": 1132,
     "episodes": 1000,
     "new": true,
     "boom": false,
@@ -20697,7 +20694,7 @@
     "scorers": 293,
     "fav": 81000,
     "like": 177000,
-    "share": 415,
+    "share": 416,
     "episodes": 168,
     "new": true,
     "boom": false,
@@ -20719,8 +20716,8 @@
     "heat": 52520000,
     "score": 9.0,
     "scorers": 12000,
-    "fav": 1775000,
-    "like": 4304000,
+    "fav": 1774000,
+    "like": 4305000,
     "share": 25000,
     "episodes": 119,
     "new": false,
@@ -20743,7 +20740,7 @@
     "score": 8.3,
     "scorers": 685,
     "fav": 173000,
-    "like": 407000,
+    "like": 409000,
     "share": 1504,
     "episodes": 170,
     "new": false,
@@ -20766,8 +20763,8 @@
     "heat": 50380000,
     "score": 7.6,
     "scorers": 9413,
-    "fav": 4116000,
-    "like": 10800000,
+    "fav": 4117000,
+    "like": 10801000,
     "share": 97000,
     "episodes": 1000,
     "new": false,
@@ -20789,9 +20786,9 @@
     "heat": 50350000,
     "score": 8.2,
     "scorers": 940,
-    "fav": 554000,
-    "like": 2154000,
-    "share": 9754,
+    "fav": 555000,
+    "like": 2160000,
+    "share": 9793,
     "episodes": 300,
     "new": false,
     "boom": false,
@@ -20813,7 +20810,7 @@
     "score": 9.0,
     "scorers": 16000,
     "fav": 1932000,
-    "like": 6226000,
+    "like": 6227000,
     "share": 31000,
     "episodes": 171,
     "new": false,
@@ -20835,9 +20832,9 @@
     "heat": 50300000,
     "score": 9.2,
     "scorers": 6046,
-    "fav": 452000,
-    "like": 1432000,
-    "share": 9810,
+    "fav": 453000,
+    "like": 1434000,
+    "share": 9820,
     "episodes": 218,
     "new": false,
     "boom": false,
@@ -20858,8 +20855,8 @@
     "heat": 50160000,
     "score": 8.8,
     "scorers": 12000,
-    "fav": 3654000,
-    "like": 8477000,
+    "fav": 3655000,
+    "like": 8479000,
     "share": 71000,
     "episodes": 179,
     "new": false,
@@ -20882,9 +20879,9 @@
     "heat": 50120000,
     "score": 8.5,
     "scorers": 686,
-    "fav": 103000,
-    "like": 330000,
-    "share": 1039,
+    "fav": 104000,
+    "like": 331000,
+    "share": 1043,
     "episodes": 232,
     "new": true,
     "boom": false,
@@ -20907,7 +20904,7 @@
     "score": 9.1,
     "scorers": 5419,
     "fav": 2127000,
-    "like": 4075000,
+    "like": 4077000,
     "share": 74000,
     "episodes": 173,
     "new": false,
@@ -20934,7 +20931,7 @@
     "scorers": 338,
     "fav": 109000,
     "like": 332000,
-    "share": 1254,
+    "share": 1265,
     "episodes": 102,
     "new": true,
     "boom": false,
@@ -20957,8 +20954,8 @@
     "score": 9.0,
     "scorers": 1447,
     "fav": 114000,
-    "like": 230000,
-    "share": 1079,
+    "like": 231000,
+    "share": 1087,
     "episodes": 157,
     "new": true,
     "boom": false,
@@ -20982,8 +20979,8 @@
     "score": 8.0,
     "scorers": 721,
     "fav": 186000,
-    "like": 216000,
-    "share": 1259,
+    "like": 217000,
+    "share": 1269,
     "episodes": 122,
     "new": true,
     "boom": false,
@@ -21005,9 +21002,9 @@
     "heat": 49720000,
     "score": 8.9,
     "scorers": 1559,
-    "fav": 222000,
-    "like": 489000,
-    "share": 2215,
+    "fav": 223000,
+    "like": 490000,
+    "share": 2219,
     "episodes": 163,
     "new": false,
     "boom": false,
@@ -21030,9 +21027,9 @@
     "heat": 49710000,
     "score": 8.5,
     "scorers": 3522,
-    "fav": 422000,
+    "fav": 423000,
     "like": 1274000,
-    "share": 5998,
+    "share": 6017,
     "episodes": 68,
     "new": false,
     "boom": false,
@@ -21055,7 +21052,7 @@
     "scorers": 923,
     "fav": 359000,
     "like": 1010000,
-    "share": 4935,
+    "share": 4943,
     "episodes": 224,
     "new": false,
     "boom": false,
@@ -21100,7 +21097,7 @@
     "score": 9.3,
     "scorers": 4467,
     "fav": 672000,
-    "like": 1891000,
+    "like": 1892000,
     "share": 16000,
     "episodes": 162,
     "new": false,
@@ -21122,9 +21119,9 @@
     "heat": 49550000,
     "score": 8.0,
     "scorers": 476,
-    "fav": 129000,
-    "like": 613000,
-    "share": 1394,
+    "fav": 130000,
+    "like": 614000,
+    "share": 1405,
     "episodes": 96,
     "new": true,
     "boom": false,
@@ -21147,7 +21144,7 @@
     "score": 9.6,
     "scorers": 47000,
     "fav": 1840000,
-    "like": 7800000,
+    "like": 7801000,
     "share": 65000,
     "episodes": 210,
     "new": false,
@@ -21170,7 +21167,7 @@
     "score": 6.5,
     "scorers": 3900,
     "fav": 2018000,
-    "like": 4443000,
+    "like": 4444000,
     "share": 28000,
     "episodes": 530,
     "new": false,
@@ -21193,8 +21190,8 @@
     "score": 9.3,
     "scorers": 5849,
     "fav": 232000,
-    "like": 527000,
-    "share": 4023,
+    "like": 528000,
+    "share": 4035,
     "episodes": 127,
     "new": false,
     "boom": false,
@@ -21216,8 +21213,8 @@
     "heat": 49420000,
     "score": 9.0,
     "scorers": 14000,
-    "fav": 3765000,
-    "like": 8614000,
+    "fav": 3766000,
+    "like": 8615000,
     "share": 239000,
     "episodes": 166,
     "new": false,
@@ -21240,8 +21237,8 @@
     "score": 9.0,
     "scorers": 3205,
     "fav": 375000,
-    "like": 422000,
-    "share": 6662,
+    "like": 423000,
+    "share": 6671,
     "episodes": 99,
     "new": false,
     "boom": false,
@@ -21263,9 +21260,9 @@
     "heat": 49260000,
     "score": 8.3,
     "scorers": 404,
-    "fav": 154000,
-    "like": 261000,
-    "share": 1230,
+    "fav": 155000,
+    "like": 262000,
+    "share": 1234,
     "episodes": 101,
     "new": true,
     "boom": false,
@@ -21287,9 +21284,9 @@
     "heat": 49210000,
     "score": 9.3,
     "scorers": 4675,
-    "fav": 204000,
-    "like": 587000,
-    "share": 2213,
+    "fav": 205000,
+    "like": 588000,
+    "share": 2218,
     "episodes": 127,
     "new": false,
     "boom": false,
@@ -21314,7 +21311,7 @@
     "scorers": 692,
     "fav": 78000,
     "like": 195000,
-    "share": 813,
+    "share": 828,
     "episodes": 112,
     "new": true,
     "boom": false,
@@ -21337,9 +21334,9 @@
     "heat": 49020000,
     "score": 8.0,
     "scorers": 311,
-    "fav": 185000,
+    "fav": 186000,
     "like": 728000,
-    "share": 2817,
+    "share": 2838,
     "episodes": 146,
     "new": false,
     "boom": false,
@@ -21362,8 +21359,8 @@
     "heat": 48980000,
     "score": 8.8,
     "scorers": 21000,
-    "fav": 4895000,
-    "like": 14751000,
+    "fav": 4896000,
+    "like": 14754000,
     "share": 126000,
     "episodes": 515,
     "new": false,
@@ -21385,9 +21382,9 @@
     "heat": 48970000,
     "score": 8.4,
     "scorers": 1821,
-    "fav": 543000,
+    "fav": 545000,
     "like": 1798000,
-    "share": 6168,
+    "share": 6191,
     "episodes": 104,
     "new": false,
     "boom": false,
@@ -21409,7 +21406,7 @@
     "score": 9.0,
     "scorers": 10000,
     "fav": 773000,
-    "like": 3772000,
+    "like": 3775000,
     "share": 18000,
     "episodes": 400,
     "new": false,
@@ -21432,9 +21429,9 @@
     "heat": 48960000,
     "score": 8.2,
     "scorers": 727,
-    "fav": 79000,
-    "like": 141000,
-    "share": 495,
+    "fav": 80000,
+    "like": 142000,
+    "share": 501,
     "episodes": 144,
     "new": true,
     "boom": false,
@@ -21480,8 +21477,8 @@
     "score": 8.7,
     "scorers": 1251,
     "fav": 401000,
-    "like": 1046000,
-    "share": 3473,
+    "like": 1047000,
+    "share": 3489,
     "episodes": 219,
     "new": false,
     "boom": false,
@@ -21503,7 +21500,7 @@
     "score": 9.1,
     "scorers": 18000,
     "fav": 1436000,
-    "like": 4376000,
+    "like": 4377000,
     "share": 39000,
     "episodes": 310,
     "new": false,
@@ -21526,9 +21523,9 @@
     "heat": 48790000,
     "score": 8.6,
     "scorers": 915,
-    "fav": 94000,
-    "like": 476000,
-    "share": 1114,
+    "fav": 95000,
+    "like": 477000,
+    "share": 1118,
     "episodes": 420,
     "new": true,
     "boom": false,
@@ -21552,7 +21549,7 @@
     "scorers": 1463,
     "fav": 473000,
     "like": 991000,
-    "share": 3643,
+    "share": 3649,
     "episodes": 124,
     "new": false,
     "boom": false,
@@ -21574,7 +21571,7 @@
     "score": 9.0,
     "scorers": 9434,
     "fav": 2583000,
-    "like": 6164000,
+    "like": 6167000,
     "share": 128000,
     "episodes": 442,
     "new": false,
@@ -21597,7 +21594,7 @@
     "score": 8.8,
     "scorers": 3461,
     "fav": 603000,
-    "like": 2248000,
+    "like": 2251000,
     "share": 13000,
     "episodes": 1000,
     "new": false,
@@ -21621,7 +21618,7 @@
     "scorers": 1009,
     "fav": 337000,
     "like": 1147000,
-    "share": 7228,
+    "share": 7243,
     "episodes": 165,
     "new": false,
     "boom": false,
@@ -21644,7 +21641,7 @@
     "scorers": 3799,
     "fav": 190000,
     "like": 562000,
-    "share": 2587,
+    "share": 2590,
     "episodes": 130,
     "new": false,
     "boom": false,
@@ -21665,8 +21662,8 @@
     "heat": 48610000,
     "score": 9.4,
     "scorers": 47000,
-    "fav": 1055000,
-    "like": 4964000,
+    "fav": 1056000,
+    "like": 4966000,
     "share": 39000,
     "episodes": 288,
     "new": false,
@@ -21688,7 +21685,7 @@
     "heat": 48560000,
     "score": 8.8,
     "scorers": 2088,
-    "fav": 613000,
+    "fav": 614000,
     "like": 1948000,
     "share": 19000,
     "episodes": 284,
@@ -21712,9 +21709,9 @@
     "heat": 48530000,
     "score": 8.2,
     "scorers": 346,
-    "fav": 76000,
+    "fav": 77000,
     "like": 119000,
-    "share": 828,
+    "share": 831,
     "episodes": 122,
     "new": true,
     "boom": false,
@@ -21737,8 +21734,8 @@
     "heat": 48510000,
     "score": 8.0,
     "scorers": 343,
-    "fav": 647000,
-    "like": 373000,
+    "fav": 648000,
+    "like": 374000,
     "share": 12000,
     "episodes": 1000,
     "new": false,
@@ -21760,9 +21757,9 @@
     "heat": 48350000,
     "score": 5.7,
     "scorers": 1340,
-    "fav": 728000,
-    "like": 2432000,
-    "share": 6616,
+    "fav": 729000,
+    "like": 2434000,
+    "share": 6622,
     "episodes": 153,
     "new": false,
     "boom": false,
@@ -21784,9 +21781,9 @@
     "heat": 48330000,
     "score": 8.0,
     "scorers": 236,
-    "fav": 114000,
+    "fav": 115000,
     "like": 207000,
-    "share": 844,
+    "share": 845,
     "episodes": 75,
     "new": false,
     "boom": false,
@@ -21831,7 +21828,7 @@
     "heat": 48300000,
     "score": 7.5,
     "scorers": 358,
-    "fav": 358000,
+    "fav": 360000,
     "like": 1081000,
     "share": 10000,
     "episodes": 169,
@@ -21855,9 +21852,9 @@
     "heat": 48250000,
     "score": null,
     "scorers": null,
-    "fav": 84000,
-    "like": 264000,
-    "share": 798,
+    "fav": 85000,
+    "like": 265000,
+    "share": 804,
     "episodes": 208,
     "new": true,
     "boom": false,
@@ -21879,9 +21876,9 @@
     "heat": 48250000,
     "score": null,
     "scorers": null,
-    "fav": 61000,
-    "like": 115000,
-    "share": 473,
+    "fav": 62000,
+    "like": 116000,
+    "share": 475,
     "episodes": 154,
     "new": true,
     "boom": false,
@@ -21903,7 +21900,7 @@
     "heat": 48240000,
     "score": 9.4,
     "scorers": 34000,
-    "fav": 2359000,
+    "fav": 2360000,
     "like": 6945000,
     "share": 70000,
     "episodes": 121,
@@ -21926,9 +21923,9 @@
     "heat": 48170000,
     "score": 8.7,
     "scorers": 669,
-    "fav": 88000,
+    "fav": 89000,
     "like": 173000,
-    "share": 564,
+    "share": 566,
     "episodes": 131,
     "new": true,
     "boom": false,
@@ -21951,7 +21948,7 @@
     "scorers": null,
     "fav": 21000,
     "like": 34000,
-    "share": 1022,
+    "share": 1049,
     "episodes": 62,
     "new": true,
     "boom": false,
@@ -21975,7 +21972,7 @@
     "scorers": null,
     "fav": 40000,
     "like": 67000,
-    "share": 1489,
+    "share": 1501,
     "episodes": 54,
     "new": false,
     "boom": false,
@@ -21999,7 +21996,7 @@
     "scorers": null,
     "fav": 72000,
     "like": 131000,
-    "share": 1822,
+    "share": 1824,
     "episodes": 83,
     "new": false,
     "boom": false,
@@ -22008,7 +22005,7 @@
     "ranks": {
      "search": 10
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/c4d4c2744beb26c6d008fcf459d74b77~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/c4d4c2744beb26c6d008fcf459d74b77~tplv-shrink:640:0.image"
    },
    "7721122854028200985": {
     "id": "7721122854028200985",
@@ -22021,9 +22018,9 @@
     "heat": 46840000,
     "score": null,
     "scorers": null,
-    "fav": 9766,
-    "like": 32000,
-    "share": 204,
+    "fav": 9875,
+    "like": 33000,
+    "share": 207,
     "episodes": 67,
     "new": true,
     "boom": false,
@@ -22046,8 +22043,8 @@
     "score": null,
     "scorers": null,
     "fav": 74000,
-    "like": 104000,
-    "share": 769,
+    "like": 105000,
+    "share": 773,
     "episodes": 102,
     "new": true,
     "boom": false,
@@ -22056,7 +22053,7 @@
     "ranks": {
      "search": 16
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/6dc1281aa6537b1e817ac45c9b449643~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/6dc1281aa6537b1e817ac45c9b449643~tplv-shrink:640:0.image"
    },
    "7720278979722087448": {
     "id": "7720278979722087448",
@@ -22069,9 +22066,9 @@
     "heat": 46330000,
     "score": null,
     "scorers": null,
-    "fav": 55000,
+    "fav": 56000,
     "like": 275000,
-    "share": 3577,
+    "share": 3626,
     "episodes": 133,
     "new": false,
     "boom": false,
@@ -22080,7 +22077,7 @@
     "ranks": {
      "search": 17
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/d8b437b1d0d5a75f3badc8c98f549d09~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/d8b437b1d0d5a75f3badc8c98f549d09~tplv-shrink:640:0.image"
    },
    "7720941149266922521": {
     "id": "7720941149266922521",
@@ -22093,9 +22090,9 @@
     "heat": 43400000,
     "score": null,
     "scorers": null,
-    "fav": 8983,
-    "like": 28000,
-    "share": 196,
+    "fav": 9096,
+    "like": 29000,
+    "share": 200,
     "episodes": 106,
     "new": false,
     "boom": false,
@@ -22104,7 +22101,7 @@
     "ranks": {
      "search": 20
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/e7f3052614a79b815706a6495f5375c0~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/e7f3052614a79b815706a6495f5375c0~tplv-shrink:640:0.image"
    },
    "7719870196399230014": {
     "id": "7719870196399230014",
@@ -22118,8 +22115,8 @@
     "score": null,
     "scorers": null,
     "fav": 13000,
-    "like": 90000,
-    "share": 407,
+    "like": 91000,
+    "share": 408,
     "episodes": 112,
     "new": true,
     "boom": false,
@@ -22128,7 +22125,7 @@
     "ranks": {
      "search": 21
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/2ba88c01d9df2c5d2ec33bb54d8942c6~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/2ba88c01d9df2c5d2ec33bb54d8942c6~tplv-shrink:640:0.image"
    },
    "7721430641794894873": {
     "id": "7721430641794894873",
@@ -22141,9 +22138,9 @@
     "heat": 45650000,
     "score": null,
     "scorers": null,
-    "fav": 6992,
-    "like": 14000,
-    "share": 123,
+    "fav": 7057,
+    "like": 15000,
+    "share": 127,
     "episodes": 74,
     "new": true,
     "boom": false,
@@ -22165,9 +22162,9 @@
     "heat": 46710000,
     "score": null,
     "scorers": null,
-    "fav": 49000,
-    "like": 99000,
-    "share": 2521,
+    "fav": 50000,
+    "like": 101000,
+    "share": 2544,
     "episodes": 103,
     "new": false,
     "boom": false,
@@ -22176,7 +22173,7 @@
     "ranks": {
      "search": 24
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/b12aa22d5b0b241ce1c0fe37d50d2d1c~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/b12aa22d5b0b241ce1c0fe37d50d2d1c~tplv-shrink:640:0.image"
    },
    "7720307908612738072": {
     "id": "7720307908612738072",
@@ -22191,7 +22188,7 @@
     "scorers": 242,
     "fav": 42000,
     "like": 159000,
-    "share": 977,
+    "share": 988,
     "episodes": 80,
     "new": false,
     "boom": false,
@@ -22215,7 +22212,7 @@
     "scorers": null,
     "fav": 122000,
     "like": 223000,
-    "share": 3231,
+    "share": 3232,
     "episodes": 62,
     "new": false,
     "boom": false,
@@ -22237,9 +22234,9 @@
     "heat": 47580000,
     "score": 7.5,
     "scorers": 391,
-    "fav": 175000,
-    "like": 565000,
-    "share": 3634,
+    "fav": 176000,
+    "like": 566000,
+    "share": 3664,
     "episodes": 231,
     "new": false,
     "boom": false,
@@ -22248,7 +22245,7 @@
     "ranks": {
      "search": 28
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/dda4e3e86eeca7ea85ea7ad9e1525790~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/dda4e3e86eeca7ea85ea7ad9e1525790~tplv-shrink:640:0.image"
    },
    "7718029407251614782": {
     "id": "7718029407251614782",
@@ -22262,8 +22259,8 @@
     "score": 8.3,
     "scorers": 981,
     "fav": 236000,
-    "like": 720000,
-    "share": 1978,
+    "like": 722000,
+    "share": 1987,
     "episodes": 112,
     "new": false,
     "boom": false,
@@ -22286,8 +22283,8 @@
     "score": null,
     "scorers": null,
     "fav": 40000,
-    "like": 68000,
-    "share": 1714,
+    "like": 69000,
+    "share": 1715,
     "episodes": 85,
     "new": false,
     "boom": false,
@@ -22296,7 +22293,7 @@
     "ranks": {
      "search": 31
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/0076303abe9c4e479ac5cb5dc2310fe3~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/0076303abe9c4e479ac5cb5dc2310fe3~tplv-shrink:640:0.image"
    },
    "7713041437264186392": {
     "id": "7713041437264186392",
@@ -22320,7 +22317,7 @@
     "ranks": {
      "search": 32
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/b175e4015958614c11122e2b5dc867d3~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/b175e4015958614c11122e2b5dc867d3~tplv-shrink:640:0.image"
    },
    "7720554324689947673": {
     "id": "7720554324689947673",
@@ -22334,8 +22331,8 @@
     "score": null,
     "scorers": null,
     "fav": 25000,
-    "like": 40000,
-    "share": 718,
+    "like": 41000,
+    "share": 737,
     "episodes": 68,
     "new": false,
     "boom": false,
@@ -22359,7 +22356,7 @@
     "scorers": null,
     "fav": 11000,
     "like": 15000,
-    "share": 151,
+    "share": 152,
     "episodes": 47,
     "new": false,
     "boom": false,
@@ -22383,7 +22380,7 @@
     "scorers": null,
     "fav": 21000,
     "like": 88000,
-    "share": 520,
+    "share": 521,
     "episodes": 93,
     "new": false,
     "boom": false,
@@ -22392,7 +22389,7 @@
     "ranks": {
      "search": 37
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/937bb38112976429fa87ae8a4f2ccd4b~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/937bb38112976429fa87ae8a4f2ccd4b~tplv-shrink:640:0.image"
    },
    "7719929196042013721": {
     "id": "7719929196042013721",
@@ -22407,7 +22404,7 @@
     "scorers": null,
     "fav": 42000,
     "like": 120000,
-    "share": 716,
+    "share": 724,
     "episodes": 246,
     "new": false,
     "boom": false,
@@ -22430,8 +22427,8 @@
     "score": 7.8,
     "scorers": 857,
     "fav": 349000,
-    "like": 996000,
-    "share": 8230,
+    "like": 997000,
+    "share": 8237,
     "episodes": 255,
     "new": false,
     "boom": false,
@@ -22455,7 +22452,7 @@
     "scorers": 257,
     "fav": 178000,
     "like": 580000,
-    "share": 3408,
+    "share": 3409,
     "episodes": 171,
     "new": false,
     "boom": false,
@@ -22478,8 +22475,8 @@
     "score": null,
     "scorers": null,
     "fav": 21000,
-    "like": 53000,
-    "share": 497,
+    "like": 55000,
+    "share": 498,
     "episodes": 54,
     "new": false,
     "boom": false,
@@ -22503,7 +22500,7 @@
     "scorers": null,
     "fav": 17000,
     "like": 42000,
-    "share": 912,
+    "share": 916,
     "episodes": 75,
     "new": false,
     "boom": false,
@@ -22512,7 +22509,7 @@
     "ranks": {
      "search": 48
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/53e14f3baef8e71ff9fcfd2f4d3f0869~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/53e14f3baef8e71ff9fcfd2f4d3f0869~tplv-shrink:640:0.image"
    },
    "7722151828879576126": {
     "id": "7722151828879576126",
@@ -22525,9 +22522,9 @@
     "heat": 41150000,
     "score": null,
     "scorers": null,
-    "fav": 4465,
+    "fav": 4523,
     "like": 8657,
-    "share": 206,
+    "share": 208,
     "episodes": 64,
     "new": true,
     "boom": false,
@@ -22536,7 +22533,7 @@
     "ranks": {
      "search": 49
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/f1dfac3b9a31f4bd397ece8735d570eb~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/f1dfac3b9a31f4bd397ece8735d570eb~tplv-shrink:640:0.image"
    },
    "7715729805718604825": {
     "id": "7715729805718604825",
@@ -22549,9 +22546,9 @@
     "heat": 46540000,
     "score": null,
     "scorers": null,
-    "fav": 75000,
+    "fav": 76000,
     "like": 108000,
-    "share": 2967,
+    "share": 2974,
     "episodes": 61,
     "new": false,
     "boom": false,
@@ -22560,7 +22557,7 @@
     "ranks": {
      "search": 50
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/e9f0a21547a45766f7072b843b321e4e~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/e9f0a21547a45766f7072b843b321e4e~tplv-shrink:640:0.image"
    },
    "7720515784153238552": {
     "id": "7720515784153238552",
@@ -22573,9 +22570,9 @@
     "heat": 45490000,
     "score": 8.0,
     "scorers": 336,
-    "fav": 85000,
-    "like": 272000,
-    "share": 1317,
+    "fav": 86000,
+    "like": 279000,
+    "share": 1334,
     "episodes": 180,
     "new": false,
     "boom": false,
@@ -22598,7 +22595,7 @@
     "score": null,
     "scorers": null,
     "fav": 16000,
-    "like": 60000,
+    "like": 61000,
     "share": 388,
     "episodes": 59,
     "new": false,
@@ -22608,7 +22605,7 @@
     "ranks": {
      "search": 53
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/95e89a355268071facbd4c6d2ac9d7da~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/95e89a355268071facbd4c6d2ac9d7da~tplv-shrink:640:0.image"
    },
    "7718994866037869630": {
     "id": "7718994866037869630",
@@ -22621,7 +22618,7 @@
     "heat": 44340000,
     "score": null,
     "scorers": null,
-    "fav": 4220,
+    "fav": 4277,
     "like": 17000,
     "share": 171,
     "episodes": 72,
@@ -22632,7 +22629,7 @@
     "ranks": {
      "search": 54
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/6c69ca1b3fee624e843572c224ed6a44~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/6c69ca1b3fee624e843572c224ed6a44~tplv-shrink:640:0.image"
    },
    "7720552417011436568": {
     "id": "7720552417011436568",
@@ -22645,9 +22642,9 @@
     "heat": 45960000,
     "score": null,
     "scorers": null,
-    "fav": 23000,
-    "like": 69000,
-    "share": 353,
+    "fav": 24000,
+    "like": 71000,
+    "share": 354,
     "episodes": 60,
     "new": false,
     "boom": false,
@@ -22656,7 +22653,7 @@
     "ranks": {
      "search": 55
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/d27afcacd68c2126874fbaab505790d2~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/d27afcacd68c2126874fbaab505790d2~tplv-shrink:640:0.image"
    },
    "7717911790348143678": {
     "id": "7717911790348143678",
@@ -22669,9 +22666,9 @@
     "heat": 38570000,
     "score": null,
     "scorers": null,
-    "fav": 6829,
-    "like": 11000,
-    "share": 111,
+    "fav": 6932,
+    "like": 12000,
+    "share": 112,
     "episodes": 124,
     "new": false,
     "boom": false,
@@ -22680,7 +22677,7 @@
     "ranks": {
      "search": 57
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/d68a805e23ce013c669db7713401baa4~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/d68a805e23ce013c669db7713401baa4~tplv-shrink:640:0.image"
    },
    "7714777749868530750": {
     "id": "7714777749868530750",
@@ -22695,7 +22692,7 @@
     "scorers": null,
     "fav": 61000,
     "like": 116000,
-    "share": 1756,
+    "share": 1759,
     "episodes": 70,
     "new": false,
     "boom": false,
@@ -22704,7 +22701,7 @@
     "ranks": {
      "search": 59
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/9d811fb1fa27df6d29ba08bce8871065~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/9d811fb1fa27df6d29ba08bce8871065~tplv-shrink:640:0.image"
    },
    "7717907764793592857": {
     "id": "7717907764793592857",
@@ -22719,7 +22716,7 @@
     "scorers": 321,
     "fav": 94000,
     "like": 238000,
-    "share": 1558,
+    "share": 1562,
     "episodes": 56,
     "new": false,
     "boom": false,
@@ -22728,7 +22725,7 @@
     "ranks": {
      "search": 60
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/0648a75ebffc4e07c350a4a8162ab894~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/0648a75ebffc4e07c350a4a8162ab894~tplv-shrink:640:0.image"
    },
    "7720663010133412888": {
     "id": "7720663010133412888",
@@ -22741,20 +22738,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 566,
+    "fav": 577,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "宥州血战方歇，西疆烽烟再起。林昭以身入局，谢长风乘热气球凌空杀敌，上演惊心动魄的空地之战。王浩川深入终南山，破山寨、收豪杰；马振邦谋划军备升级，陈素首次坐镇谈判桌，向东境使臣索赔十万两黄金。战场争锋，朝堂博弈，当五人组再聚清河，一场更大的风暴正在酝酿。",
-    "reserve": 4955000,
+    "reserve": 4958000,
     "expect": 39651000,
     "online": "预计1月15日上线",
     "ranks": {
      "reserve": 1
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f2d436e4b97d518bcd3ae41849b0bc31~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=wIvmwixK07IDRaYx3tPGmwgRw2M%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f2d436e4b97d518bcd3ae41849b0bc31~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=YXFselmAMxsP6GssH4PpQaaeraw%3D"
    },
    "7720663010221493272": {
     "id": "7720663010221493272",
@@ -22767,20 +22764,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 271,
+    "fav": 276,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "姜月初只想用一枚菩提救醒秦知岁，须弥教却要用数万条性命换一朵莲开。报恩会上，她力战伏虎阿卢汉，夺取九色菩提。随后与敖瑜结伴寻宝，意外卷入西海龙宫的夺嫡之争。随着太平钱庄追查而至，青霄洞陷入危机，姜月初为守护大唐众人，与龙宫太子联手设局，迎战昆仑强敌。与此同时，一位故人的出现揭开了天地更迭的秘密。四族元序大争将至，而决定妖族兴衰的至宝，竟也叫《万妖图录》。",
-    "reserve": 5089000,
+    "reserve": 5094000,
     "expect": 30362000,
     "online": "预计1月16日上线",
     "ranks": {
      "reserve": 2
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/03c647ff64a25950d678b31a5145a561~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=oRzDVjJwDxdii4y8Q9kfD4HwdR0%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/03c647ff64a25950d678b31a5145a561~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=VA3JnTeXGSvsa2K1yfY27V%2F0kag%3D"
    },
    "7721208803235990552": {
     "id": "7721208803235990552",
@@ -22793,20 +22790,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 597,
+    "fav": 603,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "边关的仗刚打完，苏昊随太子班师回朝，捷报传进长安。可前线稍歇，都城的朝堂上，各方又在重新掂量手里的牌：世家闭门串联，东宫护住工坊与亲眷，藩王在其间笑脸周旋。上一季他怀揣密信追到皇宫台阶下，这一季要布的是更大的局 —— 当猎人与猎物的位置悄悄调换，那张网究竟是谁撒下的？第八季，等他来破局。",
-    "reserve": 2803000,
+    "reserve": 2806000,
     "expect": 20063000,
     "online": "预计1月10日上线",
     "ranks": {
      "reserve": 3
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/5c21e526c041ff97a0e70659cce09ca3~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=By5CCMMiwyTj2Jx8TAfVLDmm2Hw%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/5c21e526c041ff97a0e70659cce09ca3~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=Ajt6W4r8iGk0lH9IG3w%2BcUw6QZs%3D"
    },
    "7704633300471516185": {
     "id": "7704633300471516185",
@@ -22819,7 +22816,7 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 711,
+    "fav": 714,
     "like": null,
     "share": null,
     "episodes": null,
@@ -22832,7 +22829,7 @@
     "ranks": {
      "reserve": 4
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d2dbd86d5302ad3b0f727f7c2119d5c7~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=7fGch02QH9JZxJSuS1redZkvX%2Bk%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d2dbd86d5302ad3b0f727f7c2119d5c7~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=mUC3%2FJ1U0KOP67HxPvOIwTe%2Ffs8%3D"
    },
    "7720262895140867097": {
     "id": "7720262895140867097",
@@ -22845,20 +22842,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 259,
+    "fav": 266,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "人族与各族达成秘境互通的新约定后，陈极一行踏上新的历练旅途。为帮同伴修复残缺的特殊体质，众人闯入龙骨秘境，意外触碰到一段尘封已久的上古往事。浩然宗天才少年外出历练，遭多方势力合围，身陷险境。陈极与伙伴毅然前往驰援，闯过多重凶险古域，接连遭遇上古残存守护者的阻拦。秘境深处，一位沉睡万古的古老存在被惊醒，觊觎少年独特的体质。绝境之际，一道久远的魂影赶来相助，两股古老力量即将正面交锋，新的危机悄然降临。",
-    "reserve": 5191000,
+    "reserve": 5194000,
     "expect": 14156000,
     "online": "预计1周内上架",
     "ranks": {
      "reserve": 5
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e4f581eea2593ccc2b48c1801e7ec758~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=B8LKhTnen%2BdCxaaFDRKUfRoNkIA%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e4f581eea2593ccc2b48c1801e7ec758~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=w2Bads08HoeH1RqsozPh7lrtKMA%3D"
    },
    "7717568104229784600": {
     "id": "7717568104229784600",
@@ -22884,7 +22881,7 @@
     "ranks": {
      "reserve": 6
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2f235c599fc36a0f1ac9a6302ee20427~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=hiMp%2FDmeQyu%2BW9qyuV4eWcWG5Xo%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2f235c599fc36a0f1ac9a6302ee20427~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=7BN%2BZpNR%2Bhc4iKKRkqnNNKVdaZ0%3D"
    },
    "7718616490752085017": {
     "id": "7718616490752085017",
@@ -22897,20 +22894,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 321,
+    "fav": 323,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "一觉醒来，许宁成了瘸腿书生裴濯最防备的妻子。同床共枕，夫妻各有秘密他温和无害却心思难测，她藏着另一段记忆。她抱他求医、喂他一颗糖，又靠美食和话本撑起日子，让防备的心慢慢靠近。可旧事重提、真相浮现，她才发现，病弱夫君远比表面复杂。面对重重考验，她是抽身而退，还是与他并肩，把原定结局改写成两人的新生？",
-    "reserve": 572000,
+    "reserve": 573000,
     "expect": 12675000,
     "online": "预计1月2日上线",
     "ranks": {
      "reserve": 7
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/0e93fae5f385fc057919a21289b2edb2~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=JyO12PLX3H4W%2F0ZaYvcerkZSj7o%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/0e93fae5f385fc057919a21289b2edb2~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=J5RFHDpTwgm0%2FitssKf41CqKEh0%3D"
    },
    "7718788359488818238": {
     "id": "7718788359488818238",
@@ -22923,20 +22920,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 282,
+    "fav": 288,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "末路求生世界正在降临，倒计时5，4，3，2，1……这里是强者的天堂，弱者的地狱，上辈子苟活八年终成炮灰，这一世他不再低调——抢物资、选三轮车、一刀秒杀嚣张保安，更拿下全区首杀，响彻频道，这一次，他要走到最后！",
-    "reserve": 5449000,
+    "reserve": 5453000,
     "expect": 11794000,
     "online": "预计1月9日上线",
     "ranks": {
      "reserve": 8
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d9133dcd714c81cfc1aa9ce64655bf98~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=1phTbYIaSfVo%2FuyYOMolzzmQGs4%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d9133dcd714c81cfc1aa9ce64655bf98~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=JOWX8uxd624rpUwfz5DYBaOmX8E%3D"
    },
    "7720938186993585177": {
     "id": "7720938186993585177",
@@ -22949,20 +22946,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 119,
+    "fav": 122,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "陈默化名苏清辞重归玄黄大世界。邪魔妖祸席卷天地，人族联军深陷危机，内部还潜伏着代号谜语人的神秘人。陈默苏醒巨头修为，一边巧设计谋揪出叛徒，一边奔赴星空战场。他挺身而出守护残存将士，和一众仁人志士并肩作战，拼死抵挡浩劫，为守护世间苍生拼出一线生机。",
-    "reserve": 2218000,
+    "reserve": 2220000,
     "expect": 10550000,
     "online": "预计2月上线",
     "ranks": {
      "reserve": 9
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ddca4ab548ca09a830d1cf55f8bf4906~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=WnP1vqzVQEerzeqyGWLiC90%2BVgo%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ddca4ab548ca09a830d1cf55f8bf4906~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=H8sXvUmp%2B9W%2F23kj36nEXh6tVrs%3D"
    },
    "7704150894765411352": {
     "id": "7704150894765411352",
@@ -22975,20 +22972,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 92,
+    "fav": 94,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "天才制作人周念捧红了闺蜜林瑶，却被设计夺走作品、推下站台。重生为少女沈栀后她亲自登台，与三个命运各异的女孩组团杀回娱乐圈，给大家带来超绝原创完整舞台呈现。舞台上争王冠，聚光灯外追凶手，同时还要应付娱乐圈的明枪暗箭。随着真相一步步揭开，她才发现，复仇并不是全部。",
-    "reserve": 5066000,
+    "reserve": 5067000,
     "expect": 9858000,
     "online": "预计1月上线",
     "ranks": {
      "reserve": 10
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2498096b3f82965468482d1c0d6672bd~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=%2FxEhQi7s5lxtiR3pNu1WOkjsMTg%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2498096b3f82965468482d1c0d6672bd~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=rvfxgEwZJ5PwYZTKRyw7grgWWgA%3D"
    },
    "7710451894090468376": {
     "id": "7710451894090468376",
@@ -23001,20 +22998,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 131,
+    "fav": 133,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "靖康元年，金人的马蹄踏过黄河，汴京城头换了年号，也换了天。傅卿尘赌赢了南下这局棋，却没躲开赢的代价——外头的风比相府的刀利。韩相宜头一回走出韩府高墙，才看清丈夫那些横着写的简体字里，装的是整座江山的走向；傅卿尘比谁都清楚这条路通向哪里，可看得见结局的人，未必拦得住结局。",
-    "reserve": 3580000,
+    "reserve": 3581000,
     "expect": 9817000,
     "online": "即将上线",
     "ranks": {
      "reserve": 11
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f0d3da1b0c986c4a5c396821737299c0~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468910&x-signature=soX9nIu2dv%2FVkCF2K38RkJ64kfM%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f0d3da1b0c986c4a5c396821737299c0~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=IfYKtm6XyseAMa0ND4LNxSOpzr8%3D"
    },
    "7720599143214746648": {
     "id": "7720599143214746648",
@@ -23027,20 +23024,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 224,
+    "fav": 228,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "他是高武世界最严厉的父亲：境界永远比儿子高五个大境界，昔日的钢厂焊工王怀安，如今是京海人敬重的\"王宗师\"。当年祸乱京海的暗处势力，又盯上了儿子念书的山河城。他逼着儿子一步步变强，自己在儿子看不见的地方，把危险拦在万家灯火之外。儿子拿下全国大一第一，当着二十万人谢了老爹。可问他到底几品，他只回两个字：低调。",
-    "reserve": 1454000,
+    "reserve": 1458000,
     "expect": 9810000,
     "online": "预计1月上线",
     "ranks": {
      "reserve": 12
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d4ea90cd1ffe767add5524279f844384~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=SGMyMyToEXPFlU5%2Fagd4ICa3B0A%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d4ea90cd1ffe767add5524279f844384~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=bW2zcbmReXAWFrtQVQpmANY5FXM%3D"
    },
    "7702453388994153496": {
     "id": "7702453388994153496",
@@ -23053,20 +23050,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 43,
+    "fav": 44,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "十八岁太奶奶第六季驾到！太奶奶和纪氏家族开启了新故事，遇见了意料之外的新人物！又将是一场有爆笑，有感动，有轻松和爽的“历险”呢……一切敬请期待，太奶奶准备出发啦！",
-    "reserve": 8024000,
+    "reserve": 8025000,
     "expect": 9657000,
     "online": "敬请期待",
     "ranks": {
      "reserve": 13
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6169b80a7cbcd5c48f0bee0a6daabe67~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=eBRqJcPcPskWgos36%2BPSh39BnTc%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6169b80a7cbcd5c48f0bee0a6daabe67~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=s%2BtLmiJ7r4JKijPd%2BADRbqiMAkc%3D"
    },
    "7720620765128707097": {
     "id": "7720620765128707097",
@@ -23079,20 +23076,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 184,
+    "fav": 189,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "1978年春，陆佳佳带着一家人进城。夏天她考了全市第一，秋天进了大学；那一年老家分了田。第二年，她夺得一场大赛的冠军，名字印上了报。同一年，薛彦南下，赶上南方起步，店开了，房也盖了。可钱一多，人就散了——二房为一笔钱冷了心，被赶出了门。第三年开春，她站在新楼前，手里攥着一串钥匙。那天他说，往后要做一个自己的牌子，叫佳彦——她的佳，他的彦。",
-    "reserve": 1764000,
+    "reserve": 1765000,
     "expect": 9618000,
     "online": "预计1月8日上线",
     "ranks": {
      "reserve": 14
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/47a68132cd48b6b287bb302e3ceb9296~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=5cgXPJTysscXN4FMMcthhAbxMP8%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/47a68132cd48b6b287bb302e3ceb9296~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=e40cKC0KcYQ0HowP%2BiEHXpovsC0%3D"
    },
    "7719403635230133273": {
     "id": "7719403635230133273",
@@ -23105,20 +23102,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 65,
+    "fav": 69,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "在人人觉醒本命天赋的奇幻世界，少年尽飞尘觉醒罕见的高阶天赋，自此备受各方关注。他进入顶尖书院求学，结识一众同辈天骄，在历练竞赛与秘境探索中磨砺自我。面对潜藏的危机与多方博弈，少年坚守本心，和伙伴并肩前行，在一次次考验中收获成长与珍贵情谊。",
-    "reserve": 2209000,
+    "reserve": 2214000,
     "expect": 9535000,
     "online": "预计1月10日上线",
     "ranks": {
      "reserve": 15
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d71eb12a5868a86c03f0f776bdb9d20b~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=1zWSC27wxFj0hAk2nK%2BtmUCBGH4%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d71eb12a5868a86c03f0f776bdb9d20b~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=%2BFHLpyqHKJNovwsWCtCMeorFzAA%3D"
    },
    "7713815453797190681": {
     "id": "7713815453797190681",
@@ -23131,20 +23128,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 146,
+    "fav": 148,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "历朝历代帝王驾崩后，皆会降临神秘的皇帝城，此间一日抵外界一年，亡者可原地复生，却也藏着城外的未知凶险与营建家园的考验。从秦汉到隋唐的帝王们，从初到时的恩怨互怼、嬉笑打闹，渐渐走向并肩协作，建屋垦荒、出城探境、共御异险，在笑闹与历练中回望王朝兴衰，守着华夏一脉的家国底色。新皇接连降临，更多未知际遇正悄然展开。",
-    "reserve": 2951000,
+    "reserve": 2952000,
     "expect": 9528000,
     "online": "预计1月9日上线",
     "ranks": {
      "reserve": 16
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/8d5b4c9b6c89570177872ceac2f73b27~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=o8DGhULgK6Aw5oGdevI1YhT%2FiiI%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/8d5b4c9b6c89570177872ceac2f73b27~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=ccofyrBnFJGmtV%2BV%2FWfXIFUGF%2FY%3D"
    },
    "7713556226553941017": {
     "id": "7713556226553941017",
@@ -23164,13 +23161,13 @@
     "new": false,
     "boom": false,
     "desc": "武夫秦关进入幻海天境秘境，遭遇神体殿弟子围杀，他展露实力反杀对手，登顶古塔，获得阳天逆大帝的换元剑诀残卷，觉醒混沌体。宗门高层临渊等人怀恨在心，密谋叛投敌宗，被秦关和老祖联手平定。大帝传承外泄，各大势力觊觎宝物，秦关公开功法化解风波，还卷入道门与血剑盟的旧怨。他闯入大帝小世界拼死鏖战黑龙，濒死顿悟武道，得到阳天逆指点，打破武夫的修行桎梏，搅动大陆风云。",
-    "reserve": 4371000,
+    "reserve": 4372000,
     "expect": 9435000,
     "online": "预计3天内上架",
     "ranks": {
      "reserve": 17
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ab3beeddbbf0cd618b0822f5f9bad1a5~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=J7y%2BkA6KvdxEX3cJckVbrdivB5M%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ab3beeddbbf0cd618b0822f5f9bad1a5~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469423&x-signature=TXVyhQXbJhpubNbYrLCJ1mp6AM4%3D"
    },
    "7714561955771468862": {
     "id": "7714561955771468862",
@@ -23183,20 +23180,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 111,
+    "fav": 113,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "桑无涯联合西域大宗师昆弥，借验收不死军在神龙场伏击承平帝，可承平帝早有谋划，以假死诱敌，重创桑无涯和昆弥。桑无涯服血蛊秘药拼死逃脱，萧尘假扮承平帝截杀未果，救下被炼成傀灵的母亲姜望舒。萧尘利用假地图布局，引诱承平帝前往草原绝地。随后承平帝以巡边为名，同萧尘奔赴北境，萧尘哄骗承平帝进入险地藏风谷，准备借藏风谷内布下的陷阱，诛杀承平帝。",
-    "reserve": 1295000,
+    "reserve": 1296000,
     "expect": 9420000,
     "online": "预计1月23日上线",
     "ranks": {
      "reserve": 18
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/36f8562c650d03405d513a975cf380e7~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=b53Y22gYK8FW9nv6c223F4otQOo%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/36f8562c650d03405d513a975cf380e7~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=nsn3IpGhoZM%2FdfkaoDqMJ4uwi%2F0%3D"
    },
    "7717942927573388312": {
     "id": "7717942927573388312",
@@ -23209,20 +23206,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 117,
+    "fav": 119,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "九尾狐涂山瑶为修复濒碎结界、养育族人，带四岁儿子涂山小宝寻纯阳功德之夫霍云铮。母子搭绿皮火车智取人贩，一路借采药、黑市交易攒安家钱。霍云铮身为救援总队长，对体弱神秘的母子心生护持，领证同住。一众精怪来投奔，小宝、聪慧少女沈思晴、猫妖苗苗协助谋生，夫妻磨合渐生情愫，联手击退凶兽，精怪安稳落户砖窑厂，二人携手安稳度日。",
-    "reserve": 2971000,
+    "reserve": 2972000,
     "expect": 9402000,
     "online": "预计12月31日上线",
     "ranks": {
      "reserve": 19
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4fe569a9192a3543e3963109e2d8be81~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468560&x-signature=rBFrvA%2B3LiRp1uQuVKT0cQ9XTUw%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4fe569a9192a3543e3963109e2d8be81~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=MLwOUz8hAPoy7TzDb%2BBUQvs2rKc%3D"
    },
    "7718069843617909785": {
     "id": "7718069843617909785",
@@ -23235,20 +23232,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 194,
+    "fav": 198,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "杂役弟子贺平生一路飞升步入诡谲浩瀚的神界，方知诸天之上杀机暗涌。为护亲友周全、求一线破境生机，他隐锋藏拙、千面易容，游走于重重诡局与巅峰势力的夹缝间，步步为营暗蓄底牌。岂料旧日渊源浮现，大道纷争骤然升级，他竟被迫深入至强者身侧惊险周旋。当席卷神界的风暴悄然逼近，贺平生究竟会沦为他人掌中棋子，还是于绝境中掀翻天地棋盘？",
-    "reserve": 2742000,
+    "reserve": 2743000,
     "expect": 9380000,
     "online": "预计1月1日上线",
     "ranks": {
      "reserve": 20
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/af6e223083ec5aa9d1688845ad1d46c7~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=t6e%2FQtZoXim6mkPkL7wosgk9a5o%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/af6e223083ec5aa9d1688845ad1d46c7~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=K2x4%2BD%2FT2Kql1BA67V5sY%2FC9Cx4%3D"
    },
    "7682240641257983000": {
     "id": "7682240641257983000",
@@ -23274,7 +23271,7 @@
     "ranks": {
      "reserve": 21
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/c71fbe64fe6e292763c8141623c213cb~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=GStq%2FKkjE4ckxJlX0nCyWLCNors%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/c71fbe64fe6e292763c8141623c213cb~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=OzwXnu%2BLkjt0slr3pRyBVwbk8qI%3D"
    },
    "7580194086003428376": {
     "id": "7580194086003428376",
@@ -23300,7 +23297,7 @@
     "ranks": {
      "reserve": 22
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6cfcf0d32788ebf0ff6029f7edf24567~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=1RdS0U5iIS08efjjqyPw%2Fh7ULgM%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6cfcf0d32788ebf0ff6029f7edf24567~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=bwDzSgRcIxqpcLO%2BoEeNIMnHJ4s%3D"
    },
    "7719154496340773912": {
     "id": "7719154496340773912",
@@ -23313,20 +23310,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 96,
+    "fav": 97,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "谁都以为神堂防御系神子稳操胜券，结果夜修罗当场一刀斩碎神印，把神堂脸面按在地上摩擦。公会九子齐聚设局，直接玩死神子；桃子假意赴死，反手掀翻神堂筹谋已久的神征计划。化妖池底兄弟几人拿命硬破三厄劫，陈昊宇更是胆大包天，坑走妖皇本命东皇钟，还借神躯复活颜迟迟。本以为神堂大军压境稳赢，不料方烈直接全军亮剑，扬言一挑全世界。这黑印争夺战，到底谁能笑到最后？",
-    "reserve": 3585000,
+    "reserve": 3586000,
     "expect": 9213000,
     "online": "预计12月30日上线",
     "ranks": {
      "reserve": 23
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/b1337d9383a209a01571eff16dd8ad92~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=4XZWLo5YKma1YBgDBytsbtnrR9w%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/b1337d9383a209a01571eff16dd8ad92~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=IkPARjcrsUiFjOEeovwQ0zudJMM%3D"
    },
    "7722006956705057817": {
     "id": "7722006956705057817",
@@ -23339,20 +23336,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 441,
+    "fav": 450,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "非遗传承人秦玉，因在非遗节目表演中扮演雷祖，意外召来九天雷声普化天尊显圣，诛灭树妖，拯救城市危机。749局为之震惊，一番调查下却没有找到幕后英雄。后来，秦玉在直播表演中接连帮助749局完成任务，真相逐渐曝光，当人类面临妖魔危局，秦玉挺身而出，宁死也要守护人类安危。",
-    "reserve": 1432000,
+    "reserve": 1441000,
     "expect": 9207000,
     "online": "预计1月上线",
     "ranks": {
      "reserve": 24
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d2526ddf49980f1b0531f9668c058d3d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=fcq6Ipr0iSyBScpsAv0mqivDqb8%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d2526ddf49980f1b0531f9668c058d3d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=L88g10n5esGtqqjDJ0LKpYnlp9I%3D"
    },
    "7721253905249602622": {
     "id": "7721253905249602622",
@@ -23365,27 +23362,27 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 325,
+    "fav": 328,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "天命之战后，王铭闯过天命塔，也读懂家人隐藏的责任，父母守护的前线，爷爷在远方为和平而战。城市危机突至，他加入异能管理队伍，与虞青衣、裴瑾之等同伴并肩作战，和温晚彼此鼓励，从赛场新秀成长为有担当的守护者。面对破坏和平的神秘势力与未知挑战，他将与伙伴团结一心，守护亲友与城市，迎接新征程",
-    "reserve": 1696000,
+    "reserve": 1705000,
     "expect": 9204000,
     "online": "预计3天内上架",
     "ranks": {
      "reserve": 25
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/0c149088f2e932e50fc5cd63e1695b51~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=uyuxee5jn3sPv51YPjyiq4ogtbo%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/0c149088f2e932e50fc5cd63e1695b51~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803467334&x-signature=X3fhlLTCP9eANAvJ4%2FYol3G%2FSqg%3D"
    },
    "7681870746871663640": {
     "id": "7681870746871663640",
     "name": "他深情侵入2",
     "form": "真人剧",
     "tags": [
-     "重生"
+     "都市爱情"
     ],
     "cast": "王小亿 · 沉思",
     "heat": null,
@@ -23404,7 +23401,7 @@
     "ranks": {
      "reserve": 26
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/898103a1c8af81f8c107279f59d25682~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=YrTY1W6sd%2FguafimW%2FS520h50FQ%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/898103a1c8af81f8c107279f59d25682~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=PfO57YbEnae3sL%2F5X5ahRVptDXg%3D"
    },
    "7712731196324580414": {
     "id": "7712731196324580414",
@@ -23424,13 +23421,13 @@
     "new": false,
     "boom": false,
     "desc": "半魔血统的混沌灵修士扶颦，出身资源匮乏的魔界，远赴修仙界投奔生母，却因表面五灵根资质被顶级宗门清云宗拒之门外。走投无路之际，她被修仙界战力顶尖、唯独财力垫底的天剑宗收留。宗门一众金丹师兄与外出务工的化神长老皆是顶尖剑修，人人身负绝世好剑，日常却只能栖身山洞、粗茶淡饭。扶颦身怀罕见混沌灵根，自带震慑万兽的魔族气息，修炼天赋冠绝两界。",
-    "reserve": 3556000,
+    "reserve": 3557000,
     "expect": 9119000,
     "online": "预计12月30日上线",
     "ranks": {
      "reserve": 27
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a5c0808c8bd673dec1a6e48222344773~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=mzikpkwGuyCvyzVkxaooICYhXpc%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a5c0808c8bd673dec1a6e48222344773~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=1E2%2B%2BlhXyTNcMIMVFDM3dolVb7c%3D"
    },
    "7692352470437088318": {
     "id": "7692352470437088318",
@@ -23456,7 +23453,7 @@
     "ranks": {
      "reserve": 28
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/867c8b2110d81fde33ab51baba489081~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=ZM9hDUvmlzp3BEcnIN7r%2BFlSd%2Bs%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/867c8b2110d81fde33ab51baba489081~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=Yn4RJIpPGLNELRxTQ1Ln1KLqdMg%3D"
    },
    "7717304871895960638": {
     "id": "7717304871895960638",
@@ -23469,7 +23466,7 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 407,
+    "fav": 412,
     "like": null,
     "share": null,
     "episodes": null,
@@ -23482,7 +23479,7 @@
     "ranks": {
      "reserve": 29
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/29af734e78beaf27f466d1de1516efaf~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=ZkxJLbOVqFBzDQ2VlUTykMC6LPQ%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/29af734e78beaf27f466d1de1516efaf~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=xoJbLUfTTWbbPICX8aipwRp%2B4hs%3D"
    },
    "7712340773387111448": {
     "id": "7712340773387111448",
@@ -23495,7 +23492,7 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 239,
+    "fav": 246,
     "like": null,
     "share": null,
     "episodes": null,
@@ -23508,7 +23505,7 @@
     "ranks": {
      "reserve": 30
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/79c7dfb19779cbbb55d91fa9ab37a1f9~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=gFFWf9V%2FISNG8KiDxUhsve8c038%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/79c7dfb19779cbbb55d91fa9ab37a1f9~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=H6A9hzZ2pUK%2FsQq8rCQg1%2BLKOvI%3D"
    },
    "7719904036870179864": {
     "id": "7719904036870179864",
@@ -23534,7 +23531,7 @@
     "ranks": {
      "reserve": 31
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/44f9f5ecdf9fe7fe55d51dd0c162e027~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=Hv39lHD8WM8Ic1jREr%2FHBDmbEiU%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/44f9f5ecdf9fe7fe55d51dd0c162e027~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=cObnvcdGtyjnMWjnH7H9UlpcYKI%3D"
    },
    "7720566820897311768": {
     "id": "7720566820897311768",
@@ -23554,13 +23551,13 @@
     "new": false,
     "boom": false,
     "desc": "冰雪消融，又是一年开春。林晚和周凛成了全村都盼着喝喜酒的一对。拆旧砖、盖新房、领结婚证，一场热热闹闹的婚礼就在眼前。可张卫东拿大队长位子担保的化肥还等着兑现，开春改水田是一场硬仗，省里也在等她的增产材料。手握神秘空间的林晚，能否守住秘密，带着红星大队打一场翻身仗？",
-    "reserve": 1249000,
+    "reserve": 1250000,
     "expect": 9047000,
     "online": "预计1周内上架",
     "ranks": {
      "reserve": 32
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/5ee451799edd35fe31f7bffbfaa5a5bc~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=VkS2f7axP%2BKy6zQWsOXo57koeA0%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/5ee451799edd35fe31f7bffbfaa5a5bc~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=PDxn%2FAXWcp7yiR2fiEvKgo%2FYxBU%3D"
    },
    "7721757236325780504": {
     "id": "7721757236325780504",
@@ -23573,20 +23570,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 139,
+    "fav": 142,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "林羊觉醒了预言家和战士双重身份，和队友们通关了《消逝之岛》副本，来到了《搏击俱乐部》副本，在这里，林羊揭开了坏人的阴谋，离世界的真相更近了一步。可是，林羊左侧额头上那个突出的黑色羊角是怎么回事？镜子中另一个声音又是什么东西？所幸，林羊还保有理智，这一次，他还是能够带领众人识破伪装、闯过险关。最终在绝境中凝聚信任与勇气，拼出一条向生之路。",
-    "reserve": 1477000,
+    "reserve": 1480000,
     "expect": 9028000,
     "online": "预计1月3日上线",
     "ranks": {
      "reserve": 33
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/854bb486c07fce9cc225e465fe20255e~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=qsI8hNA69KCxmmIELiDq9fxeneI%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/854bb486c07fce9cc225e465fe20255e~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=L1lIbW8BLnr9m%2FCR%2BHMxi9WneQA%3D"
    },
    "7719161469383756824": {
     "id": "7719161469383756824",
@@ -23599,20 +23596,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 61,
+    "fav": 64,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "无cp。前导演予初意外成为无限流世界的副本BOSS。没有现成依靠，她凭着过人胆识与拍电影般的规则构思，从一艘小小帆船起步，租赁副本、招募伙伴，一步步打造出令各方侧目的专属剧组。从备受轻视的新人到无人敢小觑的掌局者，她用智谋与锋芒改写了原有格局。如今新的风浪再度袭来，予初与伙伴们即将踏入神秘莫测的玩偶博物馆。空间错位、迷局重重，但只要场记板落下，这出戏就由她来定调。",
-    "reserve": 1262000,
+    "reserve": 1264000,
     "expect": 9023000,
     "online": "预计1月上线",
     "ranks": {
      "reserve": 34
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f1b9a58979dc2691ccb3482a6c93ff0d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=TRRD3w8PICVyfjua6PKVwcZKOoA%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f1b9a58979dc2691ccb3482a6c93ff0d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=ijI11DN4eqQIRyc%2BH74zeKTby80%3D"
    },
    "7722044325202234393": {
     "id": "7722044325202234393",
@@ -23625,20 +23622,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 167,
+    "fav": 171,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "夜林迎来新的考试，与伙伴们共同进入一座充满谜团的城市。为了寻找失踪的研究人员，他们深入不同区域，收集关键线索，分析异常现象背后的规律。在一次次探索与抉择中，众人凭借智慧、勇气和团队协作克服困难。随着隐藏多年的研究秘密逐渐揭晓，更广阔的未知世界也慢慢展现在他们面前。",
-    "reserve": 1289000,
+    "reserve": 1293000,
     "expect": 9003000,
     "online": "预计1月上线",
     "ranks": {
      "reserve": 35
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/add34f8ca3ee01710a8c3fa67cef0f9c~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=baSlAs7lxqpo36gY%2FfIMpbdf71Y%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/add34f8ca3ee01710a8c3fa67cef0f9c~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=2jFZ4tgreiRkBiJzy9ZzzEoFkRA%3D"
    },
    "7713928424519126040": {
     "id": "7713928424519126040",
@@ -23651,7 +23648,7 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 635,
+    "fav": 657,
     "like": null,
     "share": null,
     "episodes": null,
@@ -23664,7 +23661,7 @@
     "ranks": {
      "reserve": 36
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e1b74416b8f75b8cebbf3b37e378c085~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=jhbSGtgsJWzVdpkgpuzkbKUfyyU%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e1b74416b8f75b8cebbf3b37e378c085~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=JDtypRZqcZTnezD2vIYxtMhT%2F%2Fo%3D"
    },
    "7719074960399928344": {
     "id": "7719074960399928344",
@@ -23684,13 +23681,13 @@
     "new": false,
     "boom": false,
     "desc": "陆薇沉淀心绪，褪去浮躁，凭着独到眼光与专业素养，稳妥把握机遇。她帮家里渡过难关，在职场坚守本心，一次次化解旁人的刁难。她结识志同道合的伙伴，利用自己以前所学各行知识一步一步改变命运，用心守护家人，避开暗藏的凶险。一路稳步前行，在商界慢慢扎根，收获属于自己的光亮前程。",
-    "reserve": 1698000,
+    "reserve": 1699000,
     "expect": 8931000,
     "online": "预计1月18日上线",
     "ranks": {
      "reserve": 37
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/818febd1af7a6ae44366aa4d152af7ea~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=uXrGEdKuGGrhKQgIDcyXLx5ug6A%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/818febd1af7a6ae44366aa4d152af7ea~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=hwFN1aAokxtj1LxKaTJC2iCMQbc%3D"
    },
    "7709433318336384025": {
     "id": "7709433318336384025",
@@ -23703,20 +23700,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 156,
+    "fav": 157,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "十八岁乡村少年陈安，为还债救母闯入近江，寄居在神秘女子章泽楠家中，成为顶级会所鼎红至尊的服务生。他执拗要强，坚持凭劳力挣钱，拒绝贵妇苏婉的巨额补偿，却因此卷入她与地产大亨张明华的婚姻死局。张明华当众将他打伤，又屡次派人围堵报复，逼他走投无路。失业、遭陷害、深夜追杀，接连的打击没能压垮陈安，反倒在章泽楠的点拨下，他学会察言观色、变通处事，从莽撞少年渐渐长出锋芒。",
-    "reserve": 2435000,
+    "reserve": 2436000,
     "expect": 8931000,
     "online": "预计2月上线",
     "ranks": {
      "reserve": 38
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/fdf0a7eb033a49539df7e90cd420b2d9~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=5iHw6SP6y4Xq4ufoiWVbY5r5geQ%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/fdf0a7eb033a49539df7e90cd420b2d9~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=I53PWNmIJV5swWQLGB1TEs%2BAtZA%3D"
    },
    "7644926786777648190": {
     "id": "7644926786777648190",
@@ -23742,7 +23739,7 @@
     "ranks": {
      "reserve": 39
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a6a797e485431e27d0169d258cf4b31a~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=mXvTw3NmdFn7PF3FkgP01ad%2Brdo%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a6a797e485431e27d0169d258cf4b31a~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=B1QwR%2FezO667ka1GqqZhVS%2F5zi0%3D"
    },
    "7719048273096346686": {
     "id": "7719048273096346686",
@@ -23762,13 +23759,13 @@
     "new": false,
     "boom": false,
     "desc": "温婉娴静的江月瑶，嫁入宋家后日子安稳顺遂，家中突逢变故，她从容打理家中大小事宜，面对外界无端的流言非议，始终坚守本心，守住自身清白，随家人一同去往京城生活，初入侯府的她谨守本分，细心照料家中长辈，还要协助处理府内琐事，也被托付帮忙斟酌侯府主事人的亲事，在全新的环境里，她步步谨慎，慢慢开启属于自己的全新生活。",
-    "reserve": 917000,
+    "reserve": 918000,
     "expect": 8851000,
     "online": "预计3月上线",
     "ranks": {
      "reserve": 40
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/fff1060b022481c8494fb9266dfa6c24~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=7gMp3aPHE1hVpt1GD0vdZbq8TyU%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/fff1060b022481c8494fb9266dfa6c24~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=henp01ZJ3V3ALpLK7japL5tpvcw%3D"
    },
    "7645156562029251609": {
     "id": "7645156562029251609",
@@ -23794,7 +23791,7 @@
     "ranks": {
      "reserve": 41
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7e1980fcc23f1980d205a2552a453e19~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=tn%2BiPxnUK%2BodfOmC2Xul8f5Kwrw%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7e1980fcc23f1980d205a2552a453e19~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=LG9F0Ke8%2BlXM9K%2BRr06BEfhWsqs%3D"
    },
    "7719739414682848281": {
     "id": "7719739414682848281",
@@ -23820,7 +23817,7 @@
     "ranks": {
      "reserve": 42
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f6ee798f681abb9acefb3282d58c659f~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=ozAJwg6jf3VD0lsJvyeJEVMmh%2Fg%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f6ee798f681abb9acefb3282d58c659f~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=QMTgLMZ%2FxnFUvXfEKxH1ykWBlJ0%3D"
    },
    "7718300546980924441": {
     "id": "7718300546980924441",
@@ -23833,20 +23830,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 82,
+    "fav": 83,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "第二季甜度全面升级，主打双向奔赴与暖心守护。席星野彻底动心，从桀骜随性变得体贴黏人，不仅尽显商业能力、熬夜陪沈青瓷重振申远品牌，还带动身边好友一同成长转变，收获了长辈们的一致认可。与此同时，沈青瓷查清了沈家的过往旧事，厘清了家族纠纷，也得知母亲仍在世，暂居海城，在神秘人的照料下生活。随后她前往海城帮席爷爷化解难题，与席星野配合接回母亲，在应对当地市场的竞争风波后，意外揭开了一个惊人的真相。",
-    "reserve": 1511000,
+    "reserve": 1513000,
     "expect": 8804000,
     "online": "预计1月8日上线",
     "ranks": {
      "reserve": 43
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6b5bc0910807825c211f6d315c27378c~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=0ClxjwOWGNtHfMfIWZRbPPtY%2FZY%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6b5bc0910807825c211f6d315c27378c~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=O%2FyFssSEEY5ITwPZsBuxqwGYArU%3D"
    },
    "7718711733808090137": {
     "id": "7718711733808090137",
@@ -23859,20 +23856,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 151,
+    "fav": 157,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "陈长安是被赶出家门的弃子，却是大宁百年难遇的麒麟才子。省试仅用三个时辰交卷，竟一举拿下三科全冠，一时惊艳朝野。殿试再夺状元，他以诗才与奇智折服四国；回府清算恶继母，讨回十年公道。此后弈棋退敌、智解九曲明珠，保凉州、赢云州，未满弱冠便受封世袭罔替的云溪县男，携宫月与清霜一路青云。",
-    "reserve": 831000,
+    "reserve": 832000,
     "expect": 8802000,
     "online": "预计3天内上架",
     "ranks": {
      "reserve": 44
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/cac952146fb82d592e15194670fda59d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=M9YjvJqvTKrDrEwks4NwFUFbhFg%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/cac952146fb82d592e15194670fda59d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468187&x-signature=Bhsdx2libWCi07gng7ihv8t%2F9CA%3D"
    },
    "7710230447271201816": {
     "id": "7710230447271201816",
@@ -23892,13 +23889,13 @@
     "new": false,
     "boom": false,
     "desc": "只想合理作死回现代当首富的靖安王李承泽，携证回京，却惊闻父皇被废，昭王篡位，自己更成了举国通缉的逆贼。他率百余亲卫直冲京城，迎战龙虎军，却遭叛党以母妃性命相逼。城门紧闭，宫中危急，他转走昔日密道潜入京城，誓要掀翻这群乱臣贼子。",
-    "reserve": 2671000,
+    "reserve": 2673000,
     "expect": 8775000,
     "online": "预计1月1日上线",
     "ranks": {
      "reserve": 45
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/54cad99dec220648b566db416c34d232~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=hUb0qzb5%2B2mtIOA%2BfZRWkmICrj8%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/54cad99dec220648b566db416c34d232~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=x8cbkBZb6s%2BBUu1e76cI%2B7opPn0%3D"
    },
    "7707110935252454462": {
     "id": "7707110935252454462",
@@ -23911,7 +23908,7 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 122,
+    "fav": 125,
     "like": null,
     "share": null,
     "episodes": null,
@@ -23924,7 +23921,7 @@
     "ranks": {
      "reserve": 46
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9207c7f2f803ab5ed08736283dad68b1~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=x0RIofpYRk7s42hid5Zq1YthWe4%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9207c7f2f803ab5ed08736283dad68b1~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=E5GiiIveGSuh9V8VJMCkyMvKxIQ%3D"
    },
    "7718988983652322328": {
     "id": "7718988983652322328",
@@ -23944,13 +23941,13 @@
     "new": false,
     "boom": false,
     "desc": "一九七六年，收纳师林晚来到北大荒红星林场成为下乡知青，意外激活随身的静止物资空间。不堪知青点大通铺的拥挤脏乱，她靠人情打点与生存智慧，拿下山脚废弃木屋独居。凭借专业收纳改造能力和空间囤货，她给破屋做保温、修烟道、备粮草，在极寒冬里打造出专属暖窝。她与外冷内热的护林员周凛在暴雪、狼群等危机中渐生情愫，又凭沉着心智化解知青的刁难，在苦寒年代活出了安稳的烟火日常。",
-    "reserve": 587000,
+    "reserve": 588000,
     "expect": 8765000,
     "online": "预计12月30日上线",
     "ranks": {
      "reserve": 47
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/1e8b431d06d515222880ca3938c4e1d2~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=RxqF63UIYFj%2Bkc4yL7Q0CNAh0mo%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/1e8b431d06d515222880ca3938c4e1d2~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=%2FT8aY2ibYXh%2FwdxaRkXhPDH6%2B5Q%3D"
    },
    "7629291414496496664": {
     "id": "7629291414496496664",
@@ -23976,7 +23973,7 @@
     "ranks": {
      "reserve": 48
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/896422a37af8fba6bf1bbb2221d20c91~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=6m2CYSZAgT8ZJe8w02gXElnNOjc%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/896422a37af8fba6bf1bbb2221d20c91~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=871lCswY3unUNchLZql%2Bm7Ruw0s%3D"
    },
    "7673410590169107480": {
     "id": "7673410590169107480",
@@ -24002,7 +23999,7 @@
     "ranks": {
      "reserve": 49
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7ba5b956f7c5065b2a49318a817fcf3e~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=YlRTdy9O7neRpN%2FcISLLp29MmgQ%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7ba5b956f7c5065b2a49318a817fcf3e~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=ozPdIQijHgkDt41tS8hfWhrAKNY%3D"
    },
    "7720229094859754520": {
     "id": "7720229094859754520",
@@ -24022,13 +24019,13 @@
     "new": false,
     "boom": false,
     "desc": "长江之畔，进化者联合峰会即将召开。面对外部势力的重重压力，苏休放下与进化者管理局的过往分歧，受邀代表大夏出席峰会。面对四项不平等条约，他坚定立场，维护家园的尊严与百姓的权益。峰会过后，神秘遗迹现世，各方势力纷纷介入，新的危机悄然降临。尽管自身异能面临失控的风险，苏休依然坚守初心，启动“桃花源计划”，为普通人寻找安身之所。他始终相信，拥有力量的意义，在于守护每一个平凡而珍贵的生命。",
-    "reserve": 984000,
+    "reserve": 988000,
     "expect": 8755000,
     "online": "预计12月31日上线",
     "ranks": {
      "reserve": 50
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/cbb5d7cb76e16a3670bd09ebb5f23ea3~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=SqWm3n7k%2BdqkbICxzMErXFg45So%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/cbb5d7cb76e16a3670bd09ebb5f23ea3~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=8o9mmKD4lc9Bs5DSenbHc2QHd20%3D"
    },
    "7684202301065546814": {
     "id": "7684202301065546814",
@@ -24054,7 +24051,7 @@
     "ranks": {
      "reserve": 51
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/c7dccb26d4af6c7cec4e3c10cd41df88~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=75zQblOqjP06Sx0jwSf498JUdEQ%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/c7dccb26d4af6c7cec4e3c10cd41df88~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=TW4nlv6CRKP1Cwi%2FmqaDpI%2B3Cx0%3D"
    },
    "7720636379150945305": {
     "id": "7720636379150945305",
@@ -24067,20 +24064,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 44,
+    "fav": 45,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "诡异降临，全球开启避难所抽取，所有人都盼着坚固安全的居所。陈旭运气不佳，只抽到一间简陋保安亭，旁人纷纷嘲笑，身边人也选择离开，认定他很难撑过第一晚。可没人知道，这间不起眼的保安亭暗藏升级能力。他小心摸索规则，收集资源，稳步加固亭子，冷静应对周遭的异常。别人还在慌乱躲避危机，陈旭依靠细心与谋略，不断完善避难所，在这片诡秘的世界安稳立足，慢慢让这座小小的保安亭，变成人人羡慕的安全港湾。",
-    "reserve": 666000,
+    "reserve": 667000,
     "expect": 8739000,
     "online": "预计3天内上架",
     "ranks": {
      "reserve": 52
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/848f6b5092a128c0d28d810fa021abad~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=iXKqEhA4MH9uOKOEbsWDe1kmTmE%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/848f6b5092a128c0d28d810fa021abad~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468314&x-signature=KgVIigj1aMvoUVbBQsUxAgobHoQ%3D"
    },
    "7696018525042789438": {
     "id": "7696018525042789438",
@@ -24106,7 +24103,7 @@
     "ranks": {
      "reserve": 53
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/81215bd50fb8af7914099ec18005ea9d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=M8Ku12icBDp%2FOeD15Ol1ijFI0L4%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/81215bd50fb8af7914099ec18005ea9d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=GWfOqnPghVVddP8GwK18yQPUnDs%3D"
    },
    "7663315339647667224": {
     "id": "7663315339647667224",
@@ -24119,7 +24116,7 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 62,
+    "fav": 58,
     "like": null,
     "share": null,
     "episodes": null,
@@ -24132,7 +24129,7 @@
     "ranks": {
      "reserve": 54
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/fe28e8ec1935d97bf24649c942b611c0~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=O%2FwXQtVeZzSwCLNdeyrRJuLzNqw%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/fe28e8ec1935d97bf24649c942b611c0~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=Ef7vfzTuqL%2FZTt3g7QNIEqiB%2BTc%3D"
    },
    "7716548802831715353": {
     "id": "7716548802831715353",
@@ -24145,20 +24142,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 94,
+    "fav": 96,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "她被亲姐姐设计，意外落入魔涧，却因祸得福，成了魔涧怪物们捧在掌心的小妖女。魔涧上下放话，谁敢欺负念念，就是和整个魔族过不去！她重回五洲，实力惊艳众人，收萌宠、习医术、制奇毒，一路风生水起。萌兽们护主心切，所有想靠近主人的兽都是绿茶兽，虽萌必防！五洲天才们纷纷求饶，别喊我天才了，不知道妖女最爱找天才切磋吗？我不是天才，我不配！",
-    "reserve": 1861000,
+    "reserve": 1862000,
     "expect": 8708000,
     "online": "预计1月2日上线",
     "ranks": {
      "reserve": 55
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/302f87dc62964ad9f7ad7b00a008a19d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=%2Fb%2BQKWOzg9GVBJ8U0GDxeY3FBWw%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/302f87dc62964ad9f7ad7b00a008a19d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=2dJIZHe0rMYwP4KhKrPhk9hoots%3D"
    },
    "7701979466028813336": {
     "id": "7701979466028813336",
@@ -24178,13 +24175,13 @@
     "new": false,
     "boom": false,
     "desc": "转正考核在即，姜晚把那一晚的事彻底锁进心底，只想凭本事在霍氏站稳脚跟。可职场暗流偏偏把她推向霍衍——上司的打压、同事的算计，每一次危机的背后都有他不动声色的手笔。姜晚一面咬牙突围，一面拼命回避这份“不合规矩”的偏爱；霍衍也不再步步紧逼，退到身后，用尊重和扶持一点点撬开她的壳。",
-    "reserve": 3624000,
+    "reserve": 3625000,
     "expect": 8705000,
     "online": "预计3月上线",
     "ranks": {
      "reserve": 56
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e0faaa915f8d9da3ebfb2869545133e7~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=vrY1z4r2LMPIAv3aEbCm7ZN3yn4%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e0faaa915f8d9da3ebfb2869545133e7~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=9ZjwtaNVXXjW0%2BRaxGfemWqZxvo%3D"
    },
    "7722078261236206654": {
     "id": "7722078261236206654",
@@ -24204,13 +24201,13 @@
     "new": false,
     "boom": false,
     "desc": "自幼跟着长辈修习古法的南栀，意外得知自己与一户人家有着血缘渊源。本想安稳度日，却察觉宅院之中气息有异。旁人起初难以理解她的见解，直到她引导妹妹感知到特殊异动。南栀得知堂嫂身体抱恙、妹妹满心愧疚，便随同兄妹赶往医院，一路理顺状况。她出手相助帮堂嫂渡过难关，众人方才知晓她身怀本事，她也由此察觉两家之间的福运纠葛暗藏隐情。",
-    "reserve": 955000,
+    "reserve": 957000,
     "expect": 8700000,
     "online": "预计1月22日上线",
     "ranks": {
      "reserve": 57
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7cc372cb06b0ac1183dce41dc1e58ddc~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=ortkZ9b%2B5Y2Jj5qyLLjpKjQSl4U%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7cc372cb06b0ac1183dce41dc1e58ddc~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=feUwWtZeMNeOt3A3W%2FRDB3qiXts%3D"
    },
    "7720202766466960408": {
     "id": "7720202766466960408",
@@ -24223,20 +24220,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 112,
+    "fav": 114,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "唐晓一心经营自己的电子加工厂，努力为家人创造更好的生活。婚后，她与丈夫凌琛在柴米油盐中渐渐走近，却因消费观念不同产生矛盾。一场突如其来的车祸，打破了两人的冷战，也让彼此更加珍惜这份感情。随着误会逐渐消解，凌琛主动承担家庭责任，唐晓也勇敢迎接事业上的新挑战。两个原本生活轨迹截然不同的人，在相互理解与扶持中，携手书写属于他们的温暖人生。",
-    "reserve": 282000,
+    "reserve": 283000,
     "expect": 8694000,
     "online": "预计2月上线",
     "ranks": {
      "reserve": 58
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/cf0b48685a3b61b575163330195e2f80~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=01ZCulvAVDOSTQxz%2Fd3JvJFr2fk%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/cf0b48685a3b61b575163330195e2f80~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=uSYxjKvPz9HEKkdKfTU4p0ao7XY%3D"
    },
    "7722502661911628824": {
     "id": "7722502661911628824",
@@ -24249,20 +24246,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 786,
+    "fav": 802,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "张雨涵跌入事业低谷，陈云东因寄往粤西山区的汇款屡遭退回，决定探望已故好友大年的家人，若云撮合两人结伴同行，返程突遇暴雨困山，两人患难与共，情感升温。大柳村里，罗华文因酷似大年被大年母亲错认；陈云东承诺帮衬家用、供弟妹读书，弟弟李伟决定随他赴东海打拼。另一边，林鹏收购中华包子铺遭拒后暗中设阻，包子铺再陷危机；张龙行踪反复，追查一波三折，李欣受重伤，陈云东与张龙正面交锋，能否将其绳之以法？",
-    "reserve": 674000,
+    "reserve": 676000,
     "expect": 8692000,
     "online": "预计1月8日上线",
     "ranks": {
      "reserve": 59
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a40097c21c4036544e7c37d67fa8c32d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=k97Zb2MuuniZpOIh1Hej9I0mCUY%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a40097c21c4036544e7c37d67fa8c32d~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469621&x-signature=vCDduhiu%2BJp6MTcvPF5a%2FccwH3g%3D"
    },
    "7720961510595382296": {
     "id": "7720961510595382296",
@@ -24288,7 +24285,7 @@
     "ranks": {
      "reserve": 60
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/8eae89e8e39fb071a7d6533747cf77c1~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=ETR7fi5VTgYYx%2FvAOoOtKDfGNME%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/8eae89e8e39fb071a7d6533747cf77c1~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803467790&x-signature=fUb8JImkgb41NTpabscprwHiSkw%3D"
    },
    "7720958514482383896": {
     "id": "7720958514482383896",
@@ -24301,20 +24298,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 286,
+    "fav": 288,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "昔日籍籍无名的孙少阳，如今已成为各方势力不敢轻视的人物。然而，真正的风波才刚刚开始。古武世家暗流涌动，隐世宗门纷争再起。面对接踵而至的危机，孙少阳携手赵轻雅破除重重阴谋，以丹术对抗强敌，在错综复杂的势力博弈中闯出属于自己的天地！",
-    "reserve": 733000,
+    "reserve": 737000,
     "expect": 8677000,
     "online": "预计1月1日上线",
     "ranks": {
      "reserve": 61
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ac4828e1b56f66bb0f9a3565b3e55bcb~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=rAvqLZf5agSjI40Wh0jMw7SqceQ%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ac4828e1b56f66bb0f9a3565b3e55bcb~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=1Q%2FMEKWICaoX10u76uAZfpR8WCs%3D"
    },
    "7642557923725413400": {
     "id": "7642557923725413400",
@@ -24334,13 +24331,13 @@
     "new": false,
     "boom": false,
     "desc": "果壳二代手机发布在即，陈汉升一边与竞争对手争夺市场、争取关键技术，一边试图弥补对大家造成的伤害。他能在谈判桌上扳回一局，却无法让感情回到从前。随着新生命的到来，陈汉升不得不面对一个比商业博弈更难的问题，该如何为自己的选择负责",
-    "reserve": 3216000,
+    "reserve": 3217000,
     "expect": 8676000,
     "online": "预计1月上线",
     "ranks": {
      "reserve": 62
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/b58b0c8397fbce42bded2a452eac26b0~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=QkFy02rahIREUODSJhKJUJViJ8c%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/b58b0c8397fbce42bded2a452eac26b0~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=XOIYnozULaJGuEtil1dJlZl3LL8%3D"
    },
    "7718300546683112473": {
     "id": "7718300546683112473",
@@ -24366,7 +24363,7 @@
     "ranks": {
      "reserve": 63
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4a9e7983db10c43f27d98e54db039bb2~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=Gxa7TOo3ZRJor2XmuBP89%2Fuepn0%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4a9e7983db10c43f27d98e54db039bb2~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=TnQucnIQr8hj9jgvcYqMSNv3kqI%3D"
    },
    "7717310492913454104": {
     "id": "7717310492913454104",
@@ -24386,13 +24383,13 @@
     "new": false,
     "boom": false,
     "desc": "现代小伙周易，一觉睡醒发现自己在贞观七年的含章殿，然后被李世民盘问了半天，盘问中他发现自己可以回到现代。他跑回现代后，揣上手机、蹬着自行车跑回大唐，当面解释了为什么在含章殿以及自己的身世。长孙皇后听说周易是孤儿，就认他当了外甥，还把自己老爹留下的玉佩送给了他，周易便开始大唐皇外甥的生活。",
-    "reserve": 1182000,
+    "reserve": 1183000,
     "expect": 8655000,
     "online": "预计1月6日上线",
     "ranks": {
      "reserve": 64
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a7cedca882627e3e6b0e1493a7cde62e~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=q32c06s2XN5sy8o4a%2B%2Fcs3UybHA%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a7cedca882627e3e6b0e1493a7cde62e~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=N%2BIGisH4Z9a%2F0Rz%2FooObBczy6k8%3D"
    },
    "7720937301710212120": {
     "id": "7720937301710212120",
@@ -24412,13 +24409,13 @@
     "new": false,
     "boom": false,
     "desc": "登天大会中，叶灵泷率青玄宗闯入正义塔重封混影妖虎，又在塔顶雷劫中破境出关。赛后罗浮殿借机围攻宗门，她与师兄并肩压住群雄，转而奔赴断魂山追查魔族布局。阴谋牵出九幽十八渊的传送陷阱，他们集结各派阻止入渊惨局，却不得不踏入落叶城，他们能否直面更大的劫难？",
-    "reserve": 997000,
+    "reserve": 999000,
     "expect": 8647000,
     "online": "预计1月2日上线",
     "ranks": {
      "reserve": 65
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/56e48d986479857077ee23cb5ddbc06a~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=WPtZaimduw1BdOeVFqC4Q0VabtM%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/56e48d986479857077ee23cb5ddbc06a~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=6A9Cm5%2FEC5yi5ZOAQfflWFwOtm4%3D"
    },
    "7699794424569547801": {
     "id": "7699794424569547801",
@@ -24444,7 +24441,7 @@
     "ranks": {
      "reserve": 66
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/20ef756adcb2d8a41225554b7b4ceb1c~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=C55ccIptTaGSnYptD3bwBK1g8tE%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/20ef756adcb2d8a41225554b7b4ceb1c~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=%2BVyW%2FQTg0uXyR5XBuvGJy994wCQ%3D"
    },
    "7719116424274250777": {
     "id": "7719116424274250777",
@@ -24470,7 +24467,7 @@
     "ranks": {
      "reserve": 67
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7b497ff7baa1c9faf45fe706bed34c0a~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=CyqXJ0zcbLSY7%2FQSXKu3VpXXDPs%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7b497ff7baa1c9faf45fe706bed34c0a~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=fc8ox0pbQvS511iiKEjN3buao6I%3D"
    },
    "7717582550234844222": {
     "id": "7717582550234844222",
@@ -24496,7 +24493,7 @@
     "ranks": {
      "reserve": 68
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/49e8b46340da5218047b6e47683cba08~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=xIYS9FR60IVVI4TG%2BxiBaQ41P%2B0%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/49e8b46340da5218047b6e47683cba08~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=MVzCFWVKHngiST9mBxVz32fi%2B%2BY%3D"
    },
    "7714693443720580121": {
     "id": "7714693443720580121",
@@ -24509,20 +24506,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 234,
+    "fav": 238,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "农家村民二狗子靠一只随身神葫芦开启修仙，他潜入万妖国卧底，身份暴露后遭金丹期强者追杀，凭葫芦符箓挪移百里才脱离险境。此后他用葫芦催熟灵药、囤粮治郡，把三阳郡经营得丰衣足食，又从敌人老巢夺下珍稀灵草实力再进一步。随着人妖战事不断，他埋头钻研元婴阵法，面对妖族他能否保护三阳郡一方百姓平安？",
-    "reserve": 1365000,
+    "reserve": 1366000,
     "expect": 8615000,
     "online": "预计3天内上架",
     "ranks": {
      "reserve": 69
     },
-    "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/11678f2f1765e73b4962c538cd7fca43~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=ea4hBVDo%2BkzegV50Z1%2Ff4st4jTQ%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/11678f2f1765e73b4962c538cd7fca43~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=aGlY1KZnhSGKIJfW2kY%2FGqhwWqI%3D"
    },
    "7709033759630167102": {
     "id": "7709033759630167102",
@@ -24542,13 +24539,13 @@
     "new": false,
     "boom": false,
     "desc": "鹿莓自幼在宋家低调生活，素来温顺内敛，安稳度日，一场既定的联姻机缘，让她与随性不羁的宗越意外产生交集，初次偶遇的乌龙相处，为二人埋下别样羁绊，面对家族的纷争与日常的磨合，两人褪去浮躁，慢慢了解彼此，在平淡的相伴中消解误会，双向包容彼此的性格与处事方式，从陌生疏离逐步走向温柔相守，解锁专属的暖心双向爱恋。",
-    "reserve": 2441000,
+    "reserve": 2442000,
     "expect": 8614000,
     "online": "预计2月上线",
     "ranks": {
      "reserve": 70
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ca832a5f088613ae54bc8660f178a30b~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=k64PHtU3irmTPKDpW2ELMUHc6fU%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ca832a5f088613ae54bc8660f178a30b~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=DmFsEpazOv8I2TCAua%2FuWJ0pfMw%3D"
    },
    "7719532466867817496": {
     "id": "7719532466867817496",
@@ -24574,7 +24571,7 @@
     "ranks": {
      "reserve": 71
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/70f6fa3f44e7faf036e42e1e265db8a5~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=D0xRcf90KWZLJWLNZUQvjlQAd%2FA%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/70f6fa3f44e7faf036e42e1e265db8a5~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=PS%2Bcti6T1a8h%2BuSkmchne9%2B0TQ0%3D"
    },
    "7721582484621642814": {
     "id": "7721582484621642814",
@@ -24587,20 +24584,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 54,
+    "fav": 56,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "得知真相的阿扶把那身太监服一甩，本东家不干了！出宫就拉着沈九娘重整沈家船楼，顺手把余子谦陷害沈家的烂账掀了个底朝天，替母亲洗清冤屈。女工匠们齐上阵，远洋大船真给造出来了，远洋船队说干就干。家中旧案也水落石出，云家最终团圆。好不容易事业起飞，西陵王子又拿国宝海图当众求婚，赫连昭和齐君烨同时跳出来反对——好嘛，修罗场正式开打。",
-    "reserve": 828000,
+    "reserve": 829000,
     "expect": 8603000,
     "online": "预计1月4日上线",
     "ranks": {
      "reserve": 72
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/31312b5326281b9cbb4f6e2b562af484~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=fERHobXsX33D7YApzaqpwEwy81Q%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/31312b5326281b9cbb4f6e2b562af484~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=2E25RH6%2FaCxYLAsch9UhKTBBkDY%3D"
    },
    "7714527062710570008": {
     "id": "7714527062710570008",
@@ -24626,7 +24623,7 @@
     "ranks": {
      "reserve": 73
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f137b0b6e11fb8dff8e222f06554a0ed~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=FwpeAvzKlFWe%2FXmc%2FArasFEqWbI%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f137b0b6e11fb8dff8e222f06554a0ed~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=g8mQgd%2B8iFX6I%2FU9vITfAHmeYgg%3D"
    },
    "7721732932603218968": {
     "id": "7721732932603218968",
@@ -24646,13 +24643,13 @@
     "new": false,
     "boom": false,
     "desc": "王怀安凭系统晋升九品，探索上古遗迹时一眼识破大阵，为儿子王腾夺得血灵果等重宝。在全国交流赛上，四品的王腾一剑秒杀神品天骄叶不凡，问鼎巅峰，父子二人名震天下。赛后，王怀安随超品武神带儿子深入荒野历练。王腾在猎杀罪犯与抗击兽潮的实战中褪去稚气，完成铁血蜕变，父子齐心剑指武道至高境。",
-    "reserve": 753000,
+    "reserve": 754000,
     "expect": 8600000,
     "online": "预计1月上线",
     "ranks": {
      "reserve": 74
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/c4477ce1ea9f9ed0087e19b6ff7013b2~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=0AeXLqrDhlIRMPDKVjnBoW%2FDM%2FU%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/c4477ce1ea9f9ed0087e19b6ff7013b2~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803470789&x-signature=G70xqgeud0MQPN1xUPasu9nzeVs%3D"
    },
    "7713053881055333401": {
     "id": "7713053881055333401",
@@ -24663,7 +24660,7 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 24,
+    "fav": 25,
     "like": null,
     "share": null,
     "episodes": null,
@@ -24676,7 +24673,7 @@
     "ranks": {
      "reserve": 75
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/dee759c34244bcb7b2344ec6e023a6fd~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=IXUshjUKIuo5rMp71rtE728Lsf8%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/dee759c34244bcb7b2344ec6e023a6fd~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468833&x-signature=vs30uNjvRwJisErvgy1aFdeSqME%3D"
    },
    "7705321814989229080": {
     "id": "7705321814989229080",
@@ -24702,33 +24699,33 @@
     "ranks": {
      "reserve": 76
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7f86b45aeeae4d16db26541e577176f6~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=kLlI2nh7I2OboP%2BDLwm9H%2B9bn3w%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7f86b45aeeae4d16db26541e577176f6~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=Cpt7oBIIHUMdK6jujkiRIvYC8bc%3D"
    },
    "7722072588779785240": {
     "id": "7722072588779785240",
     "name": "八零：悍夫娶个小福妻第二季",
     "form": "漫剧",
     "tags": [
-     "年代爱情"
+     "逆袭"
     ],
     "cast": "季春花 · 段虎",
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 177,
+    "fav": 178,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "季春花上辈子被继妹季琴陷害惨死雪地，幸得村霸段虎舍命相救。一朝重回往昔，她察觉季琴一心想要接近段虎，为阻止恩人跳入火坑，她赶去相亲场合阻拦，谁知机缘巧合，自己反倒被段虎母子相中！外表粗犷的段虎平日不苟言笑，却独独把软萌胖媳妇护在手心里！二人携手相伴，踏实经营属于他们的小日子！",
-    "reserve": 872000,
+    "reserve": 877000,
     "expect": 8593000,
     "online": "预计1周内上架",
     "ranks": {
      "reserve": 77
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/398c60af05f8d5521d22d24baa2ca388~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=H0LumjI2SRSnYzvJoUNJ6pLrV6M%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/398c60af05f8d5521d22d24baa2ca388~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469621&x-signature=AGgV1yX%2FFU1iVqkUvj4o2mz6aQ8%3D"
    },
    "7694598438817631256": {
     "id": "7694598438817631256",
@@ -24741,7 +24738,7 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 192,
+    "fav": 194,
     "like": null,
     "share": null,
     "episodes": null,
@@ -24754,7 +24751,7 @@
     "ranks": {
      "reserve": 78
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9526a9031fe819ffc6437c08540e8012~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=5H0m4L6Xhilt8RKYQ2Vdcg6%2BCKw%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9526a9031fe819ffc6437c08540e8012~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=kuyEL68zyqynneeR3Hp9B9Rmi%2BE%3D"
    },
    "7697269708201937944": {
     "id": "7697269708201937944",
@@ -24780,7 +24777,7 @@
     "ranks": {
      "reserve": 79
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2b6630fec036e918bd4adb9016bfa4ec~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=VXk6KQ06Mk0pNL9woOZssn5X8Vw%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2b6630fec036e918bd4adb9016bfa4ec~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=c4Z65wQfzWVZUOtPkFwTdItmLSg%3D"
    },
    "7669328946005019672": {
     "id": "7669328946005019672",
@@ -24806,7 +24803,7 @@
     "ranks": {
      "reserve": 80
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9925590ff9146bc0f098e40e4770f8cc~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468958&x-signature=tVGMIzjewD3fvFJc6T1Bg54MHCI%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9925590ff9146bc0f098e40e4770f8cc~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=pIZvxQrdbmxiaVSidEXHWM056J0%3D"
    },
    "7682398975831313432": {
     "id": "7682398975831313432",
@@ -24832,7 +24829,7 @@
     "ranks": {
      "reserve": 81
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4d7dab27b7a8f1942d73aee4f2dcecef~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803466511&x-signature=tkgB6FgzAms%2B6Hm0hmsElVlN9GI%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4d7dab27b7a8f1942d73aee4f2dcecef~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=52v4Xpn3EoKNs6dX9fiXjKsAXhc%3D"
    },
    "7721212400677964824": {
     "id": "7721212400677964824",
@@ -24845,20 +24842,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 70,
+    "fav": 71,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "为完成升阶试炼，林岁伪装身份潜入不夜城的宴会执行任务。途中遭遇各方势力博弈、同伴背离与重重阻碍，她依靠多重身份巧妙布局，揭开尘封五十年的隐秘，顺利完成试炼晋升。回到现实，意外打破平静，她得知相伴已久的姐姐早已离世，唤醒姐姐的计划，是从前的自己所定下。为找回记忆、换回姐姐，林岁再次踏入充满危机的游戏世界，在险象环生的押镖路上，探寻神秘镖物背后隐藏的真相。",
-    "reserve": 582000,
+    "reserve": 583000,
     "expect": 8567000,
     "online": "预计12月31日上线",
     "ranks": {
      "reserve": 82
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/1330e2eadcddc7016e8ba1b977464568~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803465903&x-signature=SOhHVzZV%2BF4%2FtiAWRsu5ag2DllY%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/1330e2eadcddc7016e8ba1b977464568~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469621&x-signature=RYLEznxSvBz%2BONGMTOIaGxzs%2FRI%3D"
    },
    "7716513803763993624": {
     "id": "7716513803763993624",
@@ -24884,7 +24881,7 @@
     "ranks": {
      "reserve": 83
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/8abd06550d8d10ac223e3818a9e35836~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803466511&x-signature=GpIj0PZSEpUcSbl0TQk20P7wznM%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/8abd06550d8d10ac223e3818a9e35836~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=qSRc1dbMVIYFW70lHzf4ID8Oerw%3D"
    },
    "7720937308354006040": {
     "id": "7720937308354006040",
@@ -24897,20 +24894,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 81,
+    "fav": 82,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "裴沐恩兄长小裴将军回京撑腰，她彻底放飞！推动大周女子穿上棉裤、套麻袋暴打福王、联手昭王李星朝掀翻六公主，更惊觉神秘淑妃竟是“老乡”，还暗藏“手榴弹”惊天线索！不料皇帝突抛炸弹；“你嫁谁，谁就是储君！她干脆开启魔鬼选夫考核——铁锹端屎、抽象问答、夜探义庄战怪物，把诸王整到崩溃！",
-    "reserve": 683000,
+    "reserve": 684000,
     "expect": 8561000,
     "online": "预计1月上线",
     "ranks": {
      "reserve": 84
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6986eb906e7903b9d52bbf8796c79fd8~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803466511&x-signature=FxsDdTk8m%2BIpuQsJE3niody2TBo%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6986eb906e7903b9d52bbf8796c79fd8~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=tsWpH20ScyIT%2BOQYqTFNykiMhC0%3D"
    },
    "7718251856622783513": {
     "id": "7718251856622783513",
@@ -24936,7 +24933,7 @@
     "ranks": {
      "reserve": 85
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/5b4f93289d9f6fce974462841059053a~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803466511&x-signature=CUfKlWiX1AxJdlZeTLQAlU%2Fk9Z8%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/5b4f93289d9f6fce974462841059053a~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=fuum3uYANnXsg9XM7R7PFuprTAo%3D"
    },
    "7707589533084159000": {
     "id": "7707589533084159000",
@@ -24949,20 +24946,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 152,
+    "fav": 153,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "大雍镇北王萧戡征战多年，身中剧毒、时日无多，对人生早已失去期待。寒门少女黛蜜梨遭未婚夫郑泽轩退婚，又被逼迫为妾，为摆脱困境，她参加王府选妃。萧戡本欲遣散众人，黛蜜梨却以坚韧与求生之心触动了他，让他重新燃起希望。面对皇帝催婚，萧戡不顾门第之差，请旨立她为镇北王妃。郑泽轩与堂姐黛明意仍欲阻挠婚事，黛蜜梨陷入危局之际，镇北王府的盛大迎亲仪仗及时抵达，她的命运也由此彻底改写。",
-    "reserve": 2268000,
+    "reserve": 2269000,
     "expect": 8552000,
     "online": "预计1月20日上线",
     "ranks": {
      "reserve": 86
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/42e6d2dae46f59d93650ad80a56f1153~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803466511&x-signature=sbu6MZzcmm6WD2l0mpRFtFO8uCI%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/42e6d2dae46f59d93650ad80a56f1153~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=sJT5zuVslmgcTONP9LZOiFWJTEo%3D"
    },
    "7714266197583203352": {
     "id": "7714266197583203352",
@@ -24982,13 +24979,13 @@
     "new": false,
     "boom": false,
     "desc": "陈长生横渡天渊，踏入天灵界，只为寻找失散三年的师父师娘与同门。他拜入太玄宗，补全失传的娲皇经，开启三十六重灵台；又闯人王秘境，以无尽武库镇杀九名王孙。随后，他杀入金家婚堂，救回被迫成婚的陈玲珑，终于在蜀山与师父师娘重逢。然而万族大会上，古族十王与两尊始祖降临，以割地、供奉和屠城逼人族低头。眼见人族前路将断，陈长生以命传经。十王出手之际，蜀山剑鸣震动东荒，白衣剑仙踏临万族台——今日，谁敢欺我人族！",
-    "reserve": 833000,
+    "reserve": 834000,
     "expect": 8545000,
     "online": "预计1月10日上线",
     "ranks": {
      "reserve": 87
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d57259d7bd2c0fa6b50f79d64c5ae834~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803466511&x-signature=keyIDQSzuAJoOPiq7F0sgCTQ%2FL4%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d57259d7bd2c0fa6b50f79d64c5ae834~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=yzkjuYiAmDm4NriCHnmNkeRWgUI%3D"
    },
    "7680487187648891928": {
     "id": "7680487187648891928",
@@ -25014,7 +25011,7 @@
     "ranks": {
      "reserve": 88
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6a2a8e30bf5ced5dffb8e81b461bb4cd~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803467715&x-signature=1YzX8VilBHEnKAfPB7hClpyzonE%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6a2a8e30bf5ced5dffb8e81b461bb4cd~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468054&x-signature=Uenaq8qxBNCitS7sjjb44uQ%2BFRw%3D"
    },
    "7722321989607623705": {
     "id": "7722321989607623705",
@@ -25027,20 +25024,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 81,
+    "fav": 82,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "现代青年一觉醒来成为大承武成王独子王权。十年前，他因误闯五公主寝殿，被送上神秘宗门“山上山”修行，并定下十年之约。十年后，已成绝世高手的王权奉命下山，一边返回京都了结婚约，一边踏入波谲云诡的江湖。退婚风波、朝堂暗涌、群雄争锋、神兵秘闻接踵而至，他以剑破局、快意恩仇，也在一路历练中逐渐揭开母亲往事背后的秘密。",
-    "reserve": 573000,
+    "reserve": 576000,
     "expect": 8532000,
     "online": "预计1月15日上线",
     "ranks": {
      "reserve": 89
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a4eba5d1ef09c7e6363cb16772b84f86~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803465903&x-signature=pqqZVuD3y6riLIhOmPT0tWHWA14%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a4eba5d1ef09c7e6363cb16772b84f86~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469621&x-signature=kbI5bityBuPFgKDTHeikDcwRU28%3D"
    },
    "7722426674666540057": {
     "id": "7722426674666540057",
@@ -25060,13 +25057,13 @@
     "new": false,
     "boom": false,
     "desc": "多年婚姻疏离，许知意一朝梦醒回归，决定放下了执念，不再一味迁就他丈夫裴珩。她重拾热爱的大提琴事业，专注自我成长，绽放出从容耀眼的光芒。面对焕然一新的妻子，清冷内敛的裴珩逐渐打开心扉，重新追回心中挚爱。",
-    "reserve": 258000,
+    "reserve": 259000,
     "expect": 8528000,
     "online": "预计3天内上架",
     "ranks": {
      "reserve": 90
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/362e2618c8cc60fea22c60bf7c1d3ef4~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803465903&x-signature=Cjl3ODdGMdjBX7kfmu2CNix7qSw%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/362e2618c8cc60fea22c60bf7c1d3ef4~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469621&x-signature=d5%2BEkFqymNBUg21QHxnL81Zy%2F0M%3D"
    },
    "7721213957079305240": {
     "id": "7721213957079305240",
@@ -25084,13 +25081,13 @@
     "new": false,
     "boom": false,
     "desc": "八十年代，沈长庚与姜梧攸携手奋力打拼。姜梧攸用心经营糖水连锁门店，扶持伙伴成长，深耕文学创作。沈长庚把握时代机遇，联合伙伴筹建建材城，搭建供销、运输、装修完整配套。二人脚踏实地守好商业本心，待人宽厚处事有度，在时代浪潮中并肩向前，奔赴属于他们的滚烫新生活。",
-    "reserve": 637000,
+    "reserve": 638000,
     "expect": 8527000,
     "online": "预计1周内上架",
     "ranks": {
      "reserve": 91
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7d771312092ab5871ad3dfa5de3aeb4f~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468156&x-signature=Rl8zsdaBifoHIJHEJSlsN4eF7js%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7d771312092ab5871ad3dfa5de3aeb4f~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468149&x-signature=rX4wggpVYdhALbW6YWGPDIjtjMM%3D"
    },
    "7717924006137252888": {
     "id": "7717924006137252888",
@@ -25110,13 +25107,13 @@
     "new": false,
     "boom": false,
     "desc": "全员喜剧演技在线，古灵精怪的沈依依，一包袱砸出了个俊美男子！本想带着小跟班逍遥江湖，谁知对方竟是自己费尽心思逃婚的当朝太子！一个浑然不知，一个装傻充愣。一路寻药冒险，一路斗嘴耍宝，笑料不断，甜蜜升级。",
-    "reserve": 551000,
+    "reserve": 552000,
     "expect": 8521000,
     "online": "预计1月1日上线",
     "ranks": {
      "reserve": 92
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/63f6925468df91786b18bf0200ec9742~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803466511&x-signature=C0iAuBtly2MdB9OwUU2a5HQJIpQ%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/63f6925468df91786b18bf0200ec9742~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=zqmwtCrYfyA7n1ReCS1rsddLXfQ%3D"
    },
    "7722343641905105945": {
     "id": "7722343641905105945",
@@ -25129,27 +25126,27 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 237,
+    "fav": 238,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "周元历经波折，在师长与伙伴的支持下站稳脚跟，组建起彼此信任的修行队伍。为救治身陷困境的友人，他毅然踏入长宁灵墟，在层层考验中辨明是非、守护同伴，也不断锤炼自身修为。面对多方势力的试探与竞争，他始终坚守本心，以智慧化解危机，以担当护佑身边之人。一段关于成长、情义与传承的东方玄幻故事就此展开，少年们携手前行，在探索秘境与追寻真相的路上，书写属于自己的热血篇章。",
-    "reserve": 584000,
+    "reserve": 585000,
     "expect": 8513000,
     "online": "预计1月22日上线",
     "ranks": {
      "reserve": 93
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f369199b9fd6431e13688a98ff94b488~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803465903&x-signature=K4uF4CZRRfCmQT9DNfOewY6csXI%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f369199b9fd6431e13688a98ff94b488~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469621&x-signature=z%2BkC9VHW5z8aJOd8WLZuRvOlA9Q%3D"
    },
    "7720230316408851480": {
     "id": "7720230316408851480",
     "name": "入学获专属助力，从容开启全新旅程第五季",
     "form": "漫剧",
     "tags": [
-     "都市脑洞"
+     "逆袭"
     ],
     "cast": "顾川 · 上官浅",
     "heat": null,
@@ -25162,13 +25159,13 @@
     "new": false,
     "boom": false,
     "desc": "开学之日，顾川意外激活特殊成长系统，获得全新的发展机遇，拥有了开启事业的起步条件，他把握住这份契机，不断沉淀自我，积极参与校园实践，拓展商业领域的视野，面对周遭的不解与各类挑战，他沉着从容应对，在完成一项项系统赋予的历练任务的过程中提升个人能力，结识形形色色的伙伴，一步步拓宽自身格局，在校园生活与商业探索当中，走出属于自己的成长道路。",
-    "reserve": 792000,
+    "reserve": 793000,
     "expect": 8510000,
     "online": "预计3月上线",
     "ranks": {
      "reserve": 94
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9417ace05066f80a879e8c4c1af4863b~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803466511&x-signature=iBd5mkBQAGbrwTrqD2r8oxOjck0%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9417ace05066f80a879e8c4c1af4863b~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=dyLMohdItov%2B8A7ng14Q3sQAjEQ%3D"
    },
    "7720098585286544409": {
     "id": "7720098585286544409",
@@ -25188,13 +25185,13 @@
     "new": false,
     "boom": false,
     "desc": "四岁的长乐郡主多多，爱撒娇耍宝，偶尔还会闹点小脾气，爹爹远赴江南查案，临走前竟给自己找了个小姨娘，气得多多嘴巴撅得老高，却又忍不住冒雪送行。留在京城的多多也没闲着，一会儿趴在娘亲肚子上和小弟弟说悄悄话，一会儿跑进宫里找祖父哭穷，面对接踵而来的麻烦，多多时而叉腰生气，时而撒娇卖萌，用自己的奇思妙想，为这个不太平的冬天增添了许多欢笑与温暖。",
-    "reserve": 516000,
+    "reserve": 517000,
     "expect": 8509000,
     "online": "预计1月3日上线",
     "ranks": {
      "reserve": 95
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4dc09cfde276601b9476331d31156d75~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803466511&x-signature=U41IcMkr7uFeUlyp2%2FvzscfYbh4%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4dc09cfde276601b9476331d31156d75~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=1loAQhuvto5yCrke21g53SgCLEY%3D"
    },
    "7707523680938495001": {
     "id": "7707523680938495001",
@@ -25220,7 +25217,7 @@
     "ranks": {
      "reserve": 96
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4bc05fc38f23566d7d62977b8f3ac558~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803466511&x-signature=RIeiO2ieoMGwJweb5iSZm6F3rok%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4bc05fc38f23566d7d62977b8f3ac558~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469163&x-signature=QRnpW4I%2Bj8fcMWIz1Ea88mANto4%3D"
    },
    "7721241777956473880": {
     "id": "7721241777956473880",
@@ -25246,7 +25243,7 @@
     "ranks": {
      "reserve": 97
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/af09ea80ec5c55274975183e48a040fe~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803465903&x-signature=7eH4wqA5g25lbVYnOzfbNXLAnAY%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/af09ea80ec5c55274975183e48a040fe~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469621&x-signature=2FmxxNvU4rdlPEBb%2FcyYlkUbkBM%3D"
    },
    "7722814212346498110": {
     "id": "7722814212346498110",
@@ -25266,13 +25263,13 @@
     "new": false,
     "boom": false,
     "desc": "聚餐相识后，二人开启相处，女主察觉到有外来者打算介入他们之间，她没有被动等候事态发展，而是保持清醒，细心留意男主的一言一行，循序渐进试探对方的真心，在日常相处的点滴之中分辨情感真伪，面对外来者释放的各类信号冷静自持，在彼此双向磨合的过程里，慢慢读懂对方的内心，认真看待这份感情，努力追寻一份真挚专一的亲密关系。",
-    "reserve": 7096,
+    "reserve": 7171,
     "expect": 8499000,
     "online": "即将上线",
     "ranks": {
      "reserve": 98
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/389e2270e2f26b4eba1b9c6cd43a8bfe~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468691&x-signature=zjnr4ov3kv8al%2FQNBm5j4AdWMDs%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/389e2270e2f26b4eba1b9c6cd43a8bfe~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803469423&x-signature=%2BEjg9udCJgBXievx0IOEC67Y01c%3D"
    },
    "7720508169188822041": {
     "id": "7720508169188822041",
@@ -25292,13 +25289,13 @@
     "new": false,
     "boom": false,
     "desc": "夏宇他在末世中经营庇护所，升级防御设施，开辟灵田加速种植，帮助同伴转职，扩充守卫力量，并调查地下车库资源点。他发现一份可能被滥用的危险档案，决定提醒管理者，同时继续提升庇护所与自身实力，以应对夜间威胁。",
-    "reserve": 642000,
+    "reserve": 643000,
     "expect": 8497000,
     "online": "预计3天内上架",
     "ranks": {
      "reserve": 99
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/70a694e843f19bb1888099faa7528a7f~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468583&x-signature=UTdv%2F5Qo793U9NF47Af3%2BHbLCbY%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/70a694e843f19bb1888099faa7528a7f~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803468520&x-signature=Su9U9fJJ6aUghvmvutjCv%2FVye0k%3D"
    },
    "7721599083516791832": {
     "id": "7721599083516791832",
@@ -25311,20 +25308,20 @@
     "heat": null,
     "score": null,
     "scorers": null,
-    "fav": 58,
+    "fav": 59,
     "like": null,
     "share": null,
     "episodes": null,
     "new": false,
     "boom": false,
     "desc": "大雨倾城，萧风却长眠不醒，常安公主以命相护，换他重回人间。他率五百老兵平定苗疆，还边地百姓太平；回到京城，公堂之上舌战百官，掀起反贪风暴，还天下一片清明。辽东急报忽至，关外风云再起，一个“鵬”字，又藏着怎样的天机。",
-    "reserve": 298000,
+    "reserve": 299000,
     "expect": 8493000,
     "online": "预计1周内上架",
     "ranks": {
      "reserve": 100
     },
-    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7d34938d5ddcc60646ef1edc643df8a1~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803466511&x-signature=LTmynqiUEPuO%2BpXsutAnA6gx62o%3D"
+    "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7d34938d5ddcc60646ef1edc643df8a1~tplv-81nmtwyey9-superreso-aifit:400:0.image?lk3s=253f70db&x-expires=1803470161&x-signature=M5TyLICb1VwD%2F2XfvVYOuMAFO30%3D"
    },
    "7481108346636864536": {
     "id": "7481108346636864536",
@@ -25360,7 +25357,7 @@
     "heat": 44210000,
     "score": 9.8,
     "scorers": 266000,
-    "fav": 13350000,
+    "fav": 13351000,
     "like": 24161000,
     "share": 1047000,
     "episodes": 82,
@@ -25383,7 +25380,7 @@
     "heat": 44050000,
     "score": 9.7,
     "scorers": 108000,
-    "fav": 13098000,
+    "fav": 13099000,
     "like": 26193000,
     "share": 535000,
     "episodes": 90,
@@ -25452,7 +25449,7 @@
     "heat": 40070000,
     "score": 9.7,
     "scorers": 160000,
-    "fav": 5515000,
+    "fav": 5516000,
     "like": 4820000,
     "share": 345000,
     "episodes": 10,
@@ -25637,7 +25634,7 @@
     "score": 9.6,
     "scorers": 87000,
     "fav": 9975000,
-    "like": 18957000,
+    "like": 18958000,
     "share": 223000,
     "episodes": 69,
     "new": false,
@@ -25899,7 +25896,7 @@
     "ranks": {
      "prestige": 25
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/43b2e1c9d5555305788a90cb95d8e723~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/43b2e1c9d5555305788a90cb95d8e723~tplv-shrink:640:0.image"
    },
    "7687919221593885758": {
     "id": "7687919221593885758",
@@ -25936,7 +25933,7 @@
     "score": 9.6,
     "scorers": 24000,
     "fav": 2227000,
-    "like": 4584000,
+    "like": 4585000,
     "share": 73000,
     "episodes": 96,
     "new": false,
@@ -26014,7 +26011,7 @@
     "ranks": {
      "prestige": 30
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/ddb277d160b237ce35cab04ff7e75ced~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/ddb277d160b237ce35cab04ff7e75ced~tplv-shrink:640:0.image"
    },
    "7675704333433834558": {
     "id": "7675704333433834558",
@@ -26037,7 +26034,7 @@
     "ranks": {
      "prestige": 31
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/1023c891a9e589aff32199eb88a2cc92~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/1023c891a9e589aff32199eb88a2cc92~tplv-shrink:640:0.image"
    },
    "7645620931016002584": {
     "id": "7645620931016002584",
@@ -26083,7 +26080,7 @@
     "ranks": {
      "prestige": 33
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/7b7da199ce10963f4ccb5ccc37e2d5d8~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/7b7da199ce10963f4ccb5ccc37e2d5d8~tplv-shrink:640:0.image"
    },
    "7597291726968982553": {
     "id": "7597291726968982553",
@@ -26129,7 +26126,7 @@
     "ranks": {
      "prestige": 35
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/097414bfd4d31b8d8635a3373020b06f~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/097414bfd4d31b8d8635a3373020b06f~tplv-shrink:640:0.image"
    },
    "7686533063710346265": {
     "id": "7686533063710346265",
@@ -26189,7 +26186,7 @@
     "score": 9.5,
     "scorers": 221000,
     "fav": 6247000,
-    "like": 13779000,
+    "like": 13780000,
     "share": 643000,
     "episodes": 84,
     "new": false,
@@ -26212,7 +26209,7 @@
     "score": 9.5,
     "scorers": 198000,
     "fav": 7048000,
-    "like": 14112000,
+    "like": 14113000,
     "share": 224000,
     "episodes": 81,
     "new": false,
@@ -26244,7 +26241,7 @@
     "ranks": {
      "prestige": 40
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/e3de78bbdb02341cc1caa4b23504f4dc~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/e3de78bbdb02341cc1caa4b23504f4dc~tplv-shrink:640:0.image"
    },
    "7554947062408694846": {
     "id": "7554947062408694846",
@@ -26267,7 +26264,7 @@
     "ranks": {
      "prestige": 41
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/a39a8154c0e8d85609f2a0c41ca625b9~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/a39a8154c0e8d85609f2a0c41ca625b9~tplv-shrink:640:0.image"
    },
    "7645903883893492760": {
     "id": "7645903883893492760",
@@ -26304,7 +26301,7 @@
     "score": 9.5,
     "scorers": 267000,
     "fav": 9593000,
-    "like": 19153000,
+    "like": 19154000,
     "share": 723000,
     "episodes": 80,
     "new": false,
@@ -26359,7 +26356,7 @@
     "ranks": {
      "prestige": 45
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/12325a8b585c5a8a784e9895bf72bcb8~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/12325a8b585c5a8a784e9895bf72bcb8~tplv-shrink:640:0.image"
    },
    "7615844181184875544": {
     "id": "7615844181184875544",
@@ -26382,7 +26379,7 @@
     "ranks": {
      "prestige": 46
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/9a489016868507a243253f7ccb06ce76~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/9a489016868507a243253f7ccb06ce76~tplv-shrink:640:0.image"
    },
    "7588040881546988568": {
     "id": "7588040881546988568",
@@ -26451,7 +26448,7 @@
     "ranks": {
      "prestige": 49
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/c25f2bd53015248dacac024d6f9114d9~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/c25f2bd53015248dacac024d6f9114d9~tplv-shrink:640:0.image"
    },
    "7542715337385462809": {
     "id": "7542715337385462809",
@@ -26497,7 +26494,7 @@
     "ranks": {
      "prestige": 51
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/733c2fb58161c0ae82d1f628b706af68~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/733c2fb58161c0ae82d1f628b706af68~tplv-shrink:640:0.image"
    },
    "7605911211552541721": {
     "id": "7605911211552541721",
@@ -26534,7 +26531,7 @@
     "score": 9.5,
     "scorers": 261000,
     "fav": 10579000,
-    "like": 28395000,
+    "like": 28396000,
     "share": 477000,
     "episodes": 84,
     "new": false,
@@ -26557,7 +26554,7 @@
     "score": 9.5,
     "scorers": 7291,
     "fav": 427000,
-    "like": 953000,
+    "like": 954000,
     "share": 23000,
     "episodes": 97,
     "new": false,
@@ -26566,7 +26563,7 @@
     "ranks": {
      "prestige": 54
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/0b7a38362815a6276447e8dc53a870dd~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/0b7a38362815a6276447e8dc53a870dd~tplv-shrink:640:0.image"
    },
    "7572529012317096984": {
     "id": "7572529012317096984",
@@ -26589,7 +26586,7 @@
     "ranks": {
      "prestige": 55
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/b33972d55a3811e458860532fcc56cde~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/b33972d55a3811e458860532fcc56cde~tplv-shrink:640:0.image"
    },
    "7607428277971455000": {
     "id": "7607428277971455000",
@@ -26635,7 +26632,7 @@
     "ranks": {
      "prestige": 57
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/da9c466dbc5da1144d7cbb2eadb46604~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/da9c466dbc5da1144d7cbb2eadb46604~tplv-shrink:640:0.image"
    },
    "7537142713997610009": {
     "id": "7537142713997610009",
@@ -26658,7 +26655,7 @@
     "ranks": {
      "prestige": 58
     },
-    "cover": "https://p3-novel.byteimg.com/novel-pic/201e95f31d387e0fb77b8c8a0ddae522~tplv-shrink:640:0.image"
+    "cover": "https://p6-novel.byteimg.com/novel-pic/201e95f31d387e0fb77b8c8a0ddae522~tplv-shrink:640:0.image"
    },
    "7585575228386839576": {
     "id": "7585575228386839576",
@@ -26681,7 +26678,7 @@
     "ranks": {
      "prestige": 59
     },
-    "cover": "https://p6-novel.byteimg.com/novel-pic/c3271ffbbf3675e1153c6fb2dfaa6e3f~tplv-shrink:640:0.image"
+    "cover": "https://p3-novel.byteimg.com/novel-pic/c3271ffbbf3675e1153c6fb2dfaa6e3f~tplv-shrink:640:0.image"
    },
    "7624008055360867352": {
     "id": "7624008055360867352",
@@ -31277,83 +31274,6 @@
    "7721495181182110744": {
     "2026-12-26": 95
    }
-  },
-  "highlights": {
-   "summary": "热播榜前十：漫剧 8 部、AI剧 2 部；其中 5 部是新剧。",
-   "items": [
-    {
-     "id": "7721233663878237246",
-     "kind": "new",
-     "label": "新剧热度高",
-     "why": "新剧榜第 1 名，8047万热度，热播榜第 2 名"
-    },
-    {
-     "id": "7722426020598385689",
-     "kind": "new",
-     "label": "新剧热度高",
-     "why": "新剧榜第 2 名，8022万热度，热播榜第 3 名"
-    },
-    {
-     "id": "7721966803341036569",
-     "kind": "new",
-     "label": "新剧热度高",
-     "why": "新剧榜第 3 名，7194万热度，热播榜第 6 名"
-    },
-    {
-     "id": "7718392629301349438",
-     "kind": "search",
-     "label": "热搜靠前",
-     "why": "热搜榜第 1 名，31.3万热搜，热播榜第 48 名"
-    },
-    {
-     "id": "7719015676916010009",
-     "kind": "search",
-     "label": "热搜靠前",
-     "why": "热搜榜第 2 名，22.7万热搜"
-    },
-    {
-     "id": "7720597154535853118",
-     "kind": "search",
-     "label": "热搜靠前",
-     "why": "热搜榜第 3 名，21.8万热搜，热播榜第 23 名"
-    },
-    {
-     "id": "7721385648774450200",
-     "kind": "rise",
-     "label": "上升最快",
-     "why": "热播榜从第 45 名升到第 31 名"
-    },
-    {
-     "id": "7717925163605429273",
-     "kind": "rise",
-     "label": "上升最快",
-     "why": "热播榜从第 96 名升到第 86 名"
-    },
-    {
-     "id": "7719146047972330520",
-     "kind": "rise",
-     "label": "上升最快",
-     "why": "热播榜从第 98 名升到第 91 名"
-    },
-    {
-     "id": "7718655454674439230",
-     "kind": "score",
-     "label": "热播里评分高",
-     "why": "评分 9.6，1.4万人评分，热播榜第 11 名"
-    },
-    {
-     "id": "7717682679008742424",
-     "kind": "score",
-     "label": "热播里评分高",
-     "why": "评分 9.6，2.7万人评分，热播榜第 32 名"
-    },
-    {
-     "id": "7719756167643155480",
-     "kind": "score",
-     "label": "热播里评分高",
-     "why": "评分 9.5，1.7万人评分，热播榜第 4 名"
-    }
-   ]
   }
  },
  "overseas": [
@@ -31362,8 +31282,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000007452/744aa294-6929-4f44-b5b6-a8fd3b9e5bdf.jpg",
    "synopsis": "The world's greatest secret agent must protect and care for his six-year-old daughter while posing as her nanny. Now, without reve",
    "episodes": 72,
-   "views": 31104793,
-   "likes": 263816,
+   "views": 31105165,
+   "likes": 263814,
    "tags": [
     "Protective Family",
     "Military & Spy",
@@ -31378,8 +31298,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000010080/21ad5231-aebd-498b-92ae-a94655ef6739.jpg",
    "synopsis": "Based on the novel by Kat Singleton. Illustrator Margo is cheated on by her boyfriend, Carter, and unexpectedly crosses paths with",
    "episodes": 44,
-   "views": 6517482,
-   "likes": 92570,
+   "views": 6520077,
+   "likes": 92578,
    "tags": [
     "CEO",
     "Romance",
@@ -31394,7 +31314,7 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000000120/d7d4a15d-8929-4e94-82d2-3d6cc528dec5.jpg",
    "synopsis": "Jessica, the Wolf Queen, grew tired of war and bloodshed, so she disguised herself as a plain healer in the woods. To ensure a nor",
    "episodes": 74,
-   "views": 125951644,
+   "views": 125951782,
    "likes": 431044,
    "tags": [
     "Female-Centric",
@@ -31410,8 +31330,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000000190/9db5b2c0-810e-4d84-b9ce-55cdca0c0563.jpg",
    "synopsis": "Kingsley is the secret King of King's Corps and the richest man on Earth, but when he returns from the battlefield, his childhood",
    "episodes": 74,
-   "views": 477135775,
-   "likes": 3538241,
+   "views": 477135888,
+   "likes": 3538244,
    "tags": [
     "Legend's Comeback",
     "Hidden Identities",
@@ -31426,8 +31346,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000007298/ce175446-790c-42c6-8f5d-00c637629dbc.jpg",
    "synopsis": "Best friends, Ella and Leah, marry into the HARPER family at the same time – Ella to the firefighter older brother, Charles, and L",
    "episodes": 50,
-   "views": 14344054,
-   "likes": 128767,
+   "views": 14344246,
+   "likes": 128769,
    "tags": [
     "Angsty Romance",
     "Modern",
@@ -31442,8 +31362,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000009198/cdcec0c7-a40f-429b-8a4a-4095c2a2657f.jpg",
    "synopsis": "To get revenge on the ex that used her, hockey-obsessed Alexa disguises herself as a boy and joins the rival hockey team. The plan",
    "episodes": 55,
-   "views": 17429338,
-   "likes": 122199,
+   "views": 17429592,
+   "likes": 122201,
    "tags": [
     "Inspirational",
     "Impostor Identity",
@@ -31458,8 +31378,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000000349/9cbb5e40-ca8e-413f-9f93-1a64b615b9cb.jpg",
    "synopsis": "In a previous life, heiress Emily was a genius in the hacker field. In a global competition, fake heiress Olivia accuses Emily of",
    "episodes": 68,
-   "views": 90903118,
-   "likes": 556170,
+   "views": 90903177,
+   "likes": 556171,
    "tags": [
     "Female-Centric",
     "Female-Oriented",
@@ -31474,7 +31394,7 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000000151/91aab185-08be-4358-8031-73c758ae72ad.jpg",
    "synopsis": "Damian, the CEO of the world's most powerful military-industrial group, is mistaken for a poor salesman earning only $3,000 a mont",
    "episodes": 70,
-   "views": 417469636,
+   "views": 417469842,
    "likes": 1015127,
    "tags": [
     "Identity Twist",
@@ -31490,8 +31410,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000009202/2d0048c8-6523-442f-9792-84e7a8bb6989.jpg",
    "synopsis": "Plus sized med student Bailey Bishop has one rule: no hockey players... especially not Phoenix Kingston, her uncle-coach's cocky s",
    "episodes": 61,
-   "views": 13957138,
-   "likes": 119387,
+   "views": 13957975,
+   "likes": 119392,
    "tags": [
     "Angsty Romance",
     "Devoted Man",
@@ -31506,8 +31426,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000010084/63a1c35f-a5e5-4254-88a0-4ecd63d354e3.jpg",
    "synopsis": "Based on the novel by Sadie Kincaid. Kat, a vulnerable but defiant nurse, falls under the steel grip of Dante, Chicago's ruthless",
    "episodes": 69,
-   "views": 7176181,
-   "likes": 91443,
+   "views": 7177348,
+   "likes": 91445,
    "tags": [],
    "url": "https://www.reelshort.com/episodes/episode-1-dante-chicago-ruthless-6aee4e47a6cd20f21303ead7-8urr8zq58h?play_time=1",
    "shelf": "top"
@@ -31517,8 +31437,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000012441/748442d7-2b24-4be6-a8da-ebffe2983d78.jpg",
    "synopsis": "After rescuing billionaire Arthur Voss, Rae Parker accepts a million-dollar job keeping his three rebellious grandsons out of trou",
    "episodes": 54,
-   "views": 1623304,
-   "likes": 42852,
+   "views": 1638339,
+   "likes": 42961,
    "tags": [
     "Family Drama",
     "Healing",
@@ -31533,8 +31453,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000011647/91b3f2de-4574-43b0-9748-e04a29cd0df0.jpg",
    "synopsis": "PR agent Giana dumped her soulmate three months ago, but she never told him she did it to save his career. Now he's the hottest co",
    "episodes": 62,
-   "views": 2084821,
-   "likes": 42174,
+   "views": 2093320,
+   "likes": 42218,
    "tags": [
     "Forbidden Love",
     "Devoted Man",
@@ -31549,8 +31469,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000011402/8a687eb2-0073-4733-97bf-7c17fd7b6b38.jpg",
    "synopsis": "Banished from the North Pole for being a spoiled party boy, Santa’s son Christian crash-lands half-naked in a snowbank behind Mapl",
    "episodes": 65,
-   "views": 2334640,
-   "likes": 43830,
+   "views": 2341962,
+   "likes": 43882,
    "tags": [
     "Identity Twist",
     "Romance",
@@ -31565,8 +31485,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/204300000000012732/e91c095c-1140-4ddb-be03-bd3d54df32db.jpg",
    "synopsis": "A future Queen wakes up as a 21st century Airbnb host?! Adjusting to an unfamiliar modern world is hard enough, but now she must t",
    "episodes": 48,
-   "views": 500074,
-   "likes": 16780,
+   "views": 500598,
+   "likes": 16793,
    "tags": [
     "Time Travel",
     "Female-Oriented",
@@ -31581,8 +31501,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000011834/e12c5b73-0c82-494b-a7ad-e32410d964ff.jpg",
    "synopsis": "Avery Thorne, a former federal agent, is days from a firing squad for the supposed murder of her five-year-old daughter, Piper, wh",
    "episodes": 48,
-   "views": 2213982,
-   "likes": 46140,
+   "views": 2215065,
+   "likes": 46146,
    "tags": [
     "Crime",
     "Family Roles",
@@ -31597,8 +31517,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000010092/6b55726b-a677-476b-9fcc-20ff8003d825.jpg",
    "synopsis": "Based on the novel by Paige Toon. When Wren's fiancé cheats on her, she thinks her heart will never recover... until she meets And",
    "episodes": 67,
-   "views": 2797341,
-   "likes": 44743,
+   "views": 2799112,
+   "likes": 44747,
    "tags": [
     "Angst",
     "Forbidden Love",
@@ -31613,8 +31533,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000011399/9d5cd9b5-d498-4f71-a00d-e3fc4297cdad.jpg",
    "synopsis": "Based on the novel by Kat Singleton. Margo goes on a business trip in Colorado with her boss Beck. His business partner's son Bran",
    "episodes": 41,
-   "views": 4222578,
-   "likes": 71754,
+   "views": 4224039,
+   "likes": 71765,
    "tags": [
     "Romance",
     "Modern",
@@ -31629,8 +31549,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000001000012439/70ac83e8-669f-48f0-9b6d-166ec8a68a5d.jpg",
    "synopsis": "After running from her abusive family to protect her baby sister, Brianna Bloom ends up in the arms of Cash Chastain, tech prodigy",
    "episodes": 62,
-   "views": 4624176,
-   "likes": 62514,
+   "views": 4625734,
+   "likes": 62524,
    "tags": [
     "Female-Oriented",
     "Modern",
@@ -31645,8 +31565,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000010085/08abcffc-c54d-4daf-8f9f-ca82af16b0ce.jpg",
    "synopsis": "Based on the novel by Aura Hayes, twenty-six-year-old detective Celine Brennan is assigned to hunt down the mysterious vigilante s",
    "episodes": 46,
-   "views": 5283810,
-   "likes": 71506,
+   "views": 5288980,
+   "likes": 71539,
    "tags": [
     "Supernatural Races",
     "Vampire",
@@ -31661,8 +31581,8 @@
    "cover": "https://v-img.crazymaplestudios.com/v-images/book_cover_batch/200000000000011646/9d37376f-0f2a-49e2-82c9-ab2cba114952.jpg",
    "synopsis": "Based on the novel by Kandi Steiner. Giana is forced to fake-date the top football star Clay to protect her future. Clay repays he",
    "episodes": 75,
-   "views": 5448615,
-   "likes": 59433,
+   "views": 5450704,
+   "likes": 59440,
    "tags": [],
    "url": "https://www.reelshort.com/episodes/episode-1-blind-side-6aee4e5039504a64910317c9-k4hdvdpzah?play_time=1",
    "shelf": "new"
@@ -31687,7 +31607,7 @@
   {
    "name": "短剧 出海 when:14d",
    "ok": true,
-   "count": 79
+   "count": 78
   },
   {
    "name": "红果短剧 when:14d",
@@ -31742,7 +31662,7 @@
   {
    "name": "AI 短剧 版权 OR 侵权 OR 换脸 when:30d",
    "ok": true,
-   "count": 92
+   "count": 94
   },
   {
    "name": "AI 短剧 冲击 OR 取代 OR 失业 when:30d",
@@ -31757,7 +31677,7 @@
   {
    "name": "generative AI microdrama actors OR jobs OR cost when:30d",
    "ok": true,
-   "count": 37
+   "count": 28
   },
   {
    "name": "ReelShort",
