@@ -215,7 +215,9 @@ def reelshort(limit=12):
 # ── 国内短剧榜单：短剧工程「短剧风向标」（整理自抖音官方短剧日榜），页面服务端渲染的结构化数据 ──
 DJ = "https://www.duanjugongcheng.com"
 CHART_COVERS = ROOT / "covers" / "c"          # 榜单封面（源图是两个月后过期的签名链接，下载到本地）
-CHART_DAYS = 30                                # 排名走势、封面保留天数
+COVER_LOG = CHART_COVERS / "_unused.json"       # 没有剧在用的封面：文件名 -> 首次不再被引用的日期
+COVER_DAYS = 7                                 # 封面连续多少天没被引用就删除
+CHART_DAYS = 30                                # 排名走势保留天数
 DETAIL_TOP = 50                                # 热播榜前 50 抓单剧页（历史最高、平均排名、数据解读）
 
 
@@ -249,6 +251,33 @@ def dj_cover(url, key):
         except Exception:
             return ""
     return f"covers/c/{key}.jpg"
+
+
+def clean_covers(days=COVER_DAYS):
+    """删掉连续 days 天没被 data.json / picks.json 引用的榜单封面。
+    按引用记录日期，不看文件修改时间：Actions 每次检出都会把修改时间刷新成当天。返回 (删除张数, 字节数)。"""
+    text = "".join(f.read_text("utf-8") for f in (DATA_FILE, ROOT / "picks.json") if f.exists())
+    used = set(re.findall(r"covers/c/([^\"/\\]+\.jpg)", text))
+    if not used:                                   # 一张都没引用，多半是数据异常，不清理
+        return 0, 0
+    try:
+        log = json.loads(COVER_LOG.read_text("utf-8"))
+    except (OSError, ValueError):
+        log = {}
+    today = datetime.now(CST).date()
+    cut, left, n, size = (today - timedelta(days=days)).isoformat(), {}, 0, 0
+    for f in sorted(CHART_COVERS.glob("*.jpg")):
+        if f.name in used:                         # 重新上榜的会从记录里去掉，下次重新计时
+            continue
+        since = log.get(f.name, today.isoformat())
+        if since <= cut:
+            n, size = n + 1, size + f.stat().st_size
+            f.unlink()
+        else:
+            left[f.name] = since
+    CHART_COVERS.mkdir(parents=True, exist_ok=True)
+    COVER_LOG.write_text(json.dumps(left, indent=0) + "\n", "utf-8")
+    return n, size
 
 
 def dj_item(x):
@@ -325,12 +354,6 @@ def douyin_charts(old):
     cut = (datetime.fromisoformat(date) - timedelta(days=CHART_DAYS)).date().isoformat()
     hist = {k: {d: r for d, r in v.items() if d >= cut} for k, v in hist.items()}
     hist = {k: v for k, v in hist.items() if v}
-
-    keep = {Path(it["cover"]).name for it in hot + praise + upcoming if it["cover"]}
-    keep |= {Path(it.get("cover") or "x").name for it in ((old.get("hongguo") or {}).get("items") or {}).values()}   # 红果榜封面同目录
-    for f in CHART_COVERS.glob("*.jpg"):                # 不在榜且超过保留期的封面删掉
-        if f.name not in keep and time.time() - f.stat().st_mtime > CHART_DAYS * 86400:
-            f.unlink()
 
     ins = board.get("insights") or {}
     return {"date": date, "hot": hot, "praise": praise, "upcoming": upcoming, "detail": cache, "history": hist,
@@ -604,6 +627,8 @@ def main():
         "status": status,
     }
     DATA_FILE.write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
+    n, size = clean_covers()
+    print(f"covers removed={n} ({size / 1e6:.1f}MB)")
     s = {k: len(data[k]) for k in ("industry", "ai", "overseas")}
     senti = {k: sum(1 for i in data["ai"] if i["sentiment"] == k) for k in ("positive", "negative", "neutral")}
     print(f"done {s} sentiment={senti} failed={[x['name'] for x in status if not x['ok']]}")
